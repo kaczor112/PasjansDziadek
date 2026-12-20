@@ -1,0 +1,42 @@
+[
+  {
+    "path": "Builds/Android/Pasjans.apk",
+    "size": 29376085,
+    "sha256": "2529b87a073adb837ba7b3a8833d4a32a5f362c28c0b25e8fafbf50b62ec1e51"
+  },
+  {
+    "path": "Builds/Windows/Pasjans.exe",
+    "size": 667136,
+    "sha256": "b28490eaeea8af3606fc8db8cd92f522ce6c5d4f8eb65cc66ad2d62f929f328c"
+  },
+  {
+    "path": "Builds/Windows/UnityCrashHandler64.exe",
+    "size": 1669552,
+    "sha256": "e259a8df190b5993aefa91d61ad608566185dede3f9c8ce284188f6f068cd84b"
+  },
+  {
+    "path": "Builds/Windows/UnityPlayer.dll",
+    "size": 36824488,
+    "sha256": "7e362b4c6ecee6fb493b1872cda5a5a0caf44f3b131b3c4bad132f0d1309f436"
+  },
+  {
+    "path": "Builds/Web/Build/Web.data",
+    "size": 10032288,
+    "sha256": "8df20d3bab50bb9f1ef76e57779dfebf113741769091669b4f8806ee935a0d96"
+  },
+  {
+    "path": "Builds/Web/Build/Web.framework.js",
+    "size": 464093,
+    "sha256": "54a8fb68a09e6fc76e1250ab758f2bd9553a81344744d79b1c59fb0d3caa9e01"
+  },
+  {
+    "path": "Builds/Web/Build/Web.loader.js",
+    "size": 26983,
+    "sha256": "14a0087312651624fc7e682a61ed8c72a9c530f3767aba3f58ad3521300fb2b1"
+  },
+  {
+    "path": "Builds/Web/Build/Web.wasm",
+    "size": 48526898,
+    "sha256": "a5aafe3a502f04c23a35e67e180f966ae5f3a3c0ddec408daf0708faddebf307"
+  }
+]

@@ -1,0 +1,1613 @@
+[
+  {
+    "platform": "Android",
+    "name": "Tetgen",
+    "version": "1.4",
+    "license": "Tetgen Proprietary License",
+    "source": "http://wias-berlin.de/software/index.jsp?id=TetGen&lang=1",
+    "copyright": "Copyright (c) WEIERSTRASS INSTITUTE FOR APPLIED ANALYSIS AND STOCHASTICS",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Android",
+    "name": "Activity",
+    "version": "1.8.0",
+    "license": "Apache-2.0",
+    "source": "https://mvnrepository.com/artifact/androidx.activity/activity",
+    "copyright": "Copyright 2018 The Android Open Source Project",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Android",
+    "name": "Android",
+    "version": "android-12.0.0_r27",
+    "license": "Apache-2.0",
+    "source": "https://android.googlesource.com/platform/prebuilts/sdk/+refs",
+    "copyright": "Copyright (C) 2016 The Android Open Source Project",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Android",
+    "name": "astc-encoder ",
+    "version": "4.3.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/ARM-software/astc-encoder",
+    "copyright": "Copyright © 2013-2022, Arm Limited and contributors. All rights reserved.",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Android",
+    "name": "Boehm-Demers-Weiser Garbage Collector ",
+    "version": "326b5c5fb3b8b5023edc93da07e98e4bfda492df",
+    "license": "Boehm-GC",
+    "source": "https://github.com/Unity-Technologies/bdwgc/blob/unity-master/README.md#copyright",
+    "copyright": "Copyright (c) 1988, 1989 Hans-J. Boehm, Alan J. Demers Copyright (c) 1991-1996 by Xerox Corporation. All rights\nreserved. Copyright (c) 1996-1999 by Silicon Graphics. All rights reserved. Copyright (c) 1999-2011 by Hewlett-\nPackard Development Company. The files pthread_stop_world.c and pthread_support.c are also Copyright (c)\n1998 by Fergus Henderson. All rights reserved. The files Makefile.am, and configure.in are Copyright (c) 2001 by\nRed Hat Inc. All rights reserved.",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Android",
+    "name": "Boost C++ Libraries - boost",
+    "version": "1.64.0",
+    "license": "BSL-1.0",
+    "source": "https://www.boost.org/",
+    "copyright": "(C) Copyright Chuck Allison and Jeremy Siek 2001, 2002. (C) Copyright Rani Sharoni 2003.",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Android",
+    "name": "Bouncy Castle",
+    "version": "1.70",
+    "license": "MIT",
+    "source": "https://repo1.maven.org/maven2/org/bouncycastle/",
+    "copyright": "Copyright © 2013 Legion of the Bouncy Castle Inc.",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Android",
+    "name": "Box2D",
+    "version": "v2.4.0",
+    "license": "MIT",
+    "source": "https://code.google.com/archive/p/box2d/downloads",
+    "copyright": "Copyright (c) 2019 Erin Catto",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Android",
+    "name": "Box2D",
+    "version": "v3.1.1",
+    "license": "MIT",
+    "source": "https://code.google.com/archive/p/box2d/downloads",
+    "copyright": "Copyright (c) 2022 Erin Catto",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Android",
+    "name": "brotli",
+    "version": "1.0.9",
+    "license": "MIT",
+    "source": "https://github.com/google/brotli",
+    "copyright": "Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Android",
+    "name": "cityhash",
+    "version": "1.0.3",
+    "license": "MIT",
+    "source": "https://github.com/google/cityhash/blob/00b9287e8c1255b5922ef90e304d5287361b2c2a/",
+    "copyright": "NEWS\nCopyright (c) 2011 Google, Inc.",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Android",
+    "name": "Clipper ",
+    "version": "6.2.1",
+    "license": "BSL-1.0",
+    "source": "https://www.nuget.org/packages/Clipper/",
+    "copyright": "Copyright © 2010-2014 Angus Johnson",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Android",
+    "name": "CoreCore",
+    "version": "1.9.0",
+    "license": "Apache-2.0",
+    "source": "https://mvnrepository.com/artifact/androidx.core/core",
+    "copyright": "Copyright (C) 2014 The Android Open Source Project",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Android",
+    "name": "Creating efficient triangle strips",
+    "version": "2.0",
+    "license": "License for Creating efficient triangle strips",
+    "source": "https://github.com/Pierre-Terdiman/CoderCorner/tree/main/Code/Strips",
+    "copyright": "(C) 2000, Pierre Terdiman (p.terdiman@wanadoo.fr)",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Android",
+    "name": "Crunch",
+    "version": "104",
+    "license": "Zlib",
+    "source": "https://github.com/cedricpinson/crunch",
+    "copyright": "Copyright (C) 2010-2012 Rich Geldreich and Tenacious Software LLC",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Android",
+    "name": "CubeMapGen AMD",
+    "version": "1.66",
+    "license": "BSD-3-Clause",
+    "source": "https://code.google.com/archive/p/cubemapgen/",
+    "copyright": "(C) 2005 ATI Research, Inc., All rights reserved.",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Android",
+    "name": "curl",
+    "version": "8.10.1",
+    "license": "curl",
+    "source": "https://curl.se/",
+    "copyright": "Copyright (c) 1996 - 2024, Daniel Stenberg",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Android",
+    "name": "Cyan4973/xxHash",
+    "version": "0.8.0",
+    "license": "BSD-2-Clause",
+    "source": "https://cyan4973.github.io/xxHash",
+    "copyright": "Copyright (c) 2012-2020 Yann Collet",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Android",
+    "name": "DirectXTex texture processing library",
+    "version": "feb2020",
+    "license": "MIT",
+    "source": "https://github.com/microsoft/DirectXTex",
+    "copyright": "Copyright (c) Microsoft Corporation.",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Android",
+    "name": "double-conversion",
+    "version": "2.0.1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/google/double-conversion",
+    "copyright": "Copyright 2006-2012, the V8 project authors. All rights reserved",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Android",
+    "name": "erich666/jgt-code",
+    "version": "20201105-snapshot-b4e004b9",
+    "license": "MIT",
+    "source": "https://github.com/erich666/jgt-code",
+    "copyright": "Copyright (c) 2015 Eric Haines",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Android",
+    "name": "FLAC - Free Lossless Audio Codec",
+    "version": "1.3.4",
+    "license": "XIPH License (BSD)",
+    "source": "http://flac.sourceforge.net",
+    "copyright": "Copyright (C) 2001-2009 Josh Coalson Copyright (C) 2011-2016 Xiph.Org Foundation",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Android",
+    "name": "google-sparsehash",
+    "version": "1.2",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/sparsehash/sparsehash",
+    "copyright": "Copyright (c) 1998 - 2007, Google Inc. * All rights reserved",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Android",
+    "name": "google/bundletool",
+    "version": "1.17.2",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/bundletool",
+    "copyright": "Copyright (c) 2005-2022, The Android Open Source Project",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Android",
+    "name": "google/emoji-segmenter ",
+    "version": "0.4.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/emoji-segmenter",
+    "copyright": "Copyright 2019 Google LLC",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Android",
+    "name": "HarfBuzz",
+    "version": "8.0.1",
+    "license": "HarfBuzz Old-MIT License",
+    "source": "http://harfbuzz.org/",
+    "copyright": "Copyright © 2010-2022 Google, Inc. Copyright © 2015-2020 Ebrahim Byagowi Copyright © 2019,2020\nFacebook, Inc. Copyright © 2012,2015 Mozilla Foundation Copyright © 2011 Codethink Limited Copyright ©\n2008,2010 Nokia Corporation and/or its subsidiary(-ies) Copyright © 2009 Keith Stribley Copyright © 2011\nMartin Hosken and SIL International Copyright © 2007 Chris Wilson Copyright ©\n2005,2006,2020,2021,2022,2023 Behdad Esfahbod Copyright ©\n2004,2007,2008,2009,2010,2013,2021,2022,2023 Red Hat, Inc. Copyright © 1998-2005 David Turner and Werner\nLemberg Copyright © 2016 Igalia S.L. Copyright © 2022 Matthias Clasen Copyright © 2018,2021 Khaled Hosny\nCopyright © 2018,2019,2020 Adobe, Inc Copyright © 2013-2015 Alexei Podtelezhnikov",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Android",
+    "name": "ICU for C/C++ (ICU4C)",
+    "version": "73.2",
+    "license": "ICU4C License",
+    "source": "https://github.com/unicode-org/icu/",
+    "copyright": "Copyright © 1991-2023 Unicode, Inc. All rights reserved.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Android",
+    "name": "JCash/voronoi",
+    "version": "v0.9.0",
+    "license": "MIT",
+    "source": "https://github.com/JCash/voronoi#readme",
+    "copyright": "Copyright (c) 2015 Mathias Westerdahl",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Android",
+    "name": "libatomic_ops",
+    "version": "7e44a3b8dcf457207d6394e4e52e327189155e4f",
+    "license": "MIT AND Boehm-GC",
+    "source": "https://github.com/ivmai/libatomic_ops/",
+    "copyright": "Copyright (c) 1991-1994 by Xerox Corporation. All rights reserved. Copyright (c) 1996-1999 by Silicon Graphics.\nAll rights reserved. Copyright (c) 1999-2011 Hewlett-Packard Development Company, L.P . Copyright (c) 2005,\n2007 Thiemo Seufer Copyright (c) 2007 by NEC LE-IT. All rights reserved. Copyright (c) 2008-2022 Ivan Maidanski\nCopyright (c) 2009 Bradley Smith Copyright (c) 2009 by Takashi Yoshii. All rights reserved.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Android",
+    "name": "libjpeg-turbo",
+    "version": "2.1.2",
+    "license": "Zlib AND IJG AND BSD-3-Clause",
+    "source": "http://libjpeg-turbo.virtualgl.org/",
+    "copyright": "Copyright (C) 2010, Thomas G. Lane, Guido Vollbeding Copyright (C) 2009-2024 D. R. Commander . All Rights\nReserved. Copyright (C) 2015 Viktor Szathmáry. All Rights Reserved.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Android",
+    "name": "libpng",
+    "version": "v1.6.58",
+    "license": "libpng-2.0",
+    "source": "http://www.libpng.org/pub/png/libpng.html",
+    "copyright": "Copyright (c) 1995-2026 The PNG Reference Library Authors. Copyright (c) 2018-2026 Cosmin Truta. Copyright\n(c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson. Copyright (c) 1996-1997 Andreas Dilger . Copyright (c)\n1995-1996 Guy Eric Schalnat, Group 42, Inc.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Android",
+    "name": "lz4",
+    "version": "1.9.4",
+    "license": "BSD-2-Clause",
+    "source": "http://www.lz4.org",
+    "copyright": "Copyright (C) 2011-2020, Yann Collet.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Android",
+    "name": "LZMA SDK",
+    "version": "19.00",
+    "license": "Public Domain",
+    "source": "https://www.7-zip.org/sdk.html",
+    "copyright": "Author 2015-04-12 : Igor Pavlov",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Android",
+    "name": "mbed TLS",
+    "version": "3.6.6",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Mbed-TLS/mbedtls",
+    "copyright": "Copyright The Mbed TLS Contributors",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Android",
+    "name": "memononen/libtess2",
+    "version": "v1.0.2",
+    "license": "SGI-B-2.0",
+    "source": "https://github.com/memononen/libtess2",
+    "copyright": "Copyright (C) [dates of first publication] Silicon Graphics, Inc.",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Android",
+    "name": "meshoptimizer ",
+    "version": "v0.9",
+    "license": "MIT",
+    "source": "https://github.com/zeux/meshoptimizer",
+    "copyright": "Copyright (c) 2016-2018 Arseny Kapoulkine",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Android",
+    "name": "Microsoft/DirectX-Graphics-Samples",
+    "version": "v1.5-dxr",
+    "license": "MIT",
+    "source": "https://github.com/Microsoft/DirectX-Graphics-Samples",
+    "copyright": "Copyright (c) 2015 Microsoft",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Android",
+    "name": "Mono (Unity Fork)",
+    "version": "6000.3.25f1",
+    "license": "MIT",
+    "source": "https://github.com/Unity-Technologies/mono",
+    "copyright": "Copyright © 2001-2003 Ximian, Inc. Copyright © 2003-2010 Novell, Inc. Copyright © 2012 Xamarin Inc",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Android",
+    "name": "musl",
+    "version": "1.1.22",
+    "license": "MIT",
+    "source": "https://musl.libc.org/",
+    "copyright": "Copyright © 2005-2014 Rich Felker , et al.",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Android",
+    "name": "nemtrif/utfcpp",
+    "version": "v3.2.3",
+    "license": "BSL-1.0",
+    "source": "https://github.com/nemtrif/utfcpp",
+    "copyright": "Copyright 2006 Nemanja Trifunovic",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Android",
+    "name": "nghttp2",
+    "version": "1.65.0",
+    "license": "MIT",
+    "source": "https://nghttp2.org",
+    "copyright": "Copyright (c) 2012, 2014, 2015, 2016 Tatsuhiro Tsujikawa Copyright (c) 2012, 2014, 2015, 2016 nghttp2\ncontributors",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Android",
+    "name": "nothings / stb ",
+    "version": "b42009b3b9d4ca35bc703f5310eedc74f584be58",
+    "license": "Public Domain",
+    "source": "https://github.com/nothings/stb",
+    "copyright": "Copyright (c) 2017 Sean Barrett",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Android",
+    "name": "RadixRedux",
+    "version": "3806219d03fb6abc4f6c99744b55b0d1d161fc73",
+    "license": "Zlib",
+    "source": "https://github.com/Pierre-Terdiman/RadixRedux",
+    "copyright": "Copyright (c) 2018 Pierre Terdiman - http://www.codercorner .com/blog",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Android",
+    "name": "rapidjson",
+    "version": "version0.1",
+    "license": "MIT",
+    "source": "https://code.google.com/archive/p/rapidjson/downloads",
+    "copyright": "Copyright (C) 2015 THL A29 Limited, a Tencent company, and Milo Yip",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Android",
+    "name": "recastnavigation",
+    "version": "1.4",
+    "license": "Zlib",
+    "source": "https://code.google.com/archive/p/recastnavigation/downloads",
+    "copyright": "Copyright (c) 2009 Mikko Mononen memon@inside.org",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Android",
+    "name": "renderdoc",
+    "version": "v0.26",
+    "license": "MIT",
+    "source": "https://github.com/baldurk/renderdoc",
+    "copyright": "Copyright (c) 2015 Baldur Karlsson",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Android",
+    "name": "SHA-1 in C",
+    "version": "1",
+    "license": "Public Domain",
+    "source": "https://www.funet.fi/pub/crypt/hash/sha/",
+    "copyright": "Authors Steve Reid. James H. Brown. Public domain.",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Android",
+    "name": "smhasher ",
+    "version": "20160109-snapshot-61a0530f",
+    "license": "Public Domain",
+    "source": "https://github.com/aappleby/smhasher",
+    "copyright": "Author Austin Appleby",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Android",
+    "name": "smol-v",
+    "version": "4b52c165c13763051a18e80ffbc2ee436314ceb2",
+    "license": "Public Domain",
+    "source": "https://github.com/aras-p/smol-v",
+    "copyright": "Authored 2016-2020 by Aras Pranckevicius",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Android",
+    "name": "SpookyHash",
+    "version": "August 5th 2012",
+    "license": "Public Domain",
+    "source": "http://burtleburtle.net/bob/hash/spooky.html",
+    "copyright": "Author Bob Jenkins",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Android",
+    "name": "The FreeType Project",
+    "version": "2.13.3",
+    "license": "FTL",
+    "source": "https://download.savannah.gnu.org/releases/freetype/",
+    "copyright": "Copyright 1996-2002, 2006 by David Turner , Robert Wilhelm, and Werner Lemberg",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Android",
+    "name": "tinyexr ",
+    "version": "v1.0.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/syoyo/tinyexr",
+    "copyright": "Copyright (c) 2014 - 2016, Syoyo Fujita Copyright (c) 2002, Industrial Light & Magic, a division of Lucas Digital\nLtd. LLC",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Android",
+    "name": "TinyXML2",
+    "version": "11.0.0",
+    "license": "Zlib",
+    "source": "https://github.com/leethomason/tinyxml2",
+    "copyright": "Original code by Lee Thomason (www.grinninglizard.com)",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Android",
+    "name": "TLSF",
+    "version": "3.1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/mattconte/tlsf/blob/master/tlsf.h",
+    "copyright": "Copyright (c) 2006-2016, Matthew Conte",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Android",
+    "name": "UnitTest++",
+    "version": "1.4",
+    "license": "MIT",
+    "source": "https://github.com/unittest-cpp/unittest-cpp",
+    "copyright": "Copyright (c) 2006 Noel Llopis and Charles Nicholson",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Android",
+    "name": "Unity-Technologies/android-jni-bridge",
+    "version": "d822333e0c74",
+    "license": "MIT",
+    "source": "https://github.com/Unity-Technologies/android-jni-bridge",
+    "copyright": "Copyright (c) 2015, Martin Sternevald - Unity Technologies",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Android",
+    "name": "Unity-Technologies/HLSLcc",
+    "version": "20200923-snapshot-3ea1fcd6",
+    "license": "MIT AND BSD-3-Clause",
+    "source": "https://github.com/Unity-Technologies/HLSLcc",
+    "copyright": "Copyright (c) 2012 James Jones Copyright (c) 2014-2016 Unity Technologies, All Rights Reserved Copyright (c)\n2002-2008 Paul Hsieh, All rights reserved",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Android",
+    "name": "Vulkan-Headers",
+    "version": "v1.3.268",
+    "license": "Apache-2.0",
+    "source": "https://github.com/KhronosGroup/vulkan-headers.git",
+    "copyright": "Copyright (c) 2015-2023 The Khronos Group Inc.",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Android",
+    "name": "wolfpld/etcpak",
+    "version": "0.7",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/wolfpld/etcpak",
+    "copyright": "Copyright (c) 2011-2021, Bartosz Taudul <wolf@nereid.pl> All rights reserved.",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Android",
+    "name": "yoga-layout",
+    "version": "1.7.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/facebook/yoga",
+    "copyright": "Copyright (c) 2014-present, Facebook, Inc.",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Android",
+    "name": "zlib",
+    "version": "1.3",
+    "license": "Zlib",
+    "source": "http://www.zlib.net/",
+    "copyright": "(C) 1995-2022 Jean-loup Gailly and Mark Adler",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Windows",
+    "name": "Tetgen",
+    "version": "1.4",
+    "license": "Tetgen Proprietary License",
+    "source": "http://wias-berlin.de/software/index.jsp?id=TetGen&lang=1",
+    "copyright": "Copyright (c) WEIERSTRASS INSTITUTE FOR APPLIED ANALYSIS AND STOCHASTICS",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Windows",
+    "name": "A portable, fast, and free implementation of the MD5 Message-Digest Algorithm (RFC 1321)",
+    "version": "master",
+    "license": "Public Domain",
+    "source": "https://openwall.info/wiki/people/solar/software/public-domain-source-code/md5",
+    "copyright": "Copyright (C) 1991-2, RSA Data Security, Inc. Created 1991. All rights reserved.",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Windows",
+    "name": "Boehm-Demers-Weiser Garbage Collector ",
+    "version": "326b5c5fb3b8b5023edc93da07e98e4bfda492df",
+    "license": "Boehm-GC",
+    "source": "https://github.com/Unity-Technologies/bdwgc/blob/unity-master/README.md#copyright",
+    "copyright": "Copyright (c) 1988, 1989 Hans-J. Boehm, Alan J. Demers Copyright (c) 1991-1996 by Xerox Corporation. All rights\nreserved. Copyright (c) 1996-1999 by Silicon Graphics. All rights reserved. Copyright (c) 1999-2011 by Hewlett-\nPackard Development Company. The files pthread_stop_world.c and pthread_support.c are also Copyright (c)\n1998 by Fergus Henderson. All rights reserved. The files Makefile.am, and configure.in are Copyright (c) 2001 by\nRed Hat Inc. All rights reserved.",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Windows",
+    "name": "Boost C++ Libraries - boost",
+    "version": "1.64.0",
+    "license": "BSL-1.0",
+    "source": "https://www.boost.org/",
+    "copyright": "(C) Copyright Chuck Allison and Jeremy Siek 2001, 2002. (C) Copyright Rani Sharoni 2003.",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Windows",
+    "name": "Box2D",
+    "version": "v2.4.0",
+    "license": "MIT",
+    "source": "https://code.google.com/archive/p/box2d/downloads",
+    "copyright": "Copyright (c) 2019 Erin Catto",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Windows",
+    "name": "Box2D",
+    "version": "v3.1.1",
+    "license": "MIT",
+    "source": "https://code.google.com/archive/p/box2d/downloads",
+    "copyright": "Copyright (c) 2022 Erin Catto",
+    "pdf_page": 2
+  },
+  {
+    "platform": "Windows",
+    "name": "brotli",
+    "version": "1.0.9",
+    "license": "MIT",
+    "source": "https://github.com/google/brotli",
+    "copyright": "Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Windows",
+    "name": "cityhash",
+    "version": "1.0.3",
+    "license": "MIT",
+    "source": "https://github.com/google/cityhash/blob/00b9287e8c1255b5922ef90e304d5287361b2c2a/",
+    "copyright": "NEWS\nCopyright (c) 2011 Google, Inc.",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Windows",
+    "name": "Clipper ",
+    "version": "6.2.1",
+    "license": "BSL-1.0",
+    "source": "https://www.nuget.org/packages/Clipper/",
+    "copyright": "Copyright © 2010-2014 Angus Johnson",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Windows",
+    "name": "Code Project - Win32 process suspend/resume tool",
+    "version": "1.0",
+    "license": "CPOL-1.02",
+    "source": "http://www.codeproject.com/KB/threads/pausep.aspx",
+    "copyright": "Copyright © CodeProject, 1999-2022",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Windows",
+    "name": "Creating efficient triangle strips",
+    "version": "2.0",
+    "license": "License for Creating efficient triangle strips",
+    "source": "https://github.com/Pierre-Terdiman/CoderCorner/tree/main/Code/Strips",
+    "copyright": "(C) 2000, Pierre Terdiman (p.terdiman@wanadoo.fr)",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Windows",
+    "name": "Crunch",
+    "version": "104",
+    "license": "Zlib",
+    "source": "https://github.com/cedricpinson/crunch",
+    "copyright": "Copyright (C) 2010-2012 Rich Geldreich and Tenacious Software LLC",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Windows",
+    "name": "CubeMapGen AMD",
+    "version": "1.66",
+    "license": "BSD-3-Clause",
+    "source": "https://code.google.com/archive/p/cubemapgen/",
+    "copyright": "(C) 2005 ATI Research, Inc., All rights reserved.",
+    "pdf_page": 3
+  },
+  {
+    "platform": "Windows",
+    "name": "curl",
+    "version": "8.10.1",
+    "license": "curl",
+    "source": "https://curl.se/",
+    "copyright": "Copyright (c) 1996 - 2024, Daniel Stenberg",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Windows",
+    "name": "Cyan4973/xxHash",
+    "version": "0.8.0",
+    "license": "BSD-2-Clause",
+    "source": "https://cyan4973.github.io/xxHash",
+    "copyright": "Copyright (c) 2012-2020 Yann Collet",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Windows",
+    "name": "DirectXTex texture processing library",
+    "version": "feb2020",
+    "license": "MIT",
+    "source": "https://github.com/microsoft/DirectXTex",
+    "copyright": "Copyright (c) Microsoft Corporation.",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Windows",
+    "name": "double-conversion",
+    "version": "2.0.1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/google/double-conversion",
+    "copyright": "Copyright 2006-2012, the V8 project authors. All rights reserved",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Windows",
+    "name": "erich666/jgt-code",
+    "version": "20201105-snapshot-b4e004b9",
+    "license": "MIT",
+    "source": "https://github.com/erich666/jgt-code",
+    "copyright": "Copyright (c) 2015 Eric Haines",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Windows",
+    "name": "FLAC - Free Lossless Audio Codec",
+    "version": "1.3.4",
+    "license": "XIPH License (BSD)",
+    "source": "http://flac.sourceforge.net",
+    "copyright": "Copyright (C) 2001-2009 Josh Coalson Copyright (C) 2011-2016 Xiph.Org Foundation",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Windows",
+    "name": "gitlab.xiph.org/xiph/ogg",
+    "version": "v1.1.1",
+    "license": "BSD-3-Clause",
+    "source": "https://gitlab.xiph.org/xiph/ogg.git",
+    "copyright": "THE OggVorbis SOURCE CODE IS COPYRIGHT (C) 1994-2019 by the Xiph.Org Foundation https://www.xiph.org/",
+    "pdf_page": 4
+  },
+  {
+    "platform": "Windows",
+    "name": "google-sparsehash",
+    "version": "1.2",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/sparsehash/sparsehash",
+    "copyright": "Copyright (c) 1998 - 2007, Google Inc. * All rights reserved",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Windows",
+    "name": "google/emoji-segmenter ",
+    "version": "0.4.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/emoji-segmenter",
+    "copyright": "Copyright 2019 Google LLC",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Windows",
+    "name": "google/UIforETW",
+    "version": "v1.05",
+    "license": "Apache-2.0",
+    "source": "https://randomascii.wordpress.com/2015/04/14/uiforetw-windows-performance-made-",
+    "copyright": "easier/\nCopyright 2015 Google Inc. All Rights Reserved",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Windows",
+    "name": "HarfBuzz",
+    "version": "8.0.1",
+    "license": "HarfBuzz Old-MIT License",
+    "source": "http://harfbuzz.org/",
+    "copyright": "Copyright © 2010-2022 Google, Inc. Copyright © 2015-2020 Ebrahim Byagowi Copyright © 2019,2020\nFacebook, Inc. Copyright © 2012,2015 Mozilla Foundation Copyright © 2011 Codethink Limited Copyright ©\n2008,2010 Nokia Corporation and/or its subsidiary(-ies) Copyright © 2009 Keith Stribley Copyright © 2011\nMartin Hosken and SIL International Copyright © 2007 Chris Wilson Copyright ©\n2005,2006,2020,2021,2022,2023 Behdad Esfahbod Copyright ©\n2004,2007,2008,2009,2010,2013,2021,2022,2023 Red Hat, Inc. Copyright © 1998-2005 David Turner and Werner\nLemberg Copyright © 2016 Igalia S.L. Copyright © 2022 Matthias Clasen Copyright © 2018,2021 Khaled Hosny\nCopyright © 2018,2019,2020 Adobe, Inc Copyright © 2013-2015 Alexei Podtelezhnikov",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Windows",
+    "name": "ICU for C/C++ (ICU4C)",
+    "version": "73.2",
+    "license": "ICU4C License",
+    "source": "https://github.com/unicode-org/icu/",
+    "copyright": "Copyright © 1991-2023 Unicode, Inc. All rights reserved.",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Windows",
+    "name": "intel:vtune_profiler ",
+    "version": "2019-update_5",
+    "license": "BSD-3-Clause",
+    "source": "https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler",
+    "copyright": "Copyright (c) 2005-2014 Intel Corporation. All rights reserved",
+    "pdf_page": 5
+  },
+  {
+    "platform": "Windows",
+    "name": "JCash/voronoi",
+    "version": "v0.9.0",
+    "license": "MIT",
+    "source": "https://github.com/JCash/voronoi#readme",
+    "copyright": "Copyright (c) 2015 Mathias Westerdahl",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Windows",
+    "name": "JochenKalmbach/StackWalker ",
+    "version": "1.20",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/JochenKalmbach/StackWalker",
+    "copyright": ".git\nCopyright (c) 2005 - 2017, Jochen Kalmbach All rights reserved.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Windows",
+    "name": "libatomic_ops",
+    "version": "7e44a3b8dcf457207d6394e4e52e327189155e4f",
+    "license": "MIT AND Boehm-GC",
+    "source": "https://github.com/ivmai/libatomic_ops/",
+    "copyright": "Copyright (c) 1991-1994 by Xerox Corporation. All rights reserved. Copyright (c) 1996-1999 by Silicon Graphics.\nAll rights reserved. Copyright (c) 1999-2011 Hewlett-Packard Development Company, L.P . Copyright (c) 2005,\n2007 Thiemo Seufer Copyright (c) 2007 by NEC LE-IT. All rights reserved. Copyright (c) 2008-2022 Ivan Maidanski\nCopyright (c) 2009 Bradley Smith Copyright (c) 2009 by Takashi Yoshii. All rights reserved.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Windows",
+    "name": "libjpeg-turbo",
+    "version": "2.1.2",
+    "license": "Zlib AND IJG AND BSD-3-Clause",
+    "source": "http://libjpeg-turbo.virtualgl.org/",
+    "copyright": "Copyright (C) 2010, Thomas G. Lane, Guido Vollbeding Copyright (C) 2009-2024 D. R. Commander . All Rights\nReserved. Copyright (C) 2015 Viktor Szathmáry. All Rights Reserved.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Windows",
+    "name": "libpng",
+    "version": "v1.6.58",
+    "license": "libpng-2.0",
+    "source": "http://www.libpng.org/pub/png/libpng.html",
+    "copyright": "Copyright (c) 1995-2026 The PNG Reference Library Authors. Copyright (c) 2018-2026 Cosmin Truta. Copyright\n(c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson. Copyright (c) 1996-1997 Andreas Dilger . Copyright (c)\n1995-1996 Guy Eric Schalnat, Group 42, Inc.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Windows",
+    "name": "libvpx",
+    "version": "1.3.0",
+    "license": "libvpx BSD-3-Clause License with Additional IP Rights Grant (Patents)",
+    "source": "https://github.com/webmproject/libvpx",
+    "copyright": "Copyright (c) 2010, The WebM Project authors. All rights reserved.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "Windows",
+    "name": "libwebm",
+    "version": "libwebm-1.0.0.26",
+    "license": "libwebm BSD-3-Clause License with Additional IP Rights Grant (Patents)",
+    "source": "https://github.com/webmproject/libwebm",
+    "copyright": "Copyright (c) 2010, Google Inc. All rights reserved.",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Windows",
+    "name": "lz4",
+    "version": "1.9.4",
+    "license": "BSD-2-Clause",
+    "source": "http://www.lz4.org",
+    "copyright": "Copyright (C) 2011-2020, Yann Collet.",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Windows",
+    "name": "LZMA SDK",
+    "version": "19.00",
+    "license": "Public Domain",
+    "source": "https://www.7-zip.org/sdk.html",
+    "copyright": "Author 2015-04-12 : Igor Pavlov",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Windows",
+    "name": "mbed TLS",
+    "version": "3.6.6",
+    "license": "Apache-2.0",
+    "source": "https://github.com/Mbed-TLS/mbedtls",
+    "copyright": "Copyright The Mbed TLS Contributors",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Windows",
+    "name": "memononen/libtess2",
+    "version": "v1.0.2",
+    "license": "SGI-B-2.0",
+    "source": "https://github.com/memononen/libtess2",
+    "copyright": "Copyright (C) [dates of first publication] Silicon Graphics, Inc.",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Windows",
+    "name": "meshoptimizer ",
+    "version": "v0.9",
+    "license": "MIT",
+    "source": "https://github.com/zeux/meshoptimizer",
+    "copyright": "Copyright (c) 2016-2018 Arseny Kapoulkine",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Windows",
+    "name": "Microsoft.AI.DirectML",
+    "version": "1.13.1",
+    "license": "MIT",
+    "source": "https://learn.microsoft.com/en-us/windows/ai/directml/dml-version-history#version-table",
+    "copyright": "Copyright (c) Microsoft Corporation.",
+    "pdf_page": 7
+  },
+  {
+    "platform": "Windows",
+    "name": "Microsoft.Direct3D.D3D12",
+    "version": "1.618.1",
+    "license": "MIT",
+    "source": "https://www.nuget.org/packages/Microsoft.Direct3D.D3D12/",
+    "copyright": "Copyright (c) Microsoft Corporation.",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Windows",
+    "name": "Microsoft/DirectX-Graphics-Samples",
+    "version": "v1.5-dxr",
+    "license": "MIT",
+    "source": "https://github.com/Microsoft/DirectX-Graphics-Samples",
+    "copyright": "Copyright (c) 2015 Microsoft",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Windows",
+    "name": "Mono (Unity Fork)",
+    "version": "6000.3.25f1",
+    "license": "MIT",
+    "source": "https://github.com/Unity-Technologies/mono",
+    "copyright": "Copyright © 2001-2003 Ximian, Inc. Copyright © 2003-2010 Novell, Inc. Copyright © 2012 Xamarin Inc",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Windows",
+    "name": "musl",
+    "version": "1.1.22",
+    "license": "MIT",
+    "source": "https://musl.libc.org/",
+    "copyright": "Copyright © 2005-2014 Rich Felker , et al.",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Windows",
+    "name": "nemtrif/utfcpp",
+    "version": "v3.2.3",
+    "license": "BSL-1.0",
+    "source": "https://github.com/nemtrif/utfcpp",
+    "copyright": "Copyright 2006 Nemanja Trifunovic",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Windows",
+    "name": "nghttp2",
+    "version": "1.65.0",
+    "license": "MIT",
+    "source": "https://nghttp2.org",
+    "copyright": "Copyright (c) 2012, 2014, 2015, 2016 Tatsuhiro Tsujikawa Copyright (c) 2012, 2014, 2015, 2016 nghttp2\ncontributors",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Windows",
+    "name": "nothings / stb ",
+    "version": "b42009b3b9d4ca35bc703f5310eedc74f584be58",
+    "license": "Public Domain",
+    "source": "https://github.com/nothings/stb",
+    "copyright": "Copyright (c) 2017 Sean Barrett",
+    "pdf_page": 8
+  },
+  {
+    "platform": "Windows",
+    "name": "RadixRedux",
+    "version": "3806219d03fb6abc4f6c99744b55b0d1d161fc73",
+    "license": "Zlib",
+    "source": "https://github.com/Pierre-Terdiman/RadixRedux",
+    "copyright": "Copyright (c) 2018 Pierre Terdiman - http://www.codercorner .com/blog",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Windows",
+    "name": "rapidjson",
+    "version": "version0.1",
+    "license": "MIT",
+    "source": "https://code.google.com/archive/p/rapidjson/downloads",
+    "copyright": "Copyright (C) 2015 THL A29 Limited, a Tencent company, and Milo Yip",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Windows",
+    "name": "recastnavigation",
+    "version": "1.4",
+    "license": "Zlib",
+    "source": "https://code.google.com/archive/p/recastnavigation/downloads",
+    "copyright": "Copyright (c) 2009 Mikko Mononen memon@inside.org",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Windows",
+    "name": "renderdoc",
+    "version": "v0.26",
+    "license": "MIT",
+    "source": "https://github.com/baldurk/renderdoc",
+    "copyright": "Copyright (c) 2015 Baldur Karlsson",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Windows",
+    "name": "smhasher ",
+    "version": "20160109-snapshot-61a0530f",
+    "license": "Public Domain",
+    "source": "https://github.com/aappleby/smhasher",
+    "copyright": "Author Austin Appleby",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Windows",
+    "name": "smol-v",
+    "version": "4b52c165c13763051a18e80ffbc2ee436314ceb2",
+    "license": "Public Domain",
+    "source": "https://github.com/aras-p/smol-v",
+    "copyright": "Authored 2016-2020 by Aras Pranckevicius",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Windows",
+    "name": "SpookyHash",
+    "version": "August 5th 2012",
+    "license": "Public Domain",
+    "source": "http://burtleburtle.net/bob/hash/spooky.html",
+    "copyright": "Author Bob Jenkins",
+    "pdf_page": 9
+  },
+  {
+    "platform": "Windows",
+    "name": "SQLite",
+    "version": "3.50.0",
+    "license": "blessing",
+    "source": "http://sqlite.org/",
+    "copyright": "SQLite code authors",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Windows",
+    "name": "stbrumme/crc32",
+    "version": "crc32_v5",
+    "license": "Zlib",
+    "source": "https://github.com/stbrumme/crc32",
+    "copyright": "Copyright (c) 2011-2015 Stephan Brumme. All rights reserved.",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Windows",
+    "name": "The FreeType Project",
+    "version": "2.13.3",
+    "license": "FTL",
+    "source": "https://download.savannah.gnu.org/releases/freetype/",
+    "copyright": "Copyright 1996-2002, 2006 by David Turner , Robert Wilhelm, and Werner Lemberg",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Windows",
+    "name": "tinyexr ",
+    "version": "v1.0.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/syoyo/tinyexr",
+    "copyright": "Copyright (c) 2014 - 2016, Syoyo Fujita Copyright (c) 2002, Industrial Light & Magic, a division of Lucas Digital\nLtd. LLC",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Windows",
+    "name": "TLSF",
+    "version": "3.1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/mattconte/tlsf/blob/master/tlsf.h",
+    "copyright": "Copyright (c) 2006-2016, Matthew Conte",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Windows",
+    "name": "udis86",
+    "version": "v1.7.2",
+    "license": "BSD-2-Clause",
+    "source": "http://sourceforge.net/projects/udis86",
+    "copyright": "Copyright (c) 2002-2012, Vivek Thampi <vivek.mt@gmail.com>",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Windows",
+    "name": "UnitTest++",
+    "version": "1.4",
+    "license": "MIT",
+    "source": "https://github.com/unittest-cpp/unittest-cpp",
+    "copyright": "Copyright (c) 2006 Noel Llopis and Charles Nicholson",
+    "pdf_page": 10
+  },
+  {
+    "platform": "Windows",
+    "name": "Unity-Technologies/HLSLcc",
+    "version": "20200923-snapshot-3ea1fcd6",
+    "license": "MIT AND BSD-3-Clause",
+    "source": "https://github.com/Unity-Technologies/HLSLcc",
+    "copyright": "Copyright (c) 2012 James Jones Copyright (c) 2014-2016 Unity Technologies, All Rights Reserved Copyright (c)\n2002-2008 Paul Hsieh, All rights reserved",
+    "pdf_page": 11
+  },
+  {
+    "platform": "Windows",
+    "name": "videoInput",
+    "version": "Legacy-0.1995",
+    "license": "Public Domain",
+    "source": "https://github.com/ofTheo/videoInput",
+    "copyright": "Author Theodore Watson theo.watson@gmail.com",
+    "pdf_page": 11
+  },
+  {
+    "platform": "Windows",
+    "name": "VRPN",
+    "version": "version_07.31",
+    "license": "BSL-1.0",
+    "source": "https://github.com/vrpn/vrpn",
+    "copyright": "Copyright Iowa State University 2013. Copyright University of North Carolina at Chapel Hill 2011",
+    "pdf_page": 11
+  },
+  {
+    "platform": "Windows",
+    "name": "Vulkan-Headers",
+    "version": "v1.3.268",
+    "license": "Apache-2.0",
+    "source": "https://github.com/KhronosGroup/vulkan-headers.git",
+    "copyright": "Copyright (c) 2015-2023 The Khronos Group Inc.",
+    "pdf_page": 11
+  },
+  {
+    "platform": "Windows",
+    "name": "yoga-layout",
+    "version": "1.7.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/facebook/yoga",
+    "copyright": "Copyright (c) 2014-present, Facebook, Inc.",
+    "pdf_page": 11
+  },
+  {
+    "platform": "Windows",
+    "name": "zlib",
+    "version": "1.3",
+    "license": "Zlib",
+    "source": "http://www.zlib.net/",
+    "copyright": "(C) 1995-2022 Jean-loup Gailly and Mark Adler",
+    "pdf_page": 11
+  },
+  {
+    "platform": "WebGL",
+    "name": "Tetgen",
+    "version": "1.4",
+    "license": "Tetgen Proprietary License",
+    "source": "http://wias-berlin.de/software/index.jsp?id=TetGen&lang=1",
+    "copyright": "Copyright (c) WEIERSTRASS INSTITUTE FOR APPLIED ANALYSIS AND STOCHASTICS",
+    "pdf_page": 2
+  },
+  {
+    "platform": "WebGL",
+    "name": "astc-encoder ",
+    "version": "4.3.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/ARM-software/astc-encoder",
+    "copyright": "Copyright © 2013-2022, Arm Limited and contributors. All rights reserved.",
+    "pdf_page": 2
+  },
+  {
+    "platform": "WebGL",
+    "name": "Boehm-Demers-Weiser Garbage Collector ",
+    "version": "326b5c5fb3b8b5023edc93da07e98e4bfda492df",
+    "license": "Boehm-GC",
+    "source": "https://github.com/Unity-Technologies/bdwgc/blob/unity-master/README.md#copyright",
+    "copyright": "Copyright (c) 1988, 1989 Hans-J. Boehm, Alan J. Demers Copyright (c) 1991-1996 by Xerox Corporation. All rights\nreserved. Copyright (c) 1996-1999 by Silicon Graphics. All rights reserved. Copyright (c) 1999-2011 by Hewlett-\nPackard Development Company. The files pthread_stop_world.c and pthread_support.c are also Copyright (c)\n1998 by Fergus Henderson. All rights reserved. The files Makefile.am, and configure.in are Copyright (c) 2001 by\nRed Hat Inc. All rights reserved.",
+    "pdf_page": 2
+  },
+  {
+    "platform": "WebGL",
+    "name": "Boost C++ Libraries - boost",
+    "version": "1.64.0",
+    "license": "BSL-1.0",
+    "source": "https://www.boost.org/",
+    "copyright": "(C) Copyright Chuck Allison and Jeremy Siek 2001, 2002. (C) Copyright Rani Sharoni 2003.",
+    "pdf_page": 2
+  },
+  {
+    "platform": "WebGL",
+    "name": "Box2D",
+    "version": "v2.4.0",
+    "license": "MIT",
+    "source": "https://code.google.com/archive/p/box2d/downloads",
+    "copyright": "Copyright (c) 2019 Erin Catto",
+    "pdf_page": 2
+  },
+  {
+    "platform": "WebGL",
+    "name": "Box2D",
+    "version": "v3.1.1",
+    "license": "MIT",
+    "source": "https://code.google.com/archive/p/box2d/downloads",
+    "copyright": "Copyright (c) 2022 Erin Catto",
+    "pdf_page": 2
+  },
+  {
+    "platform": "WebGL",
+    "name": "brotli",
+    "version": "1.0.9",
+    "license": "MIT",
+    "source": "https://github.com/google/brotli",
+    "copyright": "Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.",
+    "pdf_page": 3
+  },
+  {
+    "platform": "WebGL",
+    "name": "cityhash",
+    "version": "1.0.3",
+    "license": "MIT",
+    "source": "https://github.com/google/cityhash/blob/00b9287e8c1255b5922ef90e304d5287361b2c2a/",
+    "copyright": "NEWS\nCopyright (c) 2011 Google, Inc.",
+    "pdf_page": 3
+  },
+  {
+    "platform": "WebGL",
+    "name": "Clipper ",
+    "version": "6.2.1",
+    "license": "BSL-1.0",
+    "source": "https://www.nuget.org/packages/Clipper/",
+    "copyright": "Copyright © 2010-2014 Angus Johnson",
+    "pdf_page": 3
+  },
+  {
+    "platform": "WebGL",
+    "name": "Creating efficient triangle strips",
+    "version": "2.0",
+    "license": "License for Creating efficient triangle strips",
+    "source": "https://github.com/Pierre-Terdiman/CoderCorner/tree/main/Code/Strips",
+    "copyright": "(C) 2000, Pierre Terdiman (p.terdiman@wanadoo.fr)",
+    "pdf_page": 3
+  },
+  {
+    "platform": "WebGL",
+    "name": "Crunch",
+    "version": "104",
+    "license": "Zlib",
+    "source": "https://github.com/cedricpinson/crunch",
+    "copyright": "Copyright (C) 2010-2012 Rich Geldreich and Tenacious Software LLC",
+    "pdf_page": 3
+  },
+  {
+    "platform": "WebGL",
+    "name": "CubeMapGen AMD",
+    "version": "1.66",
+    "license": "BSD-3-Clause",
+    "source": "https://code.google.com/archive/p/cubemapgen/",
+    "copyright": "(C) 2005 ATI Research, Inc., All rights reserved.",
+    "pdf_page": 3
+  },
+  {
+    "platform": "WebGL",
+    "name": "Cyan4973/xxHash",
+    "version": "0.8.0",
+    "license": "BSD-2-Clause",
+    "source": "https://cyan4973.github.io/xxHash",
+    "copyright": "Copyright (c) 2012-2020 Yann Collet",
+    "pdf_page": 3
+  },
+  {
+    "platform": "WebGL",
+    "name": "dawn/dawn",
+    "version": "1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/google/dawn",
+    "copyright": "Copyright 2017-2024 The Dawn & Tint Authors",
+    "pdf_page": 4
+  },
+  {
+    "platform": "WebGL",
+    "name": "DirectXTex texture processing library",
+    "version": "feb2020",
+    "license": "MIT",
+    "source": "https://github.com/microsoft/DirectXTex",
+    "copyright": "Copyright (c) Microsoft Corporation.",
+    "pdf_page": 4
+  },
+  {
+    "platform": "WebGL",
+    "name": "double-conversion",
+    "version": "2.0.1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/google/double-conversion",
+    "copyright": "Copyright 2006-2012, the V8 project authors. All rights reserved",
+    "pdf_page": 4
+  },
+  {
+    "platform": "WebGL",
+    "name": "emscripten-core/emscripten",
+    "version": "3.1.38",
+    "license": "MIT",
+    "source": "https://github.com/emscripten-core/emscripten",
+    "copyright": "Copyright (c) 2010-2014 Emscripten authors",
+    "pdf_page": 4
+  },
+  {
+    "platform": "WebGL",
+    "name": "erich666/jgt-code",
+    "version": "20201105-snapshot-b4e004b9",
+    "license": "MIT",
+    "source": "https://github.com/erich666/jgt-code",
+    "copyright": "Copyright (c) 2015 Eric Haines",
+    "pdf_page": 4
+  },
+  {
+    "platform": "WebGL",
+    "name": "FLAC - Free Lossless Audio Codec",
+    "version": "1.3.4",
+    "license": "XIPH License (BSD)",
+    "source": "http://flac.sourceforge.net",
+    "copyright": "Copyright (C) 2001-2009 Josh Coalson Copyright (C) 2011-2016 Xiph.Org Foundation",
+    "pdf_page": 4
+  },
+  {
+    "platform": "WebGL",
+    "name": "google-sparsehash",
+    "version": "1.2",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/sparsehash/sparsehash",
+    "copyright": "Copyright (c) 1998 - 2007, Google Inc. * All rights reserved",
+    "pdf_page": 4
+  },
+  {
+    "platform": "WebGL",
+    "name": "google/emoji-segmenter ",
+    "version": "0.4.0",
+    "license": "Apache-2.0",
+    "source": "https://github.com/google/emoji-segmenter",
+    "copyright": "Copyright 2019 Google LLC",
+    "pdf_page": 5
+  },
+  {
+    "platform": "WebGL",
+    "name": "google/UIforETW",
+    "version": "v1.05",
+    "license": "Apache-2.0",
+    "source": "https://randomascii.wordpress.com/2015/04/14/uiforetw-windows-performance-made-",
+    "copyright": "easier/\nCopyright 2015 Google Inc. All Rights Reserved",
+    "pdf_page": 5
+  },
+  {
+    "platform": "WebGL",
+    "name": "HarfBuzz",
+    "version": "8.0.1",
+    "license": "HarfBuzz Old-MIT License",
+    "source": "http://harfbuzz.org/",
+    "copyright": "Copyright © 2010-2022 Google, Inc. Copyright © 2015-2020 Ebrahim Byagowi Copyright © 2019,2020\nFacebook, Inc. Copyright © 2012,2015 Mozilla Foundation Copyright © 2011 Codethink Limited Copyright ©\n2008,2010 Nokia Corporation and/or its subsidiary(-ies) Copyright © 2009 Keith Stribley Copyright © 2011\nMartin Hosken and SIL International Copyright © 2007 Chris Wilson Copyright ©\n2005,2006,2020,2021,2022,2023 Behdad Esfahbod Copyright ©\n2004,2007,2008,2009,2010,2013,2021,2022,2023 Red Hat, Inc. Copyright © 1998-2005 David Turner and Werner\nLemberg Copyright © 2016 Igalia S.L. Copyright © 2022 Matthias Clasen Copyright © 2018,2021 Khaled Hosny\nCopyright © 2018,2019,2020 Adobe, Inc Copyright © 2013-2015 Alexei Podtelezhnikov",
+    "pdf_page": 5
+  },
+  {
+    "platform": "WebGL",
+    "name": "ICU for C/C++ (ICU4C)",
+    "version": "73.2",
+    "license": "ICU4C License",
+    "source": "https://github.com/unicode-org/icu/",
+    "copyright": "Copyright © 1991-2023 Unicode, Inc. All rights reserved.",
+    "pdf_page": 5
+  },
+  {
+    "platform": "WebGL",
+    "name": "JCash/voronoi",
+    "version": "v0.9.0",
+    "license": "MIT",
+    "source": "https://github.com/JCash/voronoi#readme",
+    "copyright": "Copyright (c) 2015 Mathias Westerdahl",
+    "pdf_page": 5
+  },
+  {
+    "platform": "WebGL",
+    "name": "libatomic_ops",
+    "version": "7e44a3b8dcf457207d6394e4e52e327189155e4f",
+    "license": "MIT AND Boehm-GC",
+    "source": "https://github.com/ivmai/libatomic_ops/",
+    "copyright": "Copyright (c) 1991-1994 by Xerox Corporation. All rights reserved. Copyright (c) 1996-1999 by Silicon Graphics.\nAll rights reserved. Copyright (c) 1999-2011 Hewlett-Packard Development Company, L.P . Copyright (c) 2005,\n2007 Thiemo Seufer Copyright (c) 2007 by NEC LE-IT. All rights reserved. Copyright (c) 2008-2022 Ivan Maidanski\nCopyright (c) 2009 Bradley Smith Copyright (c) 2009 by Takashi Yoshii. All rights reserved.",
+    "pdf_page": 5
+  },
+  {
+    "platform": "WebGL",
+    "name": "libjpeg-turbo",
+    "version": "2.1.2",
+    "license": "Zlib AND IJG AND BSD-3-Clause",
+    "source": "http://libjpeg-turbo.virtualgl.org/",
+    "copyright": "Copyright (C) 2010, Thomas G. Lane, Guido Vollbeding Copyright (C) 2009-2024 D. R. Commander . All Rights\nReserved. Copyright (C) 2015 Viktor Szathmáry. All Rights Reserved.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "WebGL",
+    "name": "libpng",
+    "version": "v1.6.58",
+    "license": "libpng-2.0",
+    "source": "http://www.libpng.org/pub/png/libpng.html",
+    "copyright": "Copyright (c) 1995-2026 The PNG Reference Library Authors. Copyright (c) 2018-2026 Cosmin Truta. Copyright\n(c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson. Copyright (c) 1996-1997 Andreas Dilger . Copyright (c)\n1995-1996 Guy Eric Schalnat, Group 42, Inc.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "WebGL",
+    "name": "lz4",
+    "version": "1.9.4",
+    "license": "BSD-2-Clause",
+    "source": "http://www.lz4.org",
+    "copyright": "Copyright (C) 2011-2020, Yann Collet.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "WebGL",
+    "name": "LZMA SDK",
+    "version": "19.00",
+    "license": "Public Domain",
+    "source": "https://www.7-zip.org/sdk.html",
+    "copyright": "Author 2015-04-12 : Igor Pavlov",
+    "pdf_page": 6
+  },
+  {
+    "platform": "WebGL",
+    "name": "memononen/libtess2",
+    "version": "v1.0.2",
+    "license": "SGI-B-2.0",
+    "source": "https://github.com/memononen/libtess2",
+    "copyright": "Copyright (C) [dates of first publication] Silicon Graphics, Inc.",
+    "pdf_page": 6
+  },
+  {
+    "platform": "WebGL",
+    "name": "meshoptimizer ",
+    "version": "v0.9",
+    "license": "MIT",
+    "source": "https://github.com/zeux/meshoptimizer",
+    "copyright": "Copyright (c) 2016-2018 Arseny Kapoulkine",
+    "pdf_page": 6
+  },
+  {
+    "platform": "WebGL",
+    "name": "Microsoft/DirectX-Graphics-Samples",
+    "version": "v1.5-dxr",
+    "license": "MIT",
+    "source": "https://github.com/Microsoft/DirectX-Graphics-Samples",
+    "copyright": "Copyright (c) 2015 Microsoft",
+    "pdf_page": 6
+  },
+  {
+    "platform": "WebGL",
+    "name": "Mono (Unity Fork)",
+    "version": "6000.3.25f1",
+    "license": "MIT",
+    "source": "https://github.com/Unity-Technologies/mono",
+    "copyright": "Copyright © 2001-2003 Ximian, Inc. Copyright © 2003-2010 Novell, Inc. Copyright © 2012 Xamarin Inc",
+    "pdf_page": 7
+  },
+  {
+    "platform": "WebGL",
+    "name": "musl",
+    "version": "1.1.22",
+    "license": "MIT",
+    "source": "https://musl.libc.org/",
+    "copyright": "Copyright © 2005-2014 Rich Felker , et al.",
+    "pdf_page": 7
+  },
+  {
+    "platform": "WebGL",
+    "name": "nemtrif/utfcpp",
+    "version": "v3.2.3",
+    "license": "BSL-1.0",
+    "source": "https://github.com/nemtrif/utfcpp",
+    "copyright": "Copyright 2006 Nemanja Trifunovic",
+    "pdf_page": 7
+  },
+  {
+    "platform": "WebGL",
+    "name": "nothings / stb ",
+    "version": "b42009b3b9d4ca35bc703f5310eedc74f584be58",
+    "license": "Public Domain",
+    "source": "https://github.com/nothings/stb",
+    "copyright": "Copyright (c) 2017 Sean Barrett",
+    "pdf_page": 7
+  },
+  {
+    "platform": "WebGL",
+    "name": "RadixRedux",
+    "version": "3806219d03fb6abc4f6c99744b55b0d1d161fc73",
+    "license": "Zlib",
+    "source": "https://github.com/Pierre-Terdiman/RadixRedux",
+    "copyright": "Copyright (c) 2018 Pierre Terdiman - http://www.codercorner .com/blog",
+    "pdf_page": 7
+  },
+  {
+    "platform": "WebGL",
+    "name": "rapidjson",
+    "version": "version0.1",
+    "license": "MIT",
+    "source": "https://code.google.com/archive/p/rapidjson/downloads",
+    "copyright": "Copyright (C) 2015 THL A29 Limited, a Tencent company, and Milo Yip",
+    "pdf_page": 7
+  },
+  {
+    "platform": "WebGL",
+    "name": "recastnavigation",
+    "version": "1.4",
+    "license": "Zlib",
+    "source": "https://code.google.com/archive/p/recastnavigation/downloads",
+    "copyright": "Copyright (c) 2009 Mikko Mononen memon@inside.org",
+    "pdf_page": 7
+  },
+  {
+    "platform": "WebGL",
+    "name": "renderdoc",
+    "version": "v0.26",
+    "license": "MIT",
+    "source": "https://github.com/baldurk/renderdoc",
+    "copyright": "Copyright (c) 2015 Baldur Karlsson",
+    "pdf_page": 8
+  },
+  {
+    "platform": "WebGL",
+    "name": "SHA-1 in C",
+    "version": "1",
+    "license": "Public Domain",
+    "source": "https://www.funet.fi/pub/crypt/hash/sha/",
+    "copyright": "Authors Steve Reid. James H. Brown. Public domain.",
+    "pdf_page": 8
+  },
+  {
+    "platform": "WebGL",
+    "name": "smhasher ",
+    "version": "20160109-snapshot-61a0530f",
+    "license": "Public Domain",
+    "source": "https://github.com/aappleby/smhasher",
+    "copyright": "Author Austin Appleby",
+    "pdf_page": 8
+  },
+  {
+    "platform": "WebGL",
+    "name": "SpookyHash",
+    "version": "August 5th 2012",
+    "license": "Public Domain",
+    "source": "http://burtleburtle.net/bob/hash/spooky.html",
+    "copyright": "Author Bob Jenkins",
+    "pdf_page": 8
+  },
+  {
+    "platform": "WebGL",
+    "name": "The FreeType Project",
+    "version": "2.13.3",
+    "license": "FTL",
+    "source": "https://download.savannah.gnu.org/releases/freetype/",
+    "copyright": "Copyright 1996-2002, 2006 by David Turner , Robert Wilhelm, and Werner Lemberg",
+    "pdf_page": 8
+  },
+  {
+    "platform": "WebGL",
+    "name": "tinyexr ",
+    "version": "v1.0.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/syoyo/tinyexr",
+    "copyright": "Copyright (c) 2014 - 2016, Syoyo Fujita Copyright (c) 2002, Industrial Light & Magic, a division of Lucas Digital\nLtd. LLC",
+    "pdf_page": 8
+  },
+  {
+    "platform": "WebGL",
+    "name": "TLSF",
+    "version": "3.1",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/mattconte/tlsf/blob/master/tlsf.h",
+    "copyright": "Copyright (c) 2006-2016, Matthew Conte",
+    "pdf_page": 8
+  },
+  {
+    "platform": "WebGL",
+    "name": "UglifyJS",
+    "version": "3.17.0",
+    "license": "BSD-2-Clause",
+    "source": "http://lisperator",
+    "copyright": ".net/uglifyjs/\nCopyright 2012-2019 (c) Mihai Bazon <mihai.bazon@gmail.com>",
+    "pdf_page": 9
+  },
+  {
+    "platform": "WebGL",
+    "name": "UnitTest++",
+    "version": "1.4",
+    "license": "MIT",
+    "source": "https://github.com/unittest-cpp/unittest-cpp",
+    "copyright": "Copyright (c) 2006 Noel Llopis and Charles Nicholson",
+    "pdf_page": 9
+  },
+  {
+    "platform": "WebGL",
+    "name": "Unity-Technologies/HLSLcc",
+    "version": "20200923-snapshot-3ea1fcd6",
+    "license": "MIT AND BSD-3-Clause",
+    "source": "https://github.com/Unity-Technologies/HLSLcc",
+    "copyright": "Copyright (c) 2012 James Jones Copyright (c) 2014-2016 Unity Technologies, All Rights Reserved Copyright (c)\n2002-2008 Paul Hsieh, All rights reserved",
+    "pdf_page": 9
+  },
+  {
+    "platform": "WebGL",
+    "name": "yoga-layout",
+    "version": "1.7.0",
+    "license": "BSD-3-Clause",
+    "source": "https://github.com/facebook/yoga",
+    "copyright": "Copyright (c) 2014-present, Facebook, Inc.",
+    "pdf_page": 9
+  },
+  {
+    "platform": "WebGL",
+    "name": "zlib",
+    "version": "1.3",
+    "license": "Zlib",
+    "source": "http://www.zlib.net/",
+    "copyright": "(C) 1995-2022 Jean-loup Gailly and Mark Adler",
+    "pdf_page": 9
+  }
+]

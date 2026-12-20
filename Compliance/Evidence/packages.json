@@ -1,0 +1,2802 @@
+[
+  {
+    "name": "com.unity.2d.animation",
+    "version": "13.0.6",
+    "lock": {
+      "version": "13.0.6",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.2d.common": "12.0.4",
+        "com.unity.2d.sprite": "1.0.0",
+        "com.unity.collections": "2.4.3",
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.modules.uielements": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.2d.animation@cd6c3841e39a",
+    "metadata": {
+      "name": "com.unity.2d.animation",
+      "version": "13.0.6",
+      "unity": "6000.3",
+      "displayName": "2D Animation",
+      "description": "2D Animation provides all the necessary tooling and runtime components for skeletal animation using Sprites.",
+      "keywords": [
+        "2d",
+        "animation"
+      ],
+      "category": "2D",
+      "dependencies": {
+        "com.unity.2d.common": "12.0.4",
+        "com.unity.2d.sprite": "1.0.0",
+        "com.unity.collections": "2.4.3",
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.modules.uielements": "1.0.0"
+      },
+      "relatedPackages": {
+        "com.unity.2d.animation.tests": "13.0.6",
+        "com.unity.2d.common.tests": "12.0.4",
+        "com.unity.2d.psdimporter": "12.0.2"
+      },
+      "samples": [
+        {
+          "displayName": "Samples",
+          "description": "Various 2D Animation sample scenes to show different usage of the 2D Animation tooling for various outcomes.",
+          "path": "Samples~/AnimationSamples"
+        }
+      ],
+      "repository": {
+        "revision": "c09ee6448426cbd5b4480dd8260c52dced9b4e39",
+        "type": "git",
+        "url": "https://github.cds.internal.unity3d.com/unity/2d.git"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.2d.animation@13.0/manual/index.html",
+      "_upm": {
+        "changelog": "### Fixed\n- Prevent zero-length Create Bone in Skinning Editor. (UUM-141108)\n- Fix \"Assertion failed\" error when pressing \"Generate For All Visible\" in Skinning Editor while in Sprite Sheet mode on a character-enabled asset. (UUM-141080)\n- Fix exceptions thrown by IKManager2D when an IK chain's transforms become invalid in the Editor. (UUM-141452)\n- Fix SpriteSkin bone reassignment in the Inspector leaving SpriteSkinData.boneTransformId pointing at freed memory by refreshing the slice after CacheBoneTransformIds reallocates m_BoneTransformId. (UUM-143004)\n- Fix Auto Rebind losing bone assignments for sprites with disconnected bone chains by setting the Sprite Skin's own GameObject as the Root Bone when using Create Bones, instead of the first bone. (UUM-141613)\n- Fix Generate Weights producing all-default weights when a bone lies on a mesh edge, by not emitting the zero-area triangle that made the weight solver fail. (UUM-144911)\n- Fix editing a bone's Name or Depth in the Skinning Editor's Bone Inspector not being reverted by Undo/Redo. (UUM-144625)\n- Fix the Skinning Editor's Toggle Tool Text shortcut conflicting with another shortcut by changing its default from Shift + \\` to Alt + \\`. (UUM-145680)\n- Fix Skinning Editor toolbar tool text overflowing the buttons when the window is narrowed, by stopping the tool palette from shrinking below its width and floating the right-side panels instead of letting them squeeze the toolbar. (UUM-145864)\n- Fix Create Bones assigning a Root Bone to a Sprite Skin whose Sprite has no bones, which disabled the Create Bones button and reported a Bind Poses / Transforms count mismatch after the Sprite was later rigged. (UUM-146968)\n- Fix Sprite Resolver Inspector resetting the Category to \"No Category\" when selecting a Category that contains no Labels. (UUM-145993)\n- Fix the Skinning Editor allocating increasing amounts of garbage every repaint while the Visibility panel is open. (UUM-147565)\n- Fix a \"No script asset for SpriteVisibilityToolData\" warning logged when undoing in Play Mode with a character open in the Skinning Editor, by giving each editor-only Skinning Cache object its own matching-named file so Unity can resolve its script. (UUM-147151)\n\n### Changed\n- Moving a bone with the Skinning Editor's Preview Pose tool no longer rotates and stretches the parent bone to keep the chain connected, matching how bone Transforms behave in the Scene view. (UUM-146866)"
+      },
+      "_fingerprint": "cd6c3841e39a6b6df9c6ac0e708819e2176a6810"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.2d.animation@cd6c3841e39a/LICENSE.md",
+        "sha256": "8fed8a73314ce7cbdb7e29f62c15aa59a423b338b1538d69f6c118b59cad30c7"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.2d.animation@cd6c3841e39a/Third Party Notices.md",
+        "sha256": "6f02e6f1b16df2a0b1290b2631c1e9c242c351308d23f79449ffd836db86a2e5"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.2d.animation@cd6c3841e39a/Samples~/AnimationSamples/LICENSE.md",
+        "sha256": "2fc5dddd502da23b6ac54e5c1c4db214a9103a9cb27b0e586d476eecba7901fc"
+      }
+    ],
+    "license_summary": "com.unity.2d.animation copyright © 2023 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects (see https://unity3d.com/legal/licenses/unity_companion_license).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions."
+  },
+  {
+    "name": "com.unity.2d.aseprite",
+    "version": "3.0.2",
+    "lock": {
+      "version": "3.0.2",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.2d.common": "12.0.3",
+        "com.unity.2d.sprite": "1.0.0",
+        "com.unity.2d.tilemap": "1.0.0",
+        "com.unity.mathematics": "1.2.6",
+        "com.unity.modules.animation": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.2d.aseprite@20edb5643ab5",
+    "metadata": {
+      "name": "com.unity.2d.aseprite",
+      "version": "3.0.2",
+      "unity": "6000.3",
+      "unityRelease": "0a2",
+      "displayName": "2D Aseprite Importer",
+      "description": "2D Aseprite Importer is a package which enables the import of .aseprite files from the Pixel Art tool Aseprite.",
+      "keywords": [
+        "2d",
+        "Aseprite",
+        "Pixel",
+        "Art",
+        "assetimporter"
+      ],
+      "category": "2D",
+      "dependencies": {
+        "com.unity.2d.sprite": "1.0.0",
+        "com.unity.2d.tilemap": "1.0.0",
+        "com.unity.2d.common": "12.0.3",
+        "com.unity.mathematics": "1.2.6",
+        "com.unity.modules.animation": "1.0.0"
+      },
+      "relatedPackages": {
+        "com.unity.2d.aseprite.tests": "3.0.2"
+      },
+      "repository": {
+        "revision": "1c0d005509ddec9deb2799abc968db66924c087e",
+        "type": "git",
+        "url": "https://github.cds.internal.unity3d.com/unity/2d.git"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.2d.aseprite@3.0/manual/index.html",
+      "_upm": {
+        "changelog": "### Fixed\n- Reduced the size of the buttons in the Export asset window. (UUM-132863)\n- Fixed an issue where the editor would display errors when reverting changes to the Import Mode in the inspector. (UUM-132892)\n- Fixed an issue where changes to the Pivot Alignment in the inspector could not be reverted. (UUM-132868)\n- Fixed an issue where new lines and white spaces would create unusable animation events. (UUM-133339)\n- Fixed an issue where you could not change an Aseprite file containing tile data to AnimatedSprite import mode. (UUM-135150)\n\n### Changed\n- Align online documentation URLs: package docs to @3.0; Unity Manual/Script Reference links to Unity 6000.3."
+      },
+      "_fingerprint": "20edb5643ab59e7b1107541ab66691c4d5282cc8"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.2d.aseprite@20edb5643ab5/LICENSE.md",
+        "sha256": "1672b1571fbd5b0675833bc732d1c28f5b8b2e1870532940e66f4fd2ceebabef"
+      }
+    ],
+    "license_summary": "com.unity.2d.aseprite copyright © 2025 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects (see https://unity3d.com/legal/licenses/unity_companion_license).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.2d.common",
+    "version": "12.0.4",
+    "lock": {
+      "version": "12.0.4",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.burst": "1.8.4",
+        "com.unity.2d.sprite": "1.0.0",
+        "com.unity.collections": "2.4.3",
+        "com.unity.mathematics": "1.1.0",
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.modules.uielements": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.2d.common@3e42aeccb30d",
+    "metadata": {
+      "name": "com.unity.2d.common",
+      "displayName": "2D Common",
+      "version": "12.0.4",
+      "unity": "6000.3",
+      "description": "2D Common is a package that contains shared functionalities that are used by most of the other 2D packages.",
+      "keywords": [
+        "2d"
+      ],
+      "category": "2D",
+      "dependencies": {
+        "com.unity.collections": "2.4.3",
+        "com.unity.2d.sprite": "1.0.0",
+        "com.unity.mathematics": "1.1.0",
+        "com.unity.modules.imageconversion": "1.0.0",
+        "com.unity.modules.uielements": "1.0.0",
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.burst": "1.8.4"
+      },
+      "samples": [
+        {
+          "displayName": "Sprite Atlas Samples",
+          "description": "Samples to get started with SpriteAtlas",
+          "path": "Samples~/SpriteAtlas"
+        }
+      ],
+      "relatedPackages": {
+        "com.unity.2d.common.tests": "12.0.4"
+      },
+      "unityRelease": "0a2",
+      "repository": {
+        "revision": "c09ee6448426cbd5b4480dd8260c52dced9b4e39",
+        "type": "git",
+        "url": "https://github.cds.internal.unity3d.com/unity/2d.git"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.2d.common@12.0/manual/index.html",
+      "_upm": {
+        "changelog": "### Fixed\n- Fixes for internal APIs."
+      },
+      "_fingerprint": "3e42aeccb30d663c0e27cad062507d5603247d7a"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.2d.common@3e42aeccb30d/LICENSE.md",
+        "sha256": "675c5d9491e347cbbab1397047911590df8011babbe3827b8e284947a2ee8b32"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.2d.common@3e42aeccb30d/Third Party Notices.md",
+        "sha256": "58a289404145a3b30c8c3bbc8f4807d3cbe495a72a5bc50896258e21f5506a4e"
+      }
+    ],
+    "license_summary": "com.unity.2d.common copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects (see https://unity3d.com/legal/licenses/unity_companion_license).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions."
+  },
+  {
+    "name": "com.unity.2d.psdimporter",
+    "version": "12.0.2",
+    "lock": {
+      "version": "12.0.2",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.2d.common": "12.0.3",
+        "com.unity.2d.sprite": "1.0.0",
+        "com.unity.2d.tilemap": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.2d.psdimporter@f207d91d598d",
+    "metadata": {
+      "name": "com.unity.2d.psdimporter",
+      "version": "12.0.2",
+      "unity": "6000.3",
+      "unityRelease": "0a2",
+      "displayName": "2D PSD Importer",
+      "description": "A ScriptedImporter for importing Adobe Photoshop PSB (Photoshop Big) file format. The ScriptedImporter is currently targeted for users who wants to create multi Sprite character animation using Unity 2D Animation Package.",
+      "keywords": [
+        "2d",
+        "psdimporter",
+        "assetimporter"
+      ],
+      "category": "2D",
+      "dependencies": {
+        "com.unity.2d.common": "12.0.3",
+        "com.unity.2d.sprite": "1.0.0",
+        "com.unity.2d.tilemap": "1.0.0"
+      },
+      "relatedPackages": {
+        "com.unity.2d.psdimporter.tests": "12.0.2"
+      },
+      "samples": [
+        {
+          "displayName": "PSD Importer",
+          "description": "Samples for using PSD Importer.",
+          "path": "Samples~/PSDImporterSamples"
+        }
+      ],
+      "repository": {
+        "revision": "1c0d005509ddec9deb2799abc968db66924c087e",
+        "type": "git",
+        "url": "https://github.cds.internal.unity3d.com/unity/2d.git"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.2d.psdimporter@12.0/manual/index.html",
+      "_upm": {
+        "changelog": "### Fixed\n- Package Manager Samples section title now displays \"PSD Importer\" consistently. (UUM-135396)\n\n### Changed\n- Align online documentation URLs: package docs to @12.0; Unity Manual/Script Reference links to Unity 6000.3."
+      },
+      "_fingerprint": "f207d91d598dbf43af8d25dec9312e71ece7531a"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.2d.psdimporter@f207d91d598d/LICENSE.md",
+        "sha256": "fc89d9c56bb3be0816ad0d04b80d1fca6723f01413f6dbb42759b825564dc282"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.2d.psdimporter@f207d91d598d/Third Party Notices.md",
+        "sha256": "382bcee01f8c41d58a0f7c8d11800f9d42c03b44a1f3509e762049effe658e37"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.2d.psdimporter@f207d91d598d/Samples~/PSDImporterSamples/LICENSE.md",
+        "sha256": "2cd1d9da79fa807b1b4a158168216c4c5c91274dbf07a025cd58b1ec39ffcb95"
+      }
+    ],
+    "license_summary": "com.unity.2d.psdimporter copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects (see https://unity3d.com/legal/licenses/unity_companion_license).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions."
+  },
+  {
+    "name": "com.unity.2d.sprite",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.2d.sprite@5b922524bd83",
+    "metadata": {
+      "name": "com.unity.2d.sprite",
+      "displayName": "2D Sprite",
+      "version": "1.0.0",
+      "unity": "2019.2",
+      "keywords": [
+        "2d",
+        "sprite",
+        "sprite editor window"
+      ],
+      "category": "2D",
+      "description": "Use Unity Sprite Editor Window to create and edit Sprite asset properties like pivot, borders and Physics shape",
+      "dependencies": {},
+      "_fingerprint": "5b922524bd83a860cb253077a959065a136c5931"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.2d.sprite@5b922524bd83/LICENSE.md",
+        "sha256": "0a17bbd475505efe813bf30e6a613fa5dbc9935edcdcf4ce7c37d521382a839d"
+      }
+    ],
+    "license_summary": "com.unity.2d.sprite copyright © 2019 Unity Technologies\n\nLicensed under the Unity Package Distribution License (see https://unity3d.com/legal/licenses/Unity_Package_Distribution_License ).\n\nUnless expressly provided otherwise, the software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.2d.spriteshape",
+    "version": "13.0.0",
+    "lock": {
+      "version": "13.0.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.2d.common": "12.0.0",
+        "com.unity.mathematics": "1.1.0",
+        "com.unity.modules.physics2d": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.2d.spriteshape@0738bab11647",
+    "metadata": {
+      "name": "com.unity.2d.spriteshape",
+      "version": "13.0.0",
+      "unity": "6000.3",
+      "displayName": "2D SpriteShape",
+      "description": "SpriteShape Runtime & Editor Package contains the tooling and the runtime component that allows you to create very organic looking spline based 2D worlds. It comes with intuitive configurator and a highly performant renderer.",
+      "keywords": [
+        "2d",
+        "shape",
+        "spriteshape",
+        "smartsprite",
+        "spline",
+        "terrain2d"
+      ],
+      "category": "2D",
+      "dependencies": {
+        "com.unity.mathematics": "1.1.0",
+        "com.unity.2d.common": "12.0.0",
+        "com.unity.modules.physics2d": "1.0.0"
+      },
+      "samples": [
+        {
+          "displayName": "Sprite Shape Samples",
+          "description": "Samples to get started with SpriteShape",
+          "path": "Samples~/Samples"
+        },
+        {
+          "displayName": "Sprite Shape Extras",
+          "description": "This sample has utility scripts that has various use-cases of SpriteShape",
+          "path": "Samples~/Extras"
+        }
+      ],
+      "relatedPackages": {
+        "com.unity.2d.spriteshape.tests": "13.0.0",
+        "com.unity.2d.common.tests": "12.0.0"
+      },
+      "unityRelease": "0a2",
+      "_upm": {
+        "changelog": "### Changed\n- Update minimum Unity version.\n- Updated Spriteshape extras to use new InputSystem.\n\n### Fixed\n- UUM-108688 Fix Sprite Shape Profile Asset icon which was low quality and blurry in Project window\n- Use EditorUtility.EntityIdToObject instead of EditorUtility.InstanceIDToObject which is deprecated. (DANB-1042)"
+      },
+      "upmCi": {
+        "footprint": "144a26c8b683e248b84fa5708539ca30d13052c5"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.2d.spriteshape@13.0/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/2d.git",
+        "type": "git",
+        "revision": "1ef60d478f22a420064f300ba7c3b3d6d3536dc3"
+      },
+      "_fingerprint": "0738bab116473980325be8cdb7c3c42ab6961778"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.2d.spriteshape@0738bab11647/LICENSE.md",
+        "sha256": "a0098cf18acbd76b7de2dd4f5fe1aaacae9619577f1d998b48f11742ee2e8802"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.2d.spriteshape@0738bab11647/Third Party Notices.md",
+        "sha256": "5505b95620a9b8ec1e3311f750b123ad3546af19d71a54a646a4ea64cc38832f"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.2d.spriteshape@0738bab11647/Runtime/External/LibTessDotNet/LICENSE.txt",
+        "sha256": "fb8b0387cc606ea9c5b2bf3e1309be43c0fd07e49246eecd837c3559fd5cfa89"
+      }
+    ],
+    "license_summary": "com.unity.2d.spriteshape copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects (see https://unity3d.com/legal/licenses/unity_companion_license).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions."
+  },
+  {
+    "name": "com.unity.2d.tilemap.extras",
+    "version": "6.0.3",
+    "lock": {
+      "version": "6.0.3",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.2d.tilemap": "1.0.0",
+        "com.unity.modules.tilemap": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.2d.tilemap.extras@58739e072909",
+    "metadata": {
+      "name": "com.unity.2d.tilemap.extras",
+      "displayName": "2D Tilemap Extras",
+      "version": "6.0.3",
+      "unity": "6000.3",
+      "description": "2D Tilemap Extras is a package that contains extra scripts for use with 2D Tilemap features in Unity. These include custom Tiles and Brushes for the Tilemap feature.\n\nThe following are included in the package:\nBrushes: GameObject Brush, Group Brush, Line Brush, Random Brush\nTiles: Animated Tile, Rule Tile, Rule Override Tile\nOther: Grid Information, Custom Rules for Rule Tile",
+      "keywords": [
+        "2d"
+      ],
+      "category": "2D",
+      "dependencies": {
+        "com.unity.modules.tilemap": "1.0.0",
+        "com.unity.2d.tilemap": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "relatedPackages": {
+        "com.unity.2d.tilemap.extras.tests": "6.0.3"
+      },
+      "samples": [
+        {
+          "displayName": "Waterfall Animated Tile",
+          "description": "An example implementation of an Animated Tile.",
+          "path": "Samples~/WaterfallAnimatedTile"
+        },
+        {
+          "displayName": "Pipe Rule Tile",
+          "description": "An example implementation of a Rule Tile with rules matching four-way orthogonal neighbors.",
+          "path": "Samples~/PipeRuleTile"
+        },
+        {
+          "displayName": "Dungeon Rule Tile",
+          "description": "An example implementation of a Rule Tile with rules matching eight-way orthogonal and diagonal neighbors.",
+          "path": "Samples~/DungeonRuleTile"
+        }
+      ],
+      "repository": {
+        "revision": "c09ee6448426cbd5b4480dd8260c52dced9b4e39",
+        "type": "git",
+        "url": "https://github.cds.internal.unity3d.com/unity/2d.git"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.2d.tilemap.extras@6.0/manual/index.html",
+      "_upm": {
+        "changelog": "### Changed\n- [AdvancedRuleOverrideTileEditor] Add scrolling to Rules\n- [RuleTileEditor] Add scrolling to Rules\n- [RuleTileEditor] Do not show Select button for Sprite field if not interacting with it\n- [RuleTileOverrideEditor] Do not show Select button for Sprite field if not interacting with it\n- [RuleTile] Optimise GetTileAnimationData to skip rule matching when no TilingRule has Animation output.\n- [RuleTile] Fix matching for GetTileAnimationData to stop at exact rule matched.\n- [GameObjectBrush] Cap each size element to 100 and total size to 10000\n- [GameObjectBrush] Set minimum of each size element to 1\n- [RandomBrushEditor] Cap each random Set Size element to 100 and total size to 10000\n- [RandomBrushEditor] Add dialog box to confirm changes if total Tile count exceeds 100000\n- [RandomBrushEditor] Set minimum of Number of Sets to 1\n\n### Added\n- [LineBrushEditor] Add right click to cancel LineBrush line draw\n\n### Fixed\n- [GameObjectBrush] Only destroy HideAndDontSave objects set in GameObjectBrush for GameObjectBrush.Reset\n- [LineBrush] Fix MouseDrag painting for LineBrush\n- [LineBrushEditor] Fix start marquee when Grid has different cell sizes or Tilemap has a changed Transform\n- [LineBrushEditor] Fix start marquee for Hexagonal Grid\n- [AutoTileEditor] Fix previous entries remaining in AutoTile when loading a new template\n- [AutoTileEditor] Refresh AutoTileEditor when AutoTile textures have changed\n- [AutoTile] Fix errors when used Sprites are deleted"
+      },
+      "_fingerprint": "58739e072909e7c1a00c2b86ac189978494d82e6"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.2d.tilemap.extras@58739e072909/LICENSE.md",
+        "sha256": "51cbc11999e5f1b3ec83090660c69fa8c35e95fcf9ca807edd649c51ff0a16a5"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.2d.tilemap.extras@58739e072909/Third Party Notices.md",
+        "sha256": "d4de5998983f32c55c1ababdac898ce665cc67eab5cc5fdf3b2312898b597c15"
+      }
+    ],
+    "license_summary": "2D Tilemap Extras copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent\nprojects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS\nWITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and\nconditions.\n"
+  },
+  {
+    "name": "com.unity.2d.tilemap",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.tilemap": "1.0.0",
+        "com.unity.modules.uielements": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.2d.tilemap@f666889fd587",
+    "metadata": {
+      "name": "com.unity.2d.tilemap",
+      "displayName": "2D Tilemap Editor",
+      "version": "1.0.0",
+      "unity": "2019.2",
+      "description": "2D Tilemap Editor is a package that contains editor functionalities for editing Tilemaps.",
+      "keywords": [
+        "2d",
+        "Tilemap"
+      ],
+      "category": "2D",
+      "dependencies": {
+        "com.unity.modules.tilemap": "1.0.0",
+        "com.unity.modules.uielements": "1.0.0"
+      },
+      "_fingerprint": "f666889fd58795c17d74fd2749dfaa0e8cf0bfc7"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.2d.tilemap@f666889fd587/LICENSE.md",
+        "sha256": "0f99a50b84c772f37f24c792bd12fe9c756a3a8d38063c8a21f9ab08bb0758a6"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.2d.tilemap@f666889fd587/Third Party Notices.md",
+        "sha256": "f3f681fca1749b3a37fa9fde7a96e068af0f8035c05b090952542d5f38846699"
+      }
+    ],
+    "license_summary": "com.unity.2d.tilemap copyright © 2019 Unity Technologies ApS\n\nLicensed under the Unity Package Distribution License (see https://unity3d.com/legal/licenses/Unity_Package_Distribution_License ).\n\nUnless expressly provided otherwise, the software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.2d.tooling",
+    "version": "1.0.4",
+    "lock": {
+      "version": "1.0.4",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.2d.common": "12.0.4",
+        "com.unity.modules.uielements": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.2d.tooling@04422e023209",
+    "metadata": {
+      "name": "com.unity.2d.tooling",
+      "displayName": "2D Tooling",
+      "version": "1.0.4",
+      "unity": "6000.3",
+      "description": "A Unity Editor tool to analyze Sprite Atlases usage.",
+      "dependencies": {
+        "com.unity.2d.common": "12.0.4",
+        "com.unity.modules.uielements": "1.0.0"
+      },
+      "relatedPackages": {
+        "com.unity.2d.common.tests": "12.0.4",
+        "com.unity.2d.tooling.tests": "1.0.4"
+      },
+      "samples": [
+        {
+          "displayName": "Sample Sprite Atlas Report",
+          "description": "Sample Sprite Atlas report that shows how to use the Sprite Atlas data source to create a report. Note that this sample uses the internal APIs from the package which are subject to change.",
+          "path": "Samples~/Sample Sprite Atlas Report"
+        },
+        {
+          "displayName": "Sample Sprite Data source And Report",
+          "description": "Sample custom data source and report implementation.",
+          "path": "Samples~/Sample Sprite Data source And Report"
+        }
+      ],
+      "repository": {
+        "revision": "c09ee6448426cbd5b4480dd8260c52dced9b4e39",
+        "type": "git",
+        "url": "https://github.cds.internal.unity3d.com/unity/2d.git"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.2d.tooling@1.0/manual/index.html",
+      "_upm": {
+        "changelog": "### Fixed\n- Fixed sprite count reports when a sprite is packed in multiple atlases.\n- Fixed index out of bounds in sprite atlas report.\n- Fixed page count display in sprite atlas report.\n- Fixed selection in sprite atlas report.\n- Fixed sample for sprites packed in multiple atlases."
+      },
+      "_fingerprint": "04422e0232093804a1590b2194239896d20adc42"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.2d.tooling@04422e023209/LICENSE.md",
+        "sha256": "fa43a7043f17c9b5d805d1714cb9690199861114b1ea065b3cd0ce661c8a2337"
+      }
+    ],
+    "license_summary": "com.unity.2d.tooling copyright © 2025 Unity Technologies SF\n\nThis software is subject to, and made available under, the Unity Terms of Service (see https://unity.com/legal). Your use of this software constitutes your acceptance of such terms.\n\nUnless expressly provided otherwise, the software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the Terms of Service for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.burst",
+    "version": "1.8.30",
+    "lock": {
+      "version": "1.8.30",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.mathematics": "1.2.1",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.burst@2f3d916873ea",
+    "metadata": {
+      "name": "com.unity.burst",
+      "displayName": "Burst",
+      "version": "1.8.30",
+      "unity": "6000.0",
+      "description": "Burst is a compiler that translates from IL/.NET bytecode to highly optimized native code using LLVM.",
+      "dependencies": {
+        "com.unity.mathematics": "1.2.1",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "relatedPackages": {
+        "com.unity.burst.tests": "1.8.30"
+      },
+      "_upm": {
+        "changelog": "### Fixed\n- Fix error while verifying module from invalid bitcast when converting nunit to float or double.\n- Fixed cases where the Burst Inspector could jitter when moving the divider.\n- Fixed that using a Bursted function pointer as argument to a method directly could cause a compiler error\n- Fixed Burst AOT builds for Embedded Linux and QNX when using Build Profiles: Burst now reads the active profile’s architecture instead of a stale editor setting, preventing sysroot/linker failures (e.g. x64 SDK with aarch64 target) in batchmode and CI.\n- Atomics were not generated when target web platform with threading enabled.\n- Fixed a race between Burst and the Editor compilation pipeline that could surface as a `Failed to find entry-points` error.\n- Burst could crash if Very Large static readonly data happened to be compiled in such a way that it would result in a direct store of the array. Now, the very large data is memmoved instead.\n- Web Player would crash if targeting wasm and the entities package is present.\n- Very large constants could cause Burst to crash when compiling for WebAssembly\n\n### Changed\n- Changed the default LLVM version to 21.\n- The minimum required Linux version to use Burst in the Unity Editor is now Ubuntu 18.04 or equivalent.\n- Changed minimum Editor version to 6.0\n- `[IgnoreWarning(1371)]` applied to a `[BurstDiscard]` method now suppresses the discarded-call warning for the calls discarded along with it, instead of having to annotate every caller.\n\n### Removed\n- Removed support for LLVM 10, 15, 16, 17.\n\n### Known Issues\n- Windows Smart App Control or WDAC policies may block JIT-compiled libraries at load time. Burst now logs a warning in such cases and deletes the affected library, which will be recompiled so Burst can attempt loading it again.\n\n### Added\n- Support for Wasm64 target\n- Added `ButtonFlowNewLineTest` editor test to verify that the Burst Inspector button bar wraps to a new line when the window is narrow, and fits on a single line when the window is wide.\n- Added a Restart Now button to the dialog shown when the Burst package is removed or updated."
+      },
+      "upmCi": {
+        "footprint": "6b5fcba763ab347e9b32a2d83b4193a65674c34e"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.burst@1.8/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/burst.git",
+        "type": "git",
+        "revision": "bb334e47fbfa51086ada3fd51da8446e89853b1e"
+      },
+      "_fingerprint": "2f3d916873ea867ff077372df3fe42447ba7d4c6"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/LICENSE.md",
+        "sha256": "9bd567d6de754ab7396a8e3022758c617b78d7115bf1585bdb29ae0de464d059"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.burst@2f3d916873ea/Third Party Notices.md",
+        "sha256": "01b366462da89d104fc7db01309b69de07cee05400ec429e2ea9e4c23fa5f085"
+      }
+    ],
+    "license_summary": "Burst copyright © 2022 Unity Technologies\nSource code of the package is licensed under the Unity Companion License (see https://unity3d.com/legal/licenses/unity_companion_license); otherwise licensed under the Unity Package Distribution License (see https://unity3d.com/legal/licenses/Unity_Package_Distribution_License ).\n\nUnless expressly provided otherwise, the software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.collab-proxy",
+    "version": "2.13.6",
+    "lock": {
+      "version": "2.13.6",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4",
+    "metadata": {
+      "name": "com.unity.collab-proxy",
+      "displayName": "Unity Version Control",
+      "version": "2.13.6",
+      "unity": "6000.0",
+      "description": "The package gives you the ability to use Unity Version Control in the Unity editor. To use Unity Version Control, a subscription is required. Learn more about how you can get started for free by visiting https://unity.com/solutions/version-control",
+      "keywords": [
+        "backup",
+        "cloud",
+        "collab",
+        "collaborate",
+        "collaboration",
+        "control",
+        "devops",
+        "plastic",
+        "plasticscm",
+        "source",
+        "team",
+        "teams",
+        "version",
+        "vcs",
+        "uvcs"
+      ],
+      "category": "Editor",
+      "relatedPackages": {
+        "com.unity.collab-proxy.tests": "2.13.6"
+      },
+      "_upm": {
+        "changelog": "### Added\n\n- Added a built-in diff viewer for text, images, and serialized Unity assets, available from Pending Changes, History, changesets, and branches.\n- Added Unity AI Assistant integration to manage version control, review changes, and query repository history using natural language.\n- Added support for comparing two selected revisions from the History view.\n- Added a details panel showing move origins/destinations and deleted item information.\n- Added a toggle in the Changesets tab to show or hide changesets from hidden branches.\n\n### Changed\n\n- Raised the minimum supported Editor to Unity 6000.0 (removed support for Unity 2021.3 and 2022.3).\n- Moved the settings button in the Branch Explorer to the bottom of the panel.\n- Visually separate the edit and remove buttons in the attribute panel to avoid unwanted clicks.\n- Improved how version control operations handle unsaved scene changes while in Play Mode.\n\n### Fixed\n\n- Fixed the \"Choose Repository\" dialog title capitalization. (UUM-143766)\n- Fixed Create Workspace not refreshing the Unity Version Control and Branch Explorer windows. (UUM-142548)\n- Fixed buttons overlapping the tab divider in the Branch Explorer options when resizing tabs. (UUM-142492)\n- Fixed the blank Default and Result encoding dropdowns in the Unity Version Control settings. (UUM-142544)\n- Fixed settings not being applied after you change them.\n- Fixed meta files of parent folders not being included in Add operations.\n- Fixed an \"item with the same key has already been added\" error.\n- Fixed an inconsistent object error when reloading the Settings panel.\n- Fixed the attributes panel appearing for a checkout changeset.\n- Fixed branch diffs being outdated when opened from the branches view.\n- Fixed an error shown when using Diff with previous revision on an item that has no previous revision.\n- Fixed the Differences window staying open after the plugin was paused in the settings.\n- Fixed the Branch Explorer not updating the Inspector diffs when the window gains focus.\n- Fixed branch diffs being recalculated and losing the current selection when refocusing or resizing the Unity Version Control window.\n- Fixed the Unity Version Control window not opening after reinstalling the package.\n- Fixed the sign-in windows refreshing only when the mouse moved.\n- Fixed being unable to set up Unity Version Control from Project Settings > Version Control.\n- Fixed checked-out files being lost when exiting the Editor.\n- Fixed auto-checkout not reporting an error when it failed because of a lock.\n- Fixed domain-reload exception handling on Unity 6000.5 and newer.\n- Fixed uncontrolled dialogs being shown during batchmode."
+      },
+      "upmCi": {
+        "footprint": "47e6c2bad403c7e1f3c42fb6334525cfe01fb6b4"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.collab-proxy@2.13/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/com.unity.cloud.collaborate.git",
+        "type": "git",
+        "revision": "97d7bcda7c50ada1e2c23816e56b8c315dcd6eae"
+      },
+      "_fingerprint": "4628d2ba6ea45aaa16a8b78239d0f6f9c2176982"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/LICENSE.md",
+        "sha256": "5df34c3570740990614c70db227189636bafdd43d5486e49e5fc5f0482fd07fa"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.collab-proxy@4628d2ba6ea4/Third Party Notices.md",
+        "sha256": "8e044f986eb0fb51b93452c5c350b41677c4e132dfeb9b0b278a4b9b9615a895"
+      }
+    ],
+    "license_summary": "Unity Version Control copyright © 2025 Unity Technologies\n\nLicensed under the Unity Package Distribution License (see https://unity.com/legal/licenses/unity-package-distribution-license).\n\nUnless expressly provided otherwise, the software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions."
+  },
+  {
+    "name": "com.unity.collections",
+    "version": "2.6.8",
+    "lock": {
+      "version": "2.6.8",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.burst": "1.8.29",
+        "com.unity.mathematics": "1.3.2",
+        "com.unity.test-framework": "1.4.6",
+        "com.unity.nuget.mono-cecil": "1.11.6",
+        "com.unity.test-framework.performance": "3.0.3"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.collections@84e8eb3fc12e",
+    "metadata": {
+      "name": "com.unity.collections",
+      "displayName": "Collections",
+      "version": "2.6.8",
+      "unity": "2022.3",
+      "unityRelease": "20f1",
+      "dependencies": {
+        "com.unity.burst": "1.8.29",
+        "com.unity.mathematics": "1.3.2",
+        "com.unity.nuget.mono-cecil": "1.11.6",
+        "com.unity.test-framework": "1.4.6",
+        "com.unity.test-framework.performance": "3.0.3"
+      },
+      "description": "A C# collections library providing data structures that can be used in jobs, and optimized by Burst compiler.",
+      "keywords": [
+        "dots",
+        "collections",
+        "unity"
+      ],
+      "_upm": {
+        "changelog": "### Changed\n\n* Updated the `com.unity.entities` dependency to version `1.4.8`\n\n### Removed\n\n* Removed the `System.IO.Hashing.dll` and `System.Runtime.CompilerServices.Unsafe.dll` precompiled assemblies from the package. This avoids compile errors that could occur if those DLLs were included multiple times in a project."
+      },
+      "upmCi": {
+        "footprint": "983da57f3868da8b63b69110b99bf8e71880d256"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.collections@2.6/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/dots.git",
+        "type": "git",
+        "revision": "4a34d600ff4a191ed22ac899ab955d96d7c683f7"
+      },
+      "_fingerprint": "84e8eb3fc12e12e29c3b3d102c904e2f8f2ca6e5"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.collections@84e8eb3fc12e/LICENSE.md",
+        "sha256": "4947f647c031b0fec440237f8136386a606dd998089bb1df67316ee693f568f5"
+      }
+    ],
+    "license_summary": "com.unity.collections copyright © 2024 Unity Technologies\n\nLicensed under the Unity Companion License for Unity-dependent projects (see https://unity3d.com/legal/licenses/unity_companion_license).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.ext.nunit",
+    "version": "2.0.5",
+    "lock": {
+      "version": "2.0.5",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.ext.nunit@d8c07649098d",
+    "metadata": {
+      "displayName": "Custom NUnit",
+      "name": "com.unity.ext.nunit",
+      "version": "2.0.5",
+      "unity": "2019.4",
+      "description": "A custom version of NUnit used by Unity Test Framework. Based on NUnit version 3.5 and works with all platforms, il2cpp and Mono AOT.",
+      "keywords": [
+        "nunit",
+        "unittest",
+        "test"
+      ],
+      "category": "Libraries",
+      "dependencies": {},
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.ext.nunit@2.0/manual/index.html",
+      "_fingerprint": "d8c07649098d3936da4c8ab500960c1776b44592"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.ext.nunit@d8c07649098d/LICENSE.md",
+        "sha256": "ea14f98ba99afcc079ec2a8a6c38461b5bc4ca3d184aa87ad7c60de9134c4d43"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.ext.nunit@d8c07649098d/Third Party Notices.md",
+        "sha256": "ef37b1ccbae5e9b641482cbd77a74ee96193a39d232cc8d856b9044f37db9244"
+      }
+    ],
+    "license_summary": "Custom Nunit copyright © 2019 Unity Technologies\n\nLicensed under the Unity Package Distribution License (see https://unity3d.com/legal/licenses/Unity_Package_Distribution_License ).\n\nUnless expressly provided otherwise, the software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.ide.rider",
+    "version": "3.0.40",
+    "lock": {
+      "version": "3.0.40",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.ext.nunit": "1.0.6"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.ide.rider@e4950c6d131b",
+    "metadata": {
+      "name": "com.unity.ide.rider",
+      "displayName": "JetBrains Rider Editor",
+      "description": "The JetBrains Rider Editor package provides an integration for using the JetBrains Rider IDE as a code editor for Unity. It adds support for generating .csproj files for code completion and auto-discovery of installations.",
+      "version": "3.0.40",
+      "unity": "2021.3",
+      "dependencies": {
+        "com.unity.ext.nunit": "1.0.6"
+      },
+      "relatedPackages": {
+        "com.unity.ide.rider.tests": "3.0.40"
+      },
+      "_upm": {
+        "changelog": "- Normalise paths for additional files for roslyn, fixes RIDER-136169 Roslyn process gets stuck"
+      },
+      "upmCi": {
+        "footprint": "b19e00cd73cce3ada3f091574f3a9a58a8e85541"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.ide.rider@3.0/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/com.unity.ide.rider.git",
+        "type": "git",
+        "revision": "ac65c165e102e0e3a75f1448b8578d29ba0eaf58"
+      },
+      "_fingerprint": "e4950c6d131b925f19dd0b34bdf800110120f8de"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.ide.rider@e4950c6d131b/LICENSE.md",
+        "sha256": "49d8e39c5ba9fa2e7b8403d994162ffc49dc7a366b0691fdfa4c06bbaadc4d81"
+      }
+    ],
+    "license_summary": "JetBrains Rider Editor copyright © 2025 Unity Technologies\n\nMIT License\n\nCopyright (c) 2019 Unity Technologies Copyright (c) 2019 JetBrains s.r.o. All rights reserved.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  {
+    "name": "com.unity.ide.visualstudio",
+    "version": "2.0.26",
+    "lock": {
+      "version": "2.0.26",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.test-framework": "1.1.33"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f",
+    "metadata": {
+      "name": "com.unity.ide.visualstudio",
+      "displayName": "Visual Studio Editor",
+      "description": "Code editor integration for supporting Visual Studio as code editor for unity. Adds support for generating csproj files for intellisense purposes, auto discovery of installations, etc.",
+      "version": "2.0.26",
+      "unity": "2021.3",
+      "dependencies": {
+        "com.unity.test-framework": "1.1.33"
+      },
+      "relatedPackages": {
+        "com.unity.ide.visualstudio.tests": "2.1.0"
+      },
+      "_upm": {
+        "changelog": "Integration:\n\n- Fix handling of asset-pipeline refresh-mode setting.\n\nProject generation:\n\n- Add `EnableOnDemandExcludedFolderLoading` capability when generating SDK-Style project."
+      },
+      "upmCi": {
+        "footprint": "765f0d6e489e32a5c4773a75fe9c8eca465e4c9e"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.ide.visualstudio@2.0/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/com.unity.ide.visualstudio.git",
+        "type": "git",
+        "revision": "a52ff32ff9e8cf43be6597597939ef63126ab463"
+      },
+      "_fingerprint": "a99d56dec63ffb3a911a5a9bce9b77ba862a601c"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/LICENSE.md",
+        "sha256": "af294e2812515c3569252d3ca7e2cb2519d82572df764529ac45ca72359e4995"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f/ThirdPartyNotices.md",
+        "sha256": "08f3213e8b9842a65a58bcc6893a9eedcfb47bb74c89c5764627b7cc3e1a2763"
+      }
+    ],
+    "license_summary": "Visual Studio Editor copyright © 2019 Unity Technologies\nVisual Studio Editor copyright © 2019 Microsoft Corporation. All rights reserved.\n\nMIT License\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+  },
+  {
+    "name": "com.unity.inputsystem",
+    "version": "1.20.0",
+    "lock": {
+      "version": "1.20.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.modules.uielements": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194",
+    "metadata": {
+      "name": "com.unity.inputsystem",
+      "displayName": "Input System",
+      "version": "1.20.0",
+      "unity": "6000.0",
+      "description": "A new input system which can be used as a more extensible and customizable alternative to Unity's classic input system in UnityEngine.Input.",
+      "keywords": [
+        "input",
+        "events",
+        "keyboard",
+        "mouse",
+        "gamepad",
+        "touch",
+        "vr",
+        "xr"
+      ],
+      "dependencies": {
+        "com.unity.modules.uielements": "1.0.0"
+      },
+      "_upm": {
+        "changelog": "### Fixed\n\n- Fixed input devices being lost (no keyboard, mouse, gamepad, etc.) after upgrading the package while the Editor is open (related to the recent fast enter playmode change). [ISX-2569]\n- Fixed `InputSystemProvider` disabling project-wide actions on shutdown when UI Toolkit destroys its objects mid-play. The provider now scopes its lifecycle to the UI action map only and does not disable project-wide actions [UUM-134130](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-134130)\n- Fixed `InputActionRebindingExtensions.GetBindingDisplayString(InputAction, InputBinding, ...)` returning an empty string for composite bindings when the binding mask filters by group [UUM-141423](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-141423)\n- Fixed `InputEventPtr.handled` not preventing actions from triggering when switching devices. The default event handled policy has been changed from `SuppressStateUpdates` (now deprecated) to `SuppressActionEventNotifications`, which keeps device state synchronized while suppressing action callbacks for handled events. [ISXB-1097](https://issuetracker.unity3d.com/product/unity/issues/guid/ISXB-1097)\n- Fixed all `InputAction.WasXxxThisFrame()` and `WasXxxThisDynamicUpdate()` polling APIs to use per-action suppression tracking instead of a map-wide flag. Previously, when multiple events arrived in the same frame with mixed handled/unhandled states, the last event's suppression state could incorrectly affect all actions in the map. [ISXB-1097](https://issuetracker.unity3d.com/product/unity/issues/guid/ISXB-1097)\n- Fixed `InputRecorder` playback not starting when the Game View is not focused in the Editor [ISXB-1319](https://jira.unity3d.com/browse/ISXB-1319)\n- Fixed a `NullReferenceException` thrown when removing all action maps [UUM-137116](https://jira.unity3d.com/browse/UUM-137116)\n- Simplified default setting messaging by consolidating repetitive messages into a single HelpBox.\n- Fixed a `NullPointerReferenceException` thrown in `InputManagerStateMonitors.FireStateChangeNotifications` logging by adding validation [UUM-136095].\n- Fixed auto-save not working for Input System actions in Project Settings when both the Project Settings and Input System Actions windows were open [UUM-134035](https://jira.unity3d.com/browse/UUM-134035)\n- Improved New Input System warning dialog, Native Device Inputs Not Enabled [UUM-132151].\n- Fixed caching for InputControlPath display name [ISX-2501](https://jira.unity3d.com/browse/ISX-2501)\n- Fixed editor closing and not saving the input asset when clicking cancel in the dialog prompt [UUM-134748](https://jira.unity3d.com/browse/UUM-134748)\n- Fixed an incorrect ArraysHelper.Merge implementation that used the comparer incorrectly [ISXB-1790] (https://jira.unity3d.com/browse/ISXB-1790)\n- Fixed the input actions editor window entering a corrupt state when restarting Unity after the asset was edited. [UUM-134737](https://jira.unity3d.com/browse/UUM-134737)\n- Fixed the Input Actions Editor Window toolbar buttons overlapping each other when the window size is too small [ISXB-1783] (https://jira.unity3d.com/browse/ISXB-1783)\n- Fixed `buttonSouth` returning the state of the east button (and so on for all the compass named buttons) when using a Nintendo Switch Pro Controller on iOS [ISXB-1632](issuetracker.unity3d.com/product/unity/issues/guid/ISXB-1632)\n- Fixed `aButton` returning the state of the east button (and so on for all the letter named buttons) when using a Nintendo Switch Pro Controller on Standalone & iOS [ISXB-1632](issuetracker.unity3d.com/product/unity/issues/guid/ISXB-1632)\n- Fixed an issue where `UIToolkit` `ClickEvent` could be fired on Android after device rotation due to inactive touch state being replayed during action initial state checks [UUM-100125](https://jira.unity3d.com/browse/UUM-100125).\n- Fixed InputSystem.onAnyButtonPress fails to trigger when the device receives a touch [UUM-137930](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-137930).\n- Fixed an incorrect ArraysHelper.HaveDuplicateReferen"
+      },
+      "upmCi": {
+        "footprint": "227688dea6bbb9343937cb96a8064eb06205742a"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.inputsystem@1.20/manual/index.html",
+      "repository": {
+        "url": "https://github.com/Unity-Technologies/InputSystem.git",
+        "type": "git",
+        "revision": "27757ebb14c0659ce1dbe39822ce97b33adea6c9"
+      },
+      "samples": [
+        {
+          "displayName": "Custom Binding Composite",
+          "description": "Shows how to implement a custom composite binding.",
+          "path": "Samples~/CustomComposite"
+        },
+        {
+          "displayName": "Custom Device",
+          "description": "Shows how to implement a custom input device.",
+          "path": "Samples~/CustomDevice"
+        },
+        {
+          "displayName": "Custom Device Usages",
+          "description": "Shows how to tag devices with custom usage strings that can be used, for example, to distinguish multiple instances of the same type of device (e.g. 'Gamepad') based on how the device is used (e.g. 'Player1' vs 'Player2' or 'LeftHand' vs 'RightHand').",
+          "path": "Samples~/CustomDeviceUsages"
+        },
+        {
+          "displayName": "Gamepad Mouse Cursor",
+          "description": "An example that shows how to use the gamepad for driving a mouse cursor for use with UIs.",
+          "path": "Samples~/GamepadMouseCursor"
+        },
+        {
+          "displayName": "In-Game Hints",
+          "description": "Demonstrates how to create in-game hints in the UI which reflect current bindings and active control schemes. Requires the Universal Render Pipeline (URP) package to be installed for shader compilation.",
+          "path": "Samples~/InGameHints"
+        },
+        {
+          "displayName": "InputDeviceTester",
+          "description": "A scene containing UI to visualize the controls on various supported input devices. Requires the Universal Render Pipeline (URP) package to be installed for shader compilation.",
+          "path": "Samples~/InputDeviceTester"
+        },
+        {
+          "displayName": "Input Recorder",
+          "description": "Shows how to capture and replay input events. Also useful by itself to debug input event sequences.",
+          "path": "Samples~/InputRecorder"
+        },
+        {
+          "displayName": "On-Screen Controls",
+          "description": "Demonstrates a simple setup for an on-screen joystick.",
+          "path": "Samples~/OnScreenControls"
+        },
+        {
+          "displayName": "Rebinding UI",
+          "description": "An example UI component that demonstrates how to create UI for rebinding actions. Requires the Universal Render Pipeline (URP) package to be installed for shader compilation.",
+          "path": "Samples~/RebindingUI"
+        },
+        {
+          "displayName": "Simple Demo",
+          "description": "A walkthrough of a simple character controller that demonstrates several techniques for working with the input system. See the README.md file in the sample for details. Requires the Universal Render Pipeline (URP) package to be installed for shader compilation.",
+          "path": "Samples~/SimpleDemo"
+        },
+        {
+          "displayName": "Simple Multiplayer",
+          "description": "Demonstrates how to set up a simple local multiplayer scenario. Requires the Universal Render Pipeline (URP) package to be installed for shader compilation.",
+          "path": "Samples~/SimpleMultiplayer"
+        },
+        {
+          "displayName": "Touch Samples",
+          "description": "A series of sample scenes for using touch input with the Input System package. This sample is not actually part of the package, but needs to be downloaded. Requires the Universal Render Pipeline (URP) package to be installed for shader compilation.",
+          "path": "Samples~/TouchSamples"
+        },
+        {
+          "displayName": "UI vs. Game Input",
+          "description": "An example that shows how to deal with ambiguities that may arise when overlaying interactive UI elements on top of a game scene. Requires the Universal Render Pipeline (URP) package to be installed for shader compilation.",
+          "path": "Samples~/UIvsGameInput"
+        },
+        {
+          "displayName": "Unity Remote",
+          "description": "An example with a simple scene for trying out the Unity Remote app. Requires the Universal Render Pipeline (URP) package to be installed for shader compilation.",
+          "path": "Samples~/UnityRemote"
+        },
+        {
+          "displayName": "Visualizers",
+          "description": "Several example visualizations of input controls/devices and input actions.",
+          "path": "Samples~/Visualizers"
+        }
+      ],
+      "_fingerprint": "7a4e1a2a81941121ffc0721a14009b46299dada1"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.inputsystem@7a4e1a2a8194/LICENSE.md",
+        "sha256": "419718e59cd6c1f9c3ed80bd004394504bed368c23ad8665cce1792a33c8a02c"
+      }
+    ],
+    "license_summary": "com.unity.inputsystem copyright © 2024 Unity Technologies\n\nLicensed under the Unity Companion License for Unity-dependent projects (see [https://unity3d.com/legal/licenses/unity_companion_license](https://unity3d.com/legal/licenses/unity_companion_license)).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.mathematics",
+    "version": "1.3.3",
+    "lock": {
+      "version": "1.3.3",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.mathematics@19a9377c4ffa",
+    "metadata": {
+      "name": "com.unity.mathematics",
+      "displayName": "Mathematics",
+      "version": "1.3.3",
+      "unity": "2021.3",
+      "description": "Unity's C# SIMD math library providing vector types and math functions with a shader like syntax.",
+      "keywords": [
+        "unity"
+      ],
+      "dependencies": {},
+      "_upm": {
+        "changelog": "### Fixed\n* Fixed `math.hash` crash when using IL2CPP builds on Arm 32 bit devices.\n* Fixed obsolete method usage warnings for `MatrixDrawer.CanCacheInspectorGUI` and `PrimitiveVectorDrawer.CanCacheInspectorGUI` in UNITY_2023_2_OR_NEWER.\n* Updated minimum editor version to 2021.3"
+      },
+      "upmCi": {
+        "footprint": "b042b81635a78aedbbb0caa0956e24bc5f8fa91a"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/manual/index.html",
+      "repository": {
+        "url": "https://github.com/Unity-Technologies/Unity.Mathematics.git",
+        "type": "git",
+        "revision": "1695a8503482a3131be78cc26308a93f82c05b04"
+      },
+      "_fingerprint": "19a9377c4ffa59370edad3e6a34e4445529badde"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.mathematics@19a9377c4ffa/LICENSE.md",
+        "sha256": "5b1a26ff2ca6e6e7d9fd2b6df151e1a43c671fdf49c05dcee1227f20dcf25fde"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.mathematics@19a9377c4ffa/Unity.Mathematics/Noise/LICENSE",
+        "sha256": "bdafce1bb01517c9ae6c4f3620c01340790b5e9d039ae9e356347d1174250916"
+      }
+    ],
+    "license_summary": "com.unity.mathematics copyright © 2023 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects (see https://unity3d.com/legal/licenses/unity_companion_license).\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions."
+  },
+  {
+    "name": "com.unity.modules.accessibility",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.accessibility",
+    "metadata": {
+      "name": "com.unity.modules.accessibility",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Accessibility",
+      "description": "The Accessibility module includes APIs and tools that facilitate the development of accessible user experiences in Unity. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AccessibilityModule.html",
+      "icon": null,
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.adaptiveperformance",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.subsystems": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.adaptiveperformance",
+    "metadata": {
+      "name": "com.unity.modules.adaptiveperformance",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Adaptive Performance",
+      "description": "Adaptive Performance is a built-in module that allows users to adjust settings based on performance metrics. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AdaptivePerformanceModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.subsystems": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.ai",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.ai",
+    "metadata": {
+      "name": "com.unity.modules.ai",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "AI",
+      "description": "The AI module implements the path finding features in Unity. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AIModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.androidjni",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.androidjni",
+    "metadata": {
+      "name": "com.unity.modules.androidjni",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Android JNI",
+      "description": "AndroidJNI module allows you to call Java code. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AndroidJNIModule.html",
+      "icon": null,
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.animation",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.animation",
+    "metadata": {
+      "name": "com.unity.modules.animation",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Animation",
+      "description": "The Animation module implements Unity's animation system. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AnimationModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.assetbundle",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.assetbundle",
+    "metadata": {
+      "name": "com.unity.modules.assetbundle",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Asset Bundle",
+      "description": "The AssetBundle module implements the AssetBundle class and related APIs to load data from AssetBundles. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AssetBundleModule.html",
+      "icon": null,
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.audio",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.audio",
+    "metadata": {
+      "name": "com.unity.modules.audio",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Audio",
+      "description": "The Audio module implements Unity's audio system. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AudioModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.cloth",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.cloth",
+    "metadata": {
+      "name": "com.unity.modules.cloth",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Cloth",
+      "description": "The Cloth module implements cloth physics simulation through the Cloth component. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.ClothModule.html",
+      "icon": ".icon.png",
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.director",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.animation": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.director",
+    "metadata": {
+      "name": "com.unity.modules.director",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Director",
+      "description": "The Director module implements the PlayableDirector class. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.DirectorModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.animation": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.hierarchycore",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.hierarchycore",
+    "metadata": {
+      "name": "com.unity.modules.hierarchycore",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Hierarchy Core",
+      "description": "Module that contains a high-performance hierarchy container. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.HierarchyCoreModule.html",
+      "icon": null,
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.imageconversion",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.imageconversion",
+    "metadata": {
+      "name": "com.unity.modules.imageconversion",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Image Conversion",
+      "description": "The ImageConversion module implements the ImageConversion class which provides helper methods for converting image data. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.ImageConversionModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.imgui",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.imgui",
+    "metadata": {
+      "name": "com.unity.modules.imgui",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "IMGUI",
+      "description": "The IMGUI module provides Unity's immediate mode GUI solution for creating in-game and editor user interfaces. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.IMGUIModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.jsonserialize",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.jsonserialize",
+    "metadata": {
+      "name": "com.unity.modules.jsonserialize",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "JSONSerialize",
+      "description": "The JSONSerialize module provides the JsonUtility class which lets you serialize Unity Objects to JSON format. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.JSONSerializeModule.html",
+      "icon": null,
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.particlesystem",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.particlesystem",
+    "metadata": {
+      "name": "com.unity.modules.particlesystem",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Particle System",
+      "description": "The ParticleSystem module implements Unity's Particle System. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.ParticleSystemModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.physics",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.physics",
+    "metadata": {
+      "name": "com.unity.modules.physics",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Physics",
+      "description": "The Physics module implements 3D physics in Unity. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.PhysicsModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.physics2d",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.physics2d",
+    "metadata": {
+      "name": "com.unity.modules.physics2d",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Physics 2D",
+      "description": "The Physics2d module implements 2D physics in Unity. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.Physics2DModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.screencapture",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.screencapture",
+    "metadata": {
+      "name": "com.unity.modules.screencapture",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Screen Capture",
+      "description": "The ScreenCapture module provides functionality to take screen shots using the ScreenCapture class. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.ScreenCaptureModule.html",
+      "icon": ".icon.png",
+      "dependencies": {
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.subsystems",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.subsystems",
+    "metadata": {
+      "name": "com.unity.modules.subsystems",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Subsystems",
+      "description": "The Subsystem module contains the definitions and runtime support for general subsystems in Unity. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.SubsystemsModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.terrain",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.terrain",
+    "metadata": {
+      "name": "com.unity.modules.terrain",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Terrain",
+      "description": "The Terrain module implements Unity's Terrain rendering engine available through the Terrain component. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.TerrainModule.html",
+      "icon": null,
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.terrainphysics",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.terrain": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.terrainphysics",
+    "metadata": {
+      "name": "com.unity.modules.terrainphysics",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Terrain Physics",
+      "description": "The TerrainPhysics module connects the Terrain and Physics modules by implementing the TerrainCollider component. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.TerrainPhysicsModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.terrain": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.tilemap",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.physics2d": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.tilemap",
+    "metadata": {
+      "name": "com.unity.modules.tilemap",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Tilemap",
+      "description": "The Tilemap module implements the Tilemap class. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.TilemapModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.physics2d": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.ui",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.ui",
+    "metadata": {
+      "name": "com.unity.modules.ui",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "UI",
+      "description": "The UI module implements basic components required for Unity's UI system Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UIModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.uielements",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.ui": "1.0.0",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.hierarchycore": "1.0.0",
+        "com.unity.modules.physics": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.uielements",
+    "metadata": {
+      "name": "com.unity.modules.uielements",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "UIElements",
+      "description": "The UIElements module implements the UIElements retained mode UI framework. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UIElementsModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.ui": "1.0.0",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.hierarchycore": "1.0.0",
+        "com.unity.modules.physics": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.umbra",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.umbra",
+    "metadata": {
+      "name": "com.unity.modules.umbra",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Umbra",
+      "description": "The Umbra module implements Unity's occlusion culling system. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UmbraModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.unityanalytics",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.unityanalytics",
+    "metadata": {
+      "name": "com.unity.modules.unityanalytics",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Unity Analytics",
+      "description": "",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.unitywebrequest",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.unitywebrequest",
+    "metadata": {
+      "name": "com.unity.modules.unitywebrequest",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Unity Web Request",
+      "description": "The UnityWebRequest module lets you communicate with http services. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestModule.html",
+      "icon": null,
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.unitywebrequestassetbundle",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.assetbundle": "1.0.0",
+        "com.unity.modules.unitywebrequest": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.unitywebrequestassetbundle",
+    "metadata": {
+      "name": "com.unity.modules.unitywebrequestassetbundle",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Unity Web Request Asset Bundle",
+      "description": "The UnityWebRequestAssetBundle module provides the DownloadHandlerAssetBundle class to use UnityWebRequest to download Asset Bundles. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestAssetBundleModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.assetbundle": "1.0.0",
+        "com.unity.modules.unitywebrequest": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.unitywebrequestaudio",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.audio": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.unitywebrequestaudio",
+    "metadata": {
+      "name": "com.unity.modules.unitywebrequestaudio",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Unity Web Request Audio",
+      "description": "The UnityWebRequestAudio module provides the DownloadHandlerAudioClip class to use UnityWebRequest to download AudioClips. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestAudioModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.audio": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.unitywebrequesttexture",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.unitywebrequesttexture",
+    "metadata": {
+      "name": "com.unity.modules.unitywebrequesttexture",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Unity Web Request Texture",
+      "description": "The UnityWebRequestTexture module provides the DownloadHandlerTexture class to use UnityWebRequest to download Textures. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestTextureModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.unitywebrequestwww",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.unitywebrequestassetbundle": "1.0.0",
+        "com.unity.modules.unitywebrequestaudio": "1.0.0",
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.assetbundle": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.unitywebrequestwww",
+    "metadata": {
+      "name": "com.unity.modules.unitywebrequestwww",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Unity Web Request WWW",
+      "description": "The UnityWebRequestWWW module implements the legacy WWW lets you communicate with http services. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.UnityWebRequestWWWModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.unitywebrequestassetbundle": "1.0.0",
+        "com.unity.modules.unitywebrequestaudio": "1.0.0",
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.assetbundle": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.vectorgraphics",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.uielements": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0",
+        "com.unity.modules.imgui": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.vectorgraphics",
+    "metadata": {
+      "name": "com.unity.modules.vectorgraphics",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Vector Graphics",
+      "description": "",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.uielements": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0",
+        "com.unity.modules.imgui": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.vehicles",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.vehicles",
+    "metadata": {
+      "name": "com.unity.modules.vehicles",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Vehicles",
+      "description": "The Vehicles module implements vehicle physics simulation through the WheelCollider component. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.VehiclesModule.html",
+      "icon": ".icon.png",
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.video",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.ui": "1.0.0",
+        "com.unity.modules.unitywebrequest": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.video",
+    "metadata": {
+      "name": "com.unity.modules.video",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Video",
+      "description": "The Video module lets you play back video files in your content. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.VideoModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.ui": "1.0.0",
+        "com.unity.modules.unitywebrequest": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.vr",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.xr": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.vr",
+    "metadata": {
+      "name": "com.unity.modules.vr",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "VR",
+      "description": "The VR module implements support for virtual reality devices in Unity. (This module is obsolete, please use UnityEngine.XRModule instead) Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.VRModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.xr": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.wind",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "path": "Library/PackageCache/com.unity.modules.wind",
+    "metadata": {
+      "name": "com.unity.modules.wind",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "Wind",
+      "description": "The Wind module implements the WindZone component which can affect terrain rendering and particle simulations. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.WindModule.html",
+      "icon": ".icon.png",
+      "dependencies": {}
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.modules.xr",
+    "version": "1.0.0",
+    "lock": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.subsystems": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.modules.xr",
+    "metadata": {
+      "name": "com.unity.modules.xr",
+      "version": "1.0.0",
+      "type": "module",
+      "displayName": "XR",
+      "description": "The XR module contains the VR and AR related platform support functionality. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.XRModule.html",
+      "icon": null,
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.subsystems": "1.0.0"
+      }
+    },
+    "legal": [],
+    "license_summary": null
+  },
+  {
+    "name": "com.unity.multiplayer.center",
+    "version": "1.0.1",
+    "lock": {
+      "version": "1.0.1",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.uielements": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.multiplayer.center@f01f4ba8d00a",
+    "metadata": {
+      "name": "com.unity.multiplayer.center",
+      "displayName": "Multiplayer Center",
+      "version": "1.0.1",
+      "unity": "6000.0",
+      "description": "The multiplayer center provides a starting point to create multiplayer games. It will recommend specific packages and enable you to easily access integrations, samples and documentation.",
+      "dependencies": {
+        "com.unity.modules.uielements": "1.0.0"
+      },
+      "keywords": [
+        "Multiplayer",
+        "Netcode",
+        "Services",
+        "Tools"
+      ],
+      "_fingerprint": "f01f4ba8d00afa4e957bddf0fcd1612a564401ff"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.multiplayer.center@f01f4ba8d00a/LICENSE.md",
+        "sha256": "e6522fc3e87017b4950060c58fac8478ecc96ba84ce48f4678b73dc1289d6c03"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.multiplayer.center@f01f4ba8d00a/Third Party Notices.md",
+        "sha256": "85105d078ca8cdcd75fbb5e7ddb75d5b569f0e20270d3b9f387f37c30130b720"
+      }
+    ],
+    "license_summary": "com.unity.multiplayer.center copyright © 2023 Unity Technologies\n\nLicensed under the Unity Package Distribution License (see https://unity3d.com/legal/licenses/Unity_Package_Distribution_License ).\n\nUnless expressly provided otherwise, the software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.”\n\n"
+  },
+  {
+    "name": "com.unity.nuget.mono-cecil",
+    "version": "1.11.6",
+    "lock": {
+      "version": "1.11.6",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff",
+    "metadata": {
+      "name": "com.unity.nuget.mono-cecil",
+      "displayName": "Mono Cecil",
+      "version": "1.11.6",
+      "unity": "2019.4",
+      "description": "The mono cecil library from https://www.nuget.org/packages/Mono.Cecil/\n\nThis package is intended for internal Unity use only. Most Unity users will be better suited using the existing community tooling.\nTo avoid assembly clashes, please use this package if you intend to use Mono.Cecil.",
+      "dependencies": {},
+      "_upm": {
+        "changelog": "* This is a verified release of the com.unity.nuget.mono-cecil with embedded dlls of mono-cecil\n* Updated Cecil to 0.11.5 with a grafted patch from this bug fix PR (https://github.com/jbevain/cecil/pull/914)"
+      },
+      "upmCi": {
+        "footprint": "7bfd503a6e3ea75fdc1dee7ba870c6cdf64aea07"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.nuget.mono-cecil@1.11/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/com.unity.nuget.mono-cecil.git",
+        "type": "git",
+        "revision": "ab40507b5d82f57a4f34b6d0eacca1d6b170341d"
+      },
+      "_fingerprint": "ecb9724e46fff855c46a4f37f0a3377a3cfffc06"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff/LICENSE.md",
+        "sha256": "76101254034fbea9afc4169e98ce15382b0f130e3bf15e7da1ca599d940e1cda"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff/Third Party Notices.md",
+        "sha256": "99966d24b32096a2a1963d9ccec993cf1c729fafd359179ee727762b2dd2b4ba"
+      }
+    ],
+    "license_summary": "com.unity.nuget.mono-cecil copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.render-pipelines.core",
+    "version": "17.3.0",
+    "lock": {
+      "version": "17.3.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.burst": "1.8.14",
+        "com.unity.mathematics": "1.3.2",
+        "com.unity.ugui": "2.0.0",
+        "com.unity.collections": "2.4.3",
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.terrain": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.render-pipelines.core@3f80e92e91c2",
+    "metadata": {
+      "name": "com.unity.render-pipelines.core",
+      "description": "SRP Core makes it easier to create or customize a Scriptable Render Pipeline (SRP). SRP Core contains reusable code, including boilerplate code for working with platform-specific graphics APIs, utility functions for common rendering operations, and  shader libraries. The code in SRP Core is use by the High Definition Render Pipeline (HDRP) and Universal Render Pipeline (URP). If you are creating a custom SRP from scratch or customizing a prebuilt SRP, using SRP Core will save you time.",
+      "version": "17.3.0",
+      "unity": "6000.3",
+      "displayName": "Scriptable Render Pipeline Core",
+      "dependencies": {
+        "com.unity.burst": "1.8.14",
+        "com.unity.mathematics": "1.3.2",
+        "com.unity.ugui": "2.0.0",
+        "com.unity.collections": "2.4.3",
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.terrain": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "_fingerprint": "3f80e92e91c2611f1415e75e9b791f6aeb165f26"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.render-pipelines.core@3f80e92e91c2/LICENSE.md",
+        "sha256": "39691adc5fdaf614d951f53637e22501baf46fcc535a69ab8a21ebaa8b9e9cb4"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.render-pipelines.core@3f80e92e91c2/THIRD PARTY NOTICES.md",
+        "sha256": "fdfacc9a242bda05b26eace324033b467b7d70e83a2761cd03337b612affc339"
+      }
+    ],
+    "license_summary": "com.unity.render-pipelines.core copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.render-pipelines.universal-config",
+    "version": "17.0.3",
+    "lock": {
+      "version": "17.0.3",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.0.3"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.render-pipelines.universal-config@8dc1aab4af1d",
+    "metadata": {
+      "name": "com.unity.render-pipelines.universal-config",
+      "description": "Configuration files for the Universal Render Pipeline.",
+      "version": "17.0.3",
+      "unity": "6000.0",
+      "displayName": "Universal Render Pipeline Config",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.0.3"
+      },
+      "_fingerprint": "8dc1aab4af1d718781689a36ed5231a35ad1a524"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.render-pipelines.universal-config@8dc1aab4af1d/LICENSE.md",
+        "sha256": "fa2dcbc8ff967f49342c6c61854909ba4bbcc70b27f07d25538b8eaf7be5be3c"
+      }
+    ],
+    "license_summary": "com.unity.render-pipelines.universal-config copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.render-pipelines.universal",
+    "version": "17.3.0",
+    "lock": {
+      "version": "17.3.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.3.0",
+        "com.unity.shadergraph": "17.3.0",
+        "com.unity.render-pipelines.universal-config": "17.0.3"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.render-pipelines.universal@a0dd9d2bd983",
+    "metadata": {
+      "name": "com.unity.render-pipelines.universal",
+      "description": "The Universal Render Pipeline (URP) is a prebuilt Scriptable Render Pipeline, made by Unity. URP provides artist-friendly workflows that let you quickly and easily create optimized graphics across a range of platforms, from mobile to high-end consoles and PCs.",
+      "version": "17.3.0",
+      "unity": "6000.3",
+      "displayName": "Universal Render Pipeline",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.3.0",
+        "com.unity.shadergraph": "17.3.0",
+        "com.unity.render-pipelines.universal-config": "17.0.3"
+      },
+      "keywords": [
+        "graphics",
+        "performance",
+        "rendering",
+        "mobile",
+        "render",
+        "pipeline"
+      ],
+      "samples": [
+        {
+          "displayName": "URP Package Samples",
+          "description": "Collection of scenes showcasing different features of the Universal Render Pipeline.\n \nTo setup the project to use the samples, the URP Package Samples/SharedAssets/Settings/PackageSamplesURPAsset.asset has to be assigned in the Project Settings/Graphics/Set Default Render Pipeline Asset/Default Render pipeline and/or in the Project Settings/Quality/Rendering/Render Pipeline Asset.",
+          "path": "Samples~/URPPackageSamples"
+        },
+        {
+          "displayName": "URP RenderGraph Samples",
+          "description": "Collection of scripts with some examples of RenderGraph and how it is used within the Universal Render Pipeline.",
+          "path": "Samples~/URPRenderGraphSamples"
+        },
+        {
+          "displayName": "Renderer Shader User Value Samples",
+          "description": "Adds a set of examples using Renderer Shader User Value feature.",
+          "path": "Samples~/RendererShaderUserValueSamples",
+          "dependencies": [
+            "com.unity.render-pipelines.core/Samples~/Common",
+            "com.unity.render-pipelines.core/Samples~/RendererShaderUserValue_Common"
+          ]
+        }
+      ],
+      "_fingerprint": "a0dd9d2bd9834a37efe581fc75894256e842cf61"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.render-pipelines.universal@a0dd9d2bd983/LICENSE.md",
+        "sha256": "4be520a425e06c8de56fa8aee1ce957cfe610406456278172a2d18b7c388c2cf"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.render-pipelines.universal@a0dd9d2bd983/Third Party Notices.md",
+        "sha256": "0652509dfc81a1a3d9e037e59bd047b305155fc5c4abeef69e2fc078488035fd"
+      }
+    ],
+    "license_summary": "com.unity.render-pipelines.universal copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.searcher",
+    "version": "4.9.5",
+    "lock": {
+      "version": "4.9.5",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.searcher@a463122f2c00",
+    "metadata": {
+      "name": "com.unity.searcher",
+      "displayName": "Searcher",
+      "version": "4.9.5",
+      "unity": "6000.0",
+      "description": "General search window for use in the Editor. First target use is for GraphView node search.",
+      "keywords": [
+        "search",
+        "searcher"
+      ],
+      "_upm": {
+        "changelog": "- Update minimum Editor version to 6000.0\n- Fixed spaces disappearing between highlighted matches in search results (UUM-146469)."
+      },
+      "upmCi": {
+        "footprint": "e78f176d596e1716b1f33b891b10ab3ea391dadd"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.searcher@4.9/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/com.unity.searcher.git",
+        "type": "git",
+        "revision": "e72cb042d767a07688d186a1e80f7d2d7e5de87f"
+      },
+      "samples": [
+        {
+          "displayName": "Searchers Samples",
+          "description": "Some Searcher's basic examples",
+          "path": "Samples~"
+        }
+      ],
+      "_fingerprint": "a463122f2c00f83398f41790942a0793431e70ea"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.searcher@a463122f2c00/LICENSE.md",
+        "sha256": "73e67aa49be44b2b1e37d4244224bf111a82b79235324457bcc82ac4fb339f61"
+      }
+    ],
+    "license_summary": "**Unity Companion Package License v1.0 (\"_License_\")**\n\ncom.unity.searcher copyright © 2025 Unity Technologies ApS\n\nUnity hereby grants to you a worldwide, non-exclusive, no-charge, and royalty-free copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute the software that is made available with this License (\"**_Software_**\"), subject to the following terms and conditions:\n\n1. *Unity Companion Use Only*. Exercise of the license granted herein is limited to exercise for the creation, use, and/or distribution of applications, software, or other content pursuant to a valid Unity development engine software license (\"**_Engine License_**\"). That means while use of the Software is not limited to use in the software licensed under the Engine License, the Software may not be used for any purpose other than the creation, use, and/or distribution of Engine License-dependent applications, software, or other content. No other exercise of the license granted herein is permitted.\n\n1. *No Modification of Engine License*. Neither this License nor any exercise of the license granted herein modifies the Engine License in any way.\n\n1. *Ownership & Grant Back to You*. \n\n    3.1. You own your content. In this License, \"derivative works\" means derivatives of the Software itself--works derived only from the Software by you under this License (for example, modifying the code of the Software itself to improve its efficacy); “derivative works” of the Software do not include, for example, games, apps, or content that you create using the Software. You keep all right, title, and interest to your own content.\n\n    3.2. Unity owns its content. While you keep all right, title, and interest to your own content per the above, as between Unity and you, Unity will own all right, title, and interest to all intellectual property rights (including patent, trademark, and copyright) in the Software and derivative works of the Software, and you hereby assign and agree to assign all such rights in those derivative works to Unity. \n\n    3.3. You have a license to those derivative works. Subject to this License, Unity grants to you the same worldwide, non-exclusive, no-charge, and royalty-free copyright license to derivative works of the Software you create as is granted to you for the Software under this License.\n\n1. *Trademarks*. You are not granted any right or license under this License to use any trademarks, service marks, trade names, products names, or branding of Unity or its affiliates (\"**_Trademarks_**\"). Descriptive uses of Trademarks are permitted; see, for example, Unity’s Branding Usage Guidelines at [https://unity3d.com/public-relations/brand](https://unity3d.com/public-relations/brand).\n\n1. *Notices & Third-Party Rights*. This License, including the copyright notice above, must be provided in all substantial portions of the Software and derivative works thereof (or, if that is impracticable, in any other location where such notices are customarily placed). Further, if the Software is accompanied by a Unity \"third-party notices\" or similar file, you acknowledge and agree that software identified in that file is governed by those separate license terms.\n\n1. *DISCLAIMER, LIMITATION OF LIABILITY*. THE SOFTWARE AND ANY DERIVATIVE WORKS THEREOF IS PROVIDED ON AN \"AS IS\" BASIS, AND IS PROVIDED WITHOUT WARRANTY OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND/OR NONINFRINGEMENT. IN NO EVENT SHALL ANY COPYRIGHT HOLDER OR AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES (WHETHER DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL, INCLUDING PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES, LOSS OF USE, DATA, OR PROFITS, AND BUSINESS INTERRUPTION), OR OTHER LIABILITY WHATSOEVER, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM OR OUT OF, OR IN CONNECTION WITH, THE SOFTWARE OR ANY DERIVATIVE WORKS THEREOF OR THE USE OF OR OTHER DEALINGS IN SAME, EVEN WHERE ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\n1. *USE IS ACCEPTANCE and License Versions*. Your receipt and use of the Software constitutes your acceptance of this License and its terms and conditions. Software released by Unity under this License may be modified or updated and the License with it; upon any such modification or update, you will comply with the terms of the updated License for any use of any of the Software under the updated License. \n\n1. *Use in Compliance with Law and Termination*. Your exercise of the license granted herein will at all times be in compliance with applicable law and will not infringe any proprietary rights (including intellectual property rights); this License will terminate immediately on any breach by you of this License.\n\n1. *Severability*. If any provision of this License is held to be unenforceable or invalid, that provision will be enforced to the maximum extent possible and the other provisions will remain in full force and effect.\n\n1. *Governing Law and Venue*. This License is governed by and construed in accordance with the laws of Denmark, except for its conflict of laws rules; the United Nations Convention on Contracts for the International Sale of Goods will not apply. If you reside (or your principal place of business is) within the United States, you and Unity agree to submit to the personal and exclusive jurisdiction of and venue in the state and federal courts located in San Francisco County, California concerning any dispute arising out of this License (\"**_Dispute_**\"). If you reside (or your principal place of business is) outside the United States, you and Unity agree to submit to the personal and exclusive jurisdiction of and venue in the courts located in Copenhagen, Denmark concerning any Dispute."
+  },
+  {
+    "name": "com.unity.shadergraph",
+    "version": "17.3.0",
+    "lock": {
+      "version": "17.3.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.3.0",
+        "com.unity.searcher": "4.9.5"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.shadergraph@2fa139ee8b62",
+    "metadata": {
+      "name": "com.unity.shadergraph",
+      "description": "The Shader Graph package adds a visual Shader editing tool to Unity. You can use this tool to create Shaders in a visual way instead of writing code. Specific render pipelines can implement specific graph features. Currently, both the High Definition Rendering Pipeline and the Universal Rendering Pipeline support Shader Graph.",
+      "version": "17.3.0",
+      "unity": "6000.3",
+      "displayName": "Shader Graph",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.3.0",
+        "com.unity.searcher": "4.9.5"
+      },
+      "samples": [
+        {
+          "displayName": "Procedural Patterns",
+          "description": "This collection of assets showcase various procedural techniques possible with Shader Graph. Use them in your project or edit them to create other procedural pattens. Patterns: Bacteria, Brick, Dots, Grid, Herringbone, Hex Lattice, Houndstooth, Smooth Wave, Spiral, Stripes, Truchet, Whirl, Zig Zag",
+          "path": "Samples~/ProceduralPatterns"
+        },
+        {
+          "displayName": "Node Reference",
+          "description": "This set of Shader Graph assets provides reference material for the nodes available in the Shader Graph node library. Each graph contains a description for a specific node, examples of how it can be used, and useful tips. Some example assets also show a break-down of the math that the node is doing. You can use these samples along with the documentation to learn more about the behavior of individual nodes.",
+          "path": "Samples~/NodeReference"
+        },
+        {
+          "displayName": "Feature Examples",
+          "description": "This set of assets provides examples for how to achieve specific features and effects in Shader Graph - such as parallax occlusion mapping, interior cube mapping, vertex animation, various types of UV projection, and more. While not intended to be used directly, these examples should help you learn how to achieve these specific effects in your own shaders.",
+          "path": "Samples~/FeatureExamples",
+          "dependencies": [
+            "com.unity.render-pipelines.core/Samples~/Common",
+            "com.unity.shadergraph/Samples~/Common"
+          ]
+        },
+        {
+          "displayName": "Production Ready Shaders",
+          "description": "This sample contains a collection of Shader Graph assets that are ready to be used in production.  The collection includes shaders for rocks, decals, water, terrain details, and many more.  It also includes post-process examples, weather effects, and shaders that behave similarly to the URP and HDRP Lit shaders.",
+          "path": "Samples~/ProductionReady",
+          "dependencies": [
+            "com.unity.render-pipelines.core/Samples~/Common",
+            "com.unity.shadergraph/Samples~/Common"
+          ]
+        },
+        {
+          "displayName": "UGUI Shaders",
+          "description": "This sample is all about creating 2D UI elements using the Canvas target in HDRP or URP. It provides a set of subgraphs to speed up and simplify the process of creating buttons, widgets, backgrounds, and other UI elements. It also contains examples of how these subgraphs can be used together to create dynamic UI elements that are fast to render and don't require any texture memory.",
+          "path": "Samples~/UGUIShaders"
+        },
+        {
+          "displayName": "Custom Material Property Drawers",
+          "description": "This sample contains an example of a Custom Material Property Drawer that allows using a Min/Max Slider to control a Vector2 x and y values, often used for range remapping. It comes with a documented Shader Graph example.",
+          "path": "Samples~/CustomMaterialPropertyDrawers"
+        },
+        {
+          "displayName": "Custom Lighting",
+          "description": "This sample helps you customize the URP lighting model in Shader Graph to achieve a unique look for your project or make the lighting cheaper. Learn from the included examples to create lit shaders without fog, change the way SSAO and decals are applied, and create stylized rendering. Get additional templates for the template browser and benefit from a comprehensive library of subgraphs for all types of lighting operations.",
+          "path": "Samples~/CustomLighting"
+        },
+        {
+          "displayName": "Terrain Shaders",
+          "description": "This sample helps you create customized shaders for your terrain. Learn from a large variety of terrain shader examples and benefit from a library of subgraphs that you can combine to build your own custom terrain shaders. The sample includes support for multiple texture packing schemes, multiple methods for breaking texture tiling, and demos of other features such as parallax mapping, detail mapping, and triplanar projection.",
+          "path": "Samples~/Terrain",
+          "dependencies": [
+            "com.unity.render-pipelines.core/Samples~/Common",
+            "com.unity.shadergraph/Samples~/Common"
+          ]
+        }
+      ],
+      "_fingerprint": "2fa139ee8b62e4bebf543b349d8d36e2b4ff2019"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.shadergraph@2fa139ee8b62/LICENSE.md",
+        "sha256": "364b0c08b7fe15b70c4777dccb26fc21d02ae831c2f707dbe29879ac15ece353"
+      }
+    ],
+    "license_summary": "com.unity.shadergraph copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.test-framework.performance",
+    "version": "3.5.0",
+    "lock": {
+      "version": "3.5.0",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.test-framework": "1.1.33",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.test-framework.performance@8b56083ec0f0",
+    "metadata": {
+      "name": "com.unity.test-framework.performance",
+      "displayName": "Performance testing API",
+      "version": "3.5.0",
+      "unity": "2020.3",
+      "description": "Package that extends Unity Test Framework package. Adds performance testing capabilities and collects configuration metadata.",
+      "keywords": [
+        "performance",
+        "test"
+      ],
+      "dependencies": {
+        "com.unity.test-framework": "1.1.33",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "relatedPackages": {
+        "com.unity.test-framework.performance.tests": "3.5.0"
+      },
+      "_upm": {
+        "changelog": "### Added\n- A performance regression Threshold property for the Performance attribute. It is only reported when the value is greater than 0.0 and is to be used by the performance reporting endpoint to compare against historical data."
+      },
+      "upmCi": {
+        "footprint": "e37df8d31e0245bffc1889b9a0793acce1d9ce52"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.test-framework.performance@3.5/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/com.unity.test-framework.performance.git",
+        "type": "git",
+        "revision": "79f7dede4061a184a8ed18da85a20e4f7de4d305"
+      },
+      "_fingerprint": "8b56083ec0f03c33121bea5c806c91b0fa2f2b69"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.test-framework.performance@8b56083ec0f0/LICENSE.md",
+        "sha256": "202adffac8b9d21d3b148a294d241894f3bcef85724c01b6a0bd52269a3798c8"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.test-framework.performance@8b56083ec0f0/Third Party Notices.md",
+        "sha256": "361cdb83b8f7c4868ad5c61d8014ab423d9229919219f77bae1eb36084e0227a"
+      }
+    ],
+    "license_summary": "com.unity.test-framework.performance copyright © 2020 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.test-framework",
+    "version": "1.6.0",
+    "lock": {
+      "version": "1.6.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.ext.nunit": "2.0.3",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.test-framework@bd7f943e9647",
+    "metadata": {
+      "name": "com.unity.test-framework",
+      "displayName": "Test Framework",
+      "version": "1.6.0",
+      "unity": "6000.0",
+      "unityRelease": "44f1",
+      "description": "Test framework for running Edit mode and Play mode tests in Unity.",
+      "keywords": [
+        "Test",
+        "TestFramework"
+      ],
+      "category": "Unity Test Framework",
+      "dependencies": {
+        "com.unity.ext.nunit": "2.0.3",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "samples": [
+        {
+          "displayName": "Exercise 1: Running Tests",
+          "description": "This exercise will teach you how to set up a simple Unity project with a test assembly and tests.",
+          "interactiveImport": true,
+          "path": "Samples~/1_RunningTest_Project"
+        },
+        {
+          "displayName": "Exercise 1: Solution",
+          "description": "This exercise will teach you how to set up a simple Unity project with a test assembly and tests.",
+          "interactiveImport": true,
+          "path": "Samples~/1_RunningTest_Project_Solution"
+        },
+        {
+          "displayName": "Exercise 2: Arrange, Act, Assert",
+          "description": "In this exercise, you will learn about the core unit testing principle of AAA (Arrange, Act, Assert), which will help you structure your unit test.",
+          "interactiveImport": true,
+          "path": "Samples~/2_ActArrangeAssert"
+        },
+        {
+          "displayName": "Exercise 2: Solution",
+          "description": "In this exercise, you will learn about the core unit testing principle of AAA (Arrange, Act, Assert), which will help you structure your unit test.",
+          "interactiveImport": true,
+          "path": "Samples~/2_ActArrangeAssert_Solution"
+        },
+        {
+          "displayName": "Exercise 3: Semantic Test Assertion",
+          "description": "You will be introduced to the Assert.That and related classes.",
+          "interactiveImport": true,
+          "path": "Samples~/3_SemanticTestAssertion"
+        },
+        {
+          "displayName": "Exercise 3: Solution",
+          "description": "You will be introduced to the Assert.That and related classes.",
+          "interactiveImport": true,
+          "path": "Samples~/3_SemanticTestAssertion_Solution"
+        },
+        {
+          "displayName": "Exercise 4: Custom Comparison",
+          "description": "This exercise will cover the custom equality comparers included in UTF, such as Vector3EqualityComparer. These are used to assert on e.g. Vectors.",
+          "interactiveImport": true,
+          "path": "Samples~/4_CustomComparison"
+        },
+        {
+          "displayName": "Exercise 4: Solution",
+          "description": "This exercise will cover the custom equality comparers included in UTF, such as Vector3EqualityComparer. These are used to assert on e.g. Vectors.",
+          "interactiveImport": true,
+          "path": "Samples~/4_CustomComparison_Solution"
+        },
+        {
+          "displayName": "Exercise 5: Asserting Logs",
+          "description": "How to test and verify code that logs to the console log.",
+          "interactiveImport": true,
+          "path": "Samples~/5_AssertingLogs"
+        },
+        {
+          "displayName": "Exercise 5: Solution",
+          "description": "How to test and verify code that logs to the console log.",
+          "interactiveImport": true,
+          "path": "Samples~/5_AssertingLogs_Solution"
+        },
+        {
+          "displayName": "Exercise 6: Set Up and Tear Down",
+          "description": "In this exercise, you will get practical experience in using the NUnit attributes [SetUp] and [TearDown] in order to reduce code duplication in your tests.",
+          "interactiveImport": true,
+          "path": "Samples~/6_SetUpTearDown"
+        },
+        {
+          "displayName": "Exercise 6: Solution",
+          "description": "In this exercise, you will get practical experience in using the NUnit attributes [SetUp] and [TearDown] in order to reduce code duplication in your tests.",
+          "interactiveImport": true,
+          "path": "Samples~/6_SetUpTearDown_Solution"
+        },
+        {
+          "displayName": "Exercise 7: PlayMode Tests",
+          "description": "This exercise introduces the concept of PlayMode tests and will teach you when to use PlayMode tests, how to set up assembly definition for PlayMode tests, and how to run tests in PlayMode.",
+          "interactiveImport": true,
+          "path": "Samples~/7_PlayModeTests"
+        },
+        {
+          "displayName": "Exercise 7: Solution",
+          "description": "This exercise introduces the concept of PlayMode tests and will teach you when to use PlayMode tests, how to set up assembly definition for PlayMode tests, and how to run tests in PlayMode.",
+          "interactiveImport": true,
+          "path": "Samples~/7_PlayModeTests_Solution"
+        },
+        {
+          "displayName": "Exercise 8: PlayMode Tests in Player",
+          "description": "This section will teach you how to run PlayMode tests in a Standalone player on your machine.",
+          "interactiveImport": true,
+          "path": "Samples~/8_PlayModeTests_InPlayer"
+        },
+        {
+          "displayName": "Exercise 9: UnityTest Attribute",
+          "description": "This section will introduce you to the custom UnityTest Attribute, which allows for creating test that runs over multiple frames.",
+          "interactiveImport": true,
+          "path": "Samples~/9_UnityTestAttribute"
+        },
+        {
+          "displayName": "Exercise 9: Solution",
+          "description": "This section will introduce you to the custom UnityTest Attribute, which allows for creating test that runs over multiple frames.",
+          "interactiveImport": true,
+          "path": "Samples~/9_UnityTestAttribute_Solution"
+        },
+        {
+          "displayName": "Exercise 10: Long Running Tests",
+          "description": "This exercise will cover best practices and pitfalls for tests that have a long runtime, such as tests yielding back a WaitForSeconds.",
+          "interactiveImport": true,
+          "path": "Samples~/10_LongRunningTests"
+        },
+        {
+          "displayName": "Exercise 10: Solution",
+          "description": "This exercise will cover best practices and pitfalls for tests that have a long runtime, such as tests yielding back a WaitForSeconds.",
+          "interactiveImport": true,
+          "path": "Samples~/10_LongRunningTests_Solution"
+        },
+        {
+          "displayName": "Exercise 11: Scene Based Tests",
+          "description": "In this exercise, you will learn how to test content that is stored in a scene.",
+          "interactiveImport": true,
+          "path": "Samples~/11_SceneBasedTests"
+        },
+        {
+          "displayName": "Exercise 11: Solution",
+          "description": "In this exercise, you will learn how to test content that is stored in a scene.",
+          "interactiveImport": true,
+          "path": "Samples~/11_SceneBasedTests_Solution"
+        },
+        {
+          "displayName": "Exercise 12: Build Setup and Cleanup",
+          "description": "This section will introduce you to the hooks in the test framework for before and after the player build.",
+          "interactiveImport": true,
+          "path": "Samples~/12_BuildSetupCleanup"
+        },
+        {
+          "displayName": "Exercise 12: Solution",
+          "description": "This section will introduce you to the hooks in the test framework for before and after the player build.",
+          "interactiveImport": true,
+          "path": "Samples~/12_BuildSetupCleanup_Solution"
+        },
+        {
+          "displayName": "Exercise 13: Domain Reload",
+          "description": "In this section, you will learn how to invoke and wait for Domain Reloads.",
+          "interactiveImport": true,
+          "path": "Samples~/13_DomainReload"
+        },
+        {
+          "displayName": "Exercise 13: Solution",
+          "description": "In this section, you will learn how to invoke and wait for Domain Reloads.",
+          "interactiveImport": true,
+          "path": "Samples~/13_DomainReload_Solution"
+        },
+        {
+          "displayName": "Exercise 14: Preserve Test State",
+          "description": "This section will cover how to let variables and information in your tests survive domain reloads using serialization.",
+          "interactiveImport": true,
+          "path": "Samples~/14_PreserveTestState"
+        },
+        {
+          "displayName": "Exercise 14: Solution",
+          "description": "This section will cover how to let variables and information in your tests survive domain reloads using serialization.",
+          "interactiveImport": true,
+          "path": "Samples~/14_PreserveTestState_Solution"
+        },
+        {
+          "displayName": "Exercise 15: Test Cases",
+          "description": "This section will cover [TestCase] and similar NUnit attributes and how to work with them in UnityTests.",
+          "interactiveImport": true,
+          "path": "Samples~/15_TestCases"
+        },
+        {
+          "displayName": "Exercise 15: Solution",
+          "description": "This section will cover [TestCase] and similar NUnit attributes and how to work with them in UnityTests.",
+          "interactiveImport": true,
+          "path": "Samples~/15_TestCases_Solution"
+        },
+        {
+          "displayName": "Exercise 16: Custom Attributes",
+          "description": "In this section we will look at some ways of implementing custom NUnit attributes, which can be used to alter test execution.",
+          "interactiveImport": true,
+          "path": "Samples~/16_CustomAttributes"
+        },
+        {
+          "displayName": "Exercise 16: Solution",
+          "description": "In this section we will look at some ways of implementing custom NUnit attributes, which can be used to alter test execution.",
+          "interactiveImport": true,
+          "path": "Samples~/16_CustomAttributes_Solution"
+        },
+        {
+          "displayName": "Exercise 17: Runnings Tests Programmatically",
+          "description": "This section will introduce the TestRunnerApi, teaching you how to trigger a test run programmatically.",
+          "interactiveImport": true,
+          "path": "Samples~/17_RunningTestsProgrammatically"
+        },
+        {
+          "displayName": "Exercise 17: Solution",
+          "description": "This section will introduce the TestRunnerApi, teaching you how to trigger a test run programmatically.",
+          "interactiveImport": true,
+          "path": "Samples~/17_RunningTestsProgrammatically_Solution"
+        }
+      ],
+      "_fingerprint": "bd7f943e964734fe159ef03827ee64a0ab725741"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.test-framework@bd7f943e9647/LICENSE.md",
+        "sha256": "d3b09e9683afbc8d468a83000308f18e7133eaf7879af870747000a66e3c0693"
+      }
+    ],
+    "license_summary": "Test Framework copyright © 2024 Unity Technologies ApS\n\nLicensed under the Unity Companion License for Unity-dependent projects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License). \n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.timeline",
+    "version": "1.8.13",
+    "lock": {
+      "version": "1.8.13",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.director": "1.0.0",
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.modules.particlesystem": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.timeline@3a22918286f5",
+    "metadata": {
+      "name": "com.unity.timeline",
+      "displayName": "Timeline",
+      "version": "1.8.13",
+      "unity": "6000.0",
+      "keywords": [
+        "unity",
+        "animation",
+        "editor",
+        "timeline",
+        "tools"
+      ],
+      "description": "Use Unity Timeline to create cinematic content, game-play sequences, audio sequences, and complex particle effects.",
+      "dependencies": {
+        "com.unity.modules.director": "1.0.0",
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.particlesystem": "1.0.0"
+      },
+      "relatedPackages": {
+        "com.unity.timeline.tests": "1.8.13"
+      },
+      "_upm": {
+        "changelog": "### Fixed\n\n- Fix Track label name overflows when longer than available space. (UUM-130891)\n- Fixed an issue where the Timeline window would try to perform operations on an invalid cached Playable. (UUM-141748)\n- Fix performance regression in Custom Clip PlayableAsset Inspector where animated parameters with parent properties (nested fields) caused Timeline Window to refresh when scrubbing or playing the Timeline. (UUM-141805)\n- Fixed warnings logged for DocCodeExamples track types when the Timeline package is embedded in the Packages folder. ([UUM-142491](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-142491))\n- Fixed an issue where Timeline context menus would not handle '/' characters correctly when they were present in DisplayName attributes on tracks. ([UUM-144547](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-144547))\n- Fixed an issue where Timeline context menus would not handle DisplayName attributes that started with a '/' correctly. ([UUM-144548](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-144548))\n- Fixed errors being thrown when entering Play Mode in the Timeline Customization Samples in projects that use the Input System package. ([UUM-148499](https://jira.unity3d.com/browse/UUM-148499))"
+      },
+      "upmCi": {
+        "footprint": "bb1446ccbed479f8459244848fc538918b747504"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.timeline@1.8/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/com.unity.timeline.git",
+        "type": "git",
+        "revision": "7212b974a58951dfb2fe3dd5e0e85fa25eda823f"
+      },
+      "samples": [
+        {
+          "displayName": "Customization Samples",
+          "description": "This sample demonstrates how to create custom timeline tracks, clips, markers and actions.",
+          "path": "Samples~/Customization"
+        },
+        {
+          "displayName": "Gameplay Sequence Demo",
+          "description": "This sample demonstrates how Timeline can be used to create a small in-game moment, using built-in Timeline tracks.",
+          "path": "Samples~/GameplaySequenceDemo"
+        }
+      ],
+      "_fingerprint": "3a22918286f51d73dd374b3f8051050ab2ab08ac"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.timeline@3a22918286f5/LICENSE.md",
+        "sha256": "73111ef76bd8a502c29b167865620de787af612b5f0ba6b3a517ade3b9519853"
+      }
+    ],
+    "license_summary": "Timeline copyright © 2023 Unity Technologies\n\nLicensed under the Unity Companion License for Unity-dependent projects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License).\n\nUnless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.ugui",
+    "version": "2.0.0",
+    "lock": {
+      "version": "2.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.ui": "1.0.0",
+        "com.unity.modules.imgui": "1.0.0"
+      }
+    },
+    "path": "Library/PackageCache/com.unity.ugui@f3ea87521141",
+    "metadata": {
+      "name": "com.unity.ugui",
+      "displayName": "uGUI",
+      "version": "2.0.0",
+      "unity": "2019.2",
+      "keywords": [
+        "UI",
+        "ugui",
+        "Unity UI",
+        "Canvas",
+        "TextMeshPro",
+        "TextMesh Pro",
+        "Text",
+        "TMP",
+        "SDF"
+      ],
+      "description": "uGUI (Unity UI) is a set of tools for developing user interfaces for games and applications. It is a GameObject-based UI system that uses Components and the Game View to arrange, position, and style user interfaces. ​ You cannot use Unity UI to create or change user interfaces in the Unity Editor.",
+      "dependencies": {
+        "com.unity.modules.ui": "1.0.0",
+        "com.unity.modules.imgui": "1.0.0"
+      },
+      "_fingerprint": "f3ea87521141ffe80e1c9ea59cfc8ee77a1acda9"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.ugui@f3ea87521141/LICENSE.md",
+        "sha256": "a8e0cae87b2edb8c205ae6c308f20b89a09f32d62bd4a3ff0343bb4724a4201e"
+      }
+    ],
+    "license_summary": "uGUI Copyright © 2015-2020 Unity Technologies ApS (\"**_Unity_**\")\n\nLicensed under the Unity Companion License for Unity-dependent projects (see https://unity3d.com/legal/licenses/unity_companion_license).\n\n_Unless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  },
+  {
+    "name": "com.unity.visualscripting",
+    "version": "1.9.12",
+    "lock": {
+      "version": "1.9.12",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.ugui": "2.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "path": "Library/PackageCache/com.unity.visualscripting@4edfcc09512f",
+    "metadata": {
+      "name": "com.unity.visualscripting",
+      "displayName": "Visual Scripting",
+      "version": "1.9.12",
+      "unity": "6000.0",
+      "description": "Visual scripting is a workflow that uses visual, node-based graphs to design behaviors rather than write lines of C# script.\n\nEnabling artists, designers and programmers alike, visual scripting can be used to design final logic, quickly create prototypes, iterate on gameplay and create custom nodes to help streamline collaboration.\n\nVisual scripting is compatible with third-party APIs, including most packages, assets and custom libraries.",
+      "dependencies": {
+        "com.unity.ugui": "2.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "relatedPackages": {
+        "com.unity.visualscripting.tests": "1.9.12"
+      },
+      "_upm": {
+        "changelog": "### Changed\n- Added resets for static variables via `[RuntimeInitializeOnLoadMethod]` to support Fast Enter Play Mode.\n### Fixed\n- Fixed a bug where changes to graph connections in Play Mode were not being listened to by the graph. [UUM-130106](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-130106)\n- Fixed an OverflowException thrown when regenerating nodes for methods whose `ulong` parameters have default values exceeding `Int64.MaxValue`. [UUM-130107](https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-130107)"
+      },
+      "upmCi": {
+        "footprint": "cb423e062e2a2bf4a0417080eed1ce5692bd3049"
+      },
+      "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.visualscripting@1.9/manual/index.html",
+      "repository": {
+        "url": "https://github.cds.internal.unity3d.com/unity/com.unity.visualscripting.git",
+        "type": "git",
+        "revision": "c48fbffda45c8651be75bab8fb3e25a835e12ef2"
+      },
+      "_fingerprint": "4edfcc09512f786fe1a7f50476d320b36dab9676"
+    },
+    "legal": [
+      {
+        "path": "Library/PackageCache/com.unity.visualscripting@4edfcc09512f/LICENSE.md",
+        "sha256": "38110f8f09a9b7828467d10ba992c3ffb8e3819feb23bd37d8bd342cc78a478f"
+      },
+      {
+        "path": "Library/PackageCache/com.unity.visualscripting@4edfcc09512f/Third Party Notices.md",
+        "sha256": "76dadc7d5862b0c6a3a8741658c2667a535877a73dcf76db2ab03a9915adfc7d"
+      }
+    ],
+    "license_summary": "com.unity.visualscripting copyright © 2020 Unity Technologies\n\nLicensed under the Unity Package Distribution License (see https://unity3d.com/legal/licenses/Unity_Package_Distribution_License ).\n\nUnless expressly provided otherwise, the software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.\n"
+  }
+]

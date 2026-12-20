@@ -1,0 +1,28 @@
+{
+  "last_reviewed": "2026-10-06",
+  "apk": "Builds/Android/Pasjans.apk",
+  "apk_package": "pl.pawelkaczmarczyk.pasjans",
+  "versionCode": 11,
+  "versionName": "1.0",
+  "targetSdk": 36,
+  "minSdk": 25,
+  "abi": [
+    "arm64-v8a"
+  ],
+  "apk_permissions": [
+    "android.permission.INTERNET"
+  ],
+  "apk_signature": "verify succeeded; signer C=US, O=Android, CN=Android Debug",
+  "zipalign16KB": "verify successful; NOT an ELF alignment or runtime test",
+  "windows_exe_signature": "NotSigned",
+  "unity_player_signature": "Valid",
+  "windows_companyName": "",
+  "windows_productName": "",
+  "windows_productVersion": "6000.3.25f1 (e1dba0a9aba4)",
+  "windows_symbols_dir": "Pasjans Dziadka_BurstDebugInformation_DoNotShip",
+  "ndk": "27.2.12479018 r27c",
+  "emscripten": "3.1.39-git",
+  "dynamic_network_capture": "NOT PERFORMED",
+  "malware_scan": "NOT PERFORMED",
+  "full_CVE_SCA": "NOT PERFORMED"
+}

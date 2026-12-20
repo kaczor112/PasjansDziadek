@@ -15,7 +15,7 @@ namespace Pasjans.UI
         // Schemat: vYYYY.MM.DD_vCC.KK_HASH. Data oznacza dzień zmiany, CC liczbę
         // wypchniętych commitów, a KK kolejną zmianę kodu (od 01 po zmianie CC).
         // HASH jest skrótem ostatniego wypchniętego commita wskazanym dla wydania.
-        public const string DisplayVersion = "v2026.10.22_v08.03_7814aab";
+        public const string DisplayVersion = "v2026.12.20_v09.01_942e0dc";
         public const string PrivacyPolicyUrl = "https://pawelkaczmarczyk.pl/polityka-prywatnosci/";
         public static readonly Color Ink = new Color32(10, 17, 20, 255);
         public static readonly Color Red = new Color32(205, 22, 40, 255);
@@ -484,7 +484,7 @@ namespace Pasjans.UI
             if (game.IsGrandpaWin)
             {
                 grandpaBanner.color = new Color32(34, 116, 72, 255);
-                grandpaBannerText.text = "Wg Dziadka wygrałeś";
+                grandpaBannerText.text = "Wygrana wg Dziadka";
             }
             else if (game.IsGrandpaLoss)
             {
@@ -492,7 +492,7 @@ namespace Pasjans.UI
                 bool lateWin = game.IsLateGrandpaWin;
                 grandpaBanner.color = lateWin ? new Color32(238, 190, 57, 255) : new Color32(148, 38, 49, 255);
                 grandpaBannerText.color = lateWin ? Ink : Cream;
-                grandpaBannerText.text = lateWin ? "Wygrałeś, ale Dziadek by nie uznał :)" : "Wg Dziadka przegrałeś";
+                grandpaBannerText.text = lateWin ? "Wygrana, ale Dziadek by nie uznał :)" : "Przegrana wg Dziadka";
             }
             status.text = notice ?? "";
             modal.SetAsLastSibling();

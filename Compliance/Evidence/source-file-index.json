@@ -1,0 +1,574 @@
+[
+  {
+    "path": "Tools/Build-Android.ps1",
+    "sha256": "1eb2530fedeec5f81ebfb22dee168ac1aeb65fa79bb818fd9172bfc6eaa01b47"
+  },
+  {
+    "path": "Documentation/Testowanie.md",
+    "sha256": "1d526d31a9931d35e97e03d0a3933d4e2528ec4b4d6185003b96fbdf2329ac79"
+  },
+  {
+    "path": "Assets/WebGLTemplates.meta",
+    "sha256": "5fcd242be9858abf839962c0d78544e17045c70df1196a68aa260f8e39229f23"
+  },
+  {
+    "path": "TestResults/android-single-tap-v7.png",
+    "sha256": "5c6434be3ff16135218242969eca8fc8bc6baeb6beb3bc5621711e3675f3f720"
+  },
+  {
+    "path": "TestResults/android-menu-tap-v7.png",
+    "sha256": "5c6434be3ff16135218242969eca8fc8bc6baeb6beb3bc5621711e3675f3f720"
+  },
+  {
+    "path": "TestResults/android-double-tap-v7-controlled-before.png",
+    "sha256": "be5eb6fba5a200f9a27ee9e352268b2043e0f1aa6ff9534a05ff6b4fd527d99f"
+  },
+  {
+    "path": "TestResults/android-double-tap-v7-before.png",
+    "sha256": "5c6434be3ff16135218242969eca8fc8bc6baeb6beb3bc5621711e3675f3f720"
+  },
+  {
+    "path": "TestResults/android-double-tap-v7-after.png",
+    "sha256": "f7063e7687d41fcb22acadd072de3a281da11875ee0dafe5f60bbfd0aba6c5e8"
+  },
+  {
+    "path": "TestResults/android-device-v6.png",
+    "sha256": "6e39ca20f7c4611c475199104bd60aafe8a3b15fab78ce0f1503f5ba4a1be001"
+  },
+  {
+    "path": "TestResults/android-device-v5.png",
+    "sha256": "dffc2180ae8b239fa1d530063b8b46852059596b16bcb5de7ca86b23b9fb2b8d"
+  },
+  {
+    "path": "TestResults/android-device-logcat.txt",
+    "sha256": "278bd7fb32efb9f08a9feb4885065cc2bba74d27e15d0db427d8c292311e1c7a"
+  },
+  {
+    "path": "TestResults/android-device-logcat-v6.txt",
+    "sha256": "c0bcce934f1a73c6c71f9793d738c2cce2b3121732eff057ce40f8649845d9da"
+  },
+  {
+    "path": "TestResults/android-device-logcat-v5.txt",
+    "sha256": "4c1403cb84f1f37772e6bedde867b930e60f910c7bc3d49b708347607c0af1ab"
+  },
+  {
+    "path": "README.md",
+    "sha256": "6351b0f86e98ffc85c55c59f0dd3cde6038d416f48148db927107e945a711115"
+  },
+  {
+    "path": "Assets/Resources.meta",
+    "sha256": "dc8c596b48188b64705f7eec942d210d009617121cf8951d42d14099c87ac16f"
+  },
+  {
+    "path": "TestResults/editmode.xml",
+    "sha256": "407a8dc2eee72c2e769f21f8f4b22187a3b2b2024fdcc242b813de4e314ba517"
+  },
+  {
+    "path": "TestResults/editmode-web-no-ranking.xml",
+    "sha256": "1f29efc5ce7bdb6233d5c3e87978181376e16d79ff44ce3abe23a3155561c61b"
+  },
+  {
+    "path": "TestResults/editmode-version-ranking-selection.xml",
+    "sha256": "621ad76f02252f2d85440cb8ccf4ab59a93b3d83966ef373f2726dc391dc4ef2"
+  },
+  {
+    "path": "TestResults/editmode-screen-rotation.xml",
+    "sha256": "c753e256cd8d4b0f68dd73710278b3fe9fb6bbdb6de52a78f54f5a6f9179f496"
+  },
+  {
+    "path": "TestResults/editmode-modes.xml",
+    "sha256": "5ef162a03eeeea07acbfa3208f6810b6a7b4c8cd4eb252e65fa03f1839e60fc8"
+  },
+  {
+    "path": "TestResults/editmode-menu.xml",
+    "sha256": "c6dc454932cd0c0f4b6795f3b7c9c7d51f16e79dd2453553c7ea270e0f9eafe0"
+  },
+  {
+    "path": "TestResults/editmode-grandpa.xml",
+    "sha256": "bbbd40f9c7dbe1c268850f511efd2334a867d6e947acce89bd3e50dfadd46f61"
+  },
+  {
+    "path": "TestResults/editmode-card-readability.xml",
+    "sha256": "9f2fb62a6bfc88c42803d10803728d50ca7d943410f3c6f089ca5b64c3f5e04a"
+  },
+  {
+    "path": "TestResults/editmode-android-double-tap.xml",
+    "sha256": "a5531716f32bf435d702094fa01388c54d0029cc7df585b08d4480bf943c3dcb"
+  },
+  {
+    "path": "TestResults/editmode-android-bootstrap.xml",
+    "sha256": "e7914fee1920115a5b909f195e9ed89cb76829376c759e56d534769adecf1051"
+  },
+  {
+    "path": "TestResults/android-v7-save-restored.json",
+    "sha256": "b76c4847e02bb14fc42c1b7502ff998c7ce274cfa786c58c8cf287c2ad276c57"
+  },
+  {
+    "path": "TestResults/android-v7-save-before.json",
+    "sha256": "b76c4847e02bb14fc42c1b7502ff998c7ce274cfa786c58c8cf287c2ad276c57"
+  },
+  {
+    "path": "TestResults/android-v7-save-backup-before.json",
+    "sha256": "5398f12b50edacf21bfaf300d22cc3a1ec8fe4f23d2336ae954fd22b1f3e6340"
+  },
+  {
+    "path": "TestResults/android-v7-save-after-double-tap.json",
+    "sha256": "5c49951d499687e2a7aa4f23ea370a93ef16a996c3dd3f036909b667014efbd8"
+  },
+  {
+    "path": "TestResults/android-v7-double-tap-controlled.json",
+    "sha256": "5c49951d499687e2a7aa4f23ea370a93ef16a996c3dd3f036909b667014efbd8"
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "85d7af44d03306d2d07415ac26921342d22eddff8bdc869d0d27fed9a87029a7"
+  },
+  {
+    "path": "AGENTS.md",
+    "sha256": "f0fb15cbd57eef9ef1f1123d88f9be53e4de4c55acb7f54b3f8fd107c0e745f5"
+  },
+  {
+    "path": "Assets/Editor.meta",
+    "sha256": "61a7cea69680284cb74aa88ee93fd5abb8a02fa6fe996146223da48bb16afa9c"
+  },
+  {
+    "path": "Assets/Scripts.meta",
+    "sha256": "4cac4093b4632099a51d502537daa25904aed091adfc3559942706d85e6455ce"
+  },
+  {
+    "path": "Assets/WebGLTemplates/Pasjans.meta",
+    "sha256": "199093de12d85df65802c8caeacdd3d0ad34f6a3f34843116e18bd948a1ec943"
+  },
+  {
+    "path": "Assets/Art.meta",
+    "sha256": "fe2b36a4612dc312d60b863745958812b2b55c1e80391025736c43714fbf605e"
+  },
+  {
+    "path": "Assets/Editor/SmokeCapture.cs.meta",
+    "sha256": "40529d9b21a6baaa9c6d8220aa13cbb67af08723a5be8f8159d1038536337751"
+  },
+  {
+    "path": "Assets/Editor/SmokeCapture.cs",
+    "sha256": "e00478df5610507303f2f1bbaa3d34aedff2c83826c26fa3d488bfaa8844f590"
+  },
+  {
+    "path": "Assets/Editor/Pasjans.Editor.asmdef.meta",
+    "sha256": "0cf1bcf1d894ef85b1fd9a743fbaac763d796f6909c0934ded5e6ba7e15adbdc"
+  },
+  {
+    "path": "Assets/Editor/Pasjans.Editor.asmdef",
+    "sha256": "0cb6273270b0144f0ce767e0f2e05763c85c6c4b9773db1eeae4457a321e7afe"
+  },
+  {
+    "path": "Assets/Editor/BuildGame.cs.meta",
+    "sha256": "d59f97ba9c0e2b6c1e7988c2df00a771b364049273b334262b4c33c390690ebf"
+  },
+  {
+    "path": "Assets/Editor/BuildGame.cs",
+    "sha256": "9f10751a6b4a881c2425f31572cc2999ee229b8e1758f3df3e8e816eac67df0d"
+  },
+  {
+    "path": "Assets/WebGLTemplates/Pasjans/index.html.meta",
+    "sha256": "ca690a1f05a38b7e2526030f126120db4813060a32bc0edc009e691972789174"
+  },
+  {
+    "path": "Assets/WebGLTemplates/Pasjans/index.html",
+    "sha256": "812f4c06a7fc66d2728de4b9dd03e028f8bf6e07494a368755b45ab424a268e4"
+  },
+  {
+    "path": "Assets/Scenes.meta",
+    "sha256": "a80a7b316e7d7ce80c8a01ecb374702a04e91228a0729629c894c70250baea5d"
+  },
+  {
+    "path": "Assets/Settings.meta",
+    "sha256": "0b5ba35daae66cbfcfa17bf61091aeab7f3bed07681f8db7bed3fb72d178c2d4"
+  },
+  {
+    "path": "Assets/Tests.meta",
+    "sha256": "1427223454d26e0c61f6bc1bd65476726e3017456f146758d30a5342c19862ee"
+  },
+  {
+    "path": "Assets/Tests/Editor.meta",
+    "sha256": "3b1ac2cb8a5c6dcf3b54a5c43959bfa6b86a2a725fefe60617161d29104049d9"
+  },
+  {
+    "path": "Assets/Settings/UniversalRP.asset.meta",
+    "sha256": "8b7653265c1a9a054461264fc7b03bdbafc030149949fce5bf9e85924fb565a5"
+  },
+  {
+    "path": "Assets/Settings/UniversalRP.asset",
+    "sha256": "167d20e3285f9071dc9bcb0a4fee7cdf8bb335dd849ec96e4b3fa39bd401f266"
+  },
+  {
+    "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset.meta",
+    "sha256": "746a38b93f8f49b644ff6893456cf24db401e5c342aaae3864e91560d37c5422"
+  },
+  {
+    "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+    "sha256": "0220581002df3288af056d7627a6977df96f40a7503eb8189c4a381bdfe741ab"
+  },
+  {
+    "path": "Assets/Settings/Scenes.meta",
+    "sha256": "705b24f629af6836450c9fd2085f781fe11d8633bcaa0c7b3197058b93a766e5"
+  },
+  {
+    "path": "Assets/Art/GenerateAppIcon.ps1.meta",
+    "sha256": "8fd42efe86c44eefe8880c1bda5dda613daa3b532fa26189fadaf6cd28c51fa0"
+  },
+  {
+    "path": "Assets/Art/GenerateAppIcon.ps1",
+    "sha256": "f12ee14b5817e2c2ccf20cc6576bf80fca33999e6aabf657d20ad0a65d2f3ed4"
+  },
+  {
+    "path": "Assets/Art/AppIcon.svg.meta",
+    "sha256": "b18a1dd4edfd002d426586ee9deee06396199caee474fc9f59354eff33817ebd"
+  },
+  {
+    "path": "Assets/Art/AppIcon.svg",
+    "sha256": "05ae89502e3d6c89335b504ce4da40851969eed67700fef780066edd9b7943cf"
+  },
+  {
+    "path": "Assets/Art/AppIcon.png.meta",
+    "sha256": "d76b591b610333c4839b4e2e291e9daefb8e564defac5383e52a372870bedb95"
+  },
+  {
+    "path": "Assets/Art/AppIcon.png",
+    "sha256": "cbfe0bfecd439d9946017b93b7af9d42e79f7396ec6f2adabb55da0ba209e0e6"
+  },
+  {
+    "path": "Assets/Tests/Editor/CardTapCounterTests.cs",
+    "sha256": "d958e3cd7fd74ce8909f9eb0b2bb670382ff585be53b71663114e68f6d2a2d9b"
+  },
+  {
+    "path": "Assets/Settings/InputSystem_Actions.inputactions.meta",
+    "sha256": "e2df3de96691137dc24b37bd9009e7be17040f3e5cd6d5401b2cd9d8ae2c9c1d"
+  },
+  {
+    "path": "Assets/Settings/InputSystem_Actions.inputactions",
+    "sha256": "1c6cbb519d65ecfe19a29231735b7f54741a20ac1a8ad4f46a18e1bfb28a3c39"
+  },
+  {
+    "path": "Assets/Settings/DefaultVolumeProfile.asset.meta",
+    "sha256": "037700fc76ee8e15bf57a6608bf0229b50b9ba78a1095a943fe0add01a6bf5c5"
+  },
+  {
+    "path": "Assets/Settings/DefaultVolumeProfile.asset",
+    "sha256": "4789b43834dd5efb32eec4c3b436baf0895c9f8cf2a0624121da8dd812ee984a"
+  },
+  {
+    "path": "Assets/Tests/Editor/GameModeTests.cs",
+    "sha256": "a13720c7153a61de2e386e6fe6829b60ee9decaad1921713b38c1847898e0872"
+  },
+  {
+    "path": "Assets/Tests/Editor/CardTapCounterTests.cs.meta",
+    "sha256": "1577114f22d7dfb514480be4fa151bb5834491f2936d701d595a5b3a9cfe5ce0"
+  },
+  {
+    "path": "Assets/Tests/Editor/GameModeTests.cs.meta",
+    "sha256": "67cb72ab5321766434cae6408387c3bdfc44a4bc22251515c6841d829fe1f241"
+  },
+  {
+    "path": "Assets/Tests/Editor/GameSaveStoreTests.cs",
+    "sha256": "bc7aefa288eee188a070bf98fc3b609abec0f653023392b823c2366321a84fb9"
+  },
+  {
+    "path": "Assets/Settings/Lit2DSceneTemplate.scenetemplate.meta",
+    "sha256": "d4cc0f73332c3228945aa64f9c5019f1c1950d77703728c5e9674a0367c5e4d1"
+  },
+  {
+    "path": "Assets/Settings/Lit2DSceneTemplate.scenetemplate",
+    "sha256": "ca928761bf976c878d54df524a3742c5f1bca53a013b4061abd2c752c8a212aa"
+  },
+  {
+    "path": "Assets/Settings/Renderer2D.asset",
+    "sha256": "900455794d0d788504847c3aa54e03a0374fd3635afa295ed05c2f646f974705"
+  },
+  {
+    "path": "Assets/Settings/Renderer2D.asset.meta",
+    "sha256": "9689252004910cfad653e8a8d09b8c96befb560e1fb583033630db0f5bb76420"
+  },
+  {
+    "path": "Assets/Tests/Editor/ScreenRotationTests.cs.meta",
+    "sha256": "8fa966020ecf9c84293eaaba11a2ab0535ad33611e7b6eb359c565b22e106536"
+  },
+  {
+    "path": "Assets/Tests/Editor/ScreenRotationTests.cs",
+    "sha256": "308981da3a3f84a2a319d140de451ea7fbcd8f07c8d8f5ee8fadf1107f7ae773"
+  },
+  {
+    "path": "Assets/Tests/Editor/ReverseTableauSelectionTests.cs.meta",
+    "sha256": "89161f2602414328f963a76fc0126475670d8622420baada6abe58b0822f1381"
+  },
+  {
+    "path": "Assets/Tests/Editor/ReverseTableauSelectionTests.cs",
+    "sha256": "4e787469a8882115097994d4b41dae39796aa6651fcaa65753fd335038093713"
+  },
+  {
+    "path": "Assets/Tests/Editor/RankingTests.cs.meta",
+    "sha256": "d66bd0284603b4164e9b920dd93fbd481e2e7f400acd9b719ae5415b1dfd8731"
+  },
+  {
+    "path": "Assets/Tests/Editor/RankingTests.cs",
+    "sha256": "f261481321fb5b9e780a00e89bd920b1178d4cca8657193abc386c44b5b9e324"
+  },
+  {
+    "path": "Assets/Tests/Editor/Pasjans.EditModeTests.asmdef.meta",
+    "sha256": "a28448f1be09be44453342f91722c1b1b4da6a80ae769361aa19a969f85b5804"
+  },
+  {
+    "path": "Assets/Tests/Editor/Pasjans.EditModeTests.asmdef",
+    "sha256": "d254d104d80f10e07f30a17d9dc20bc1cbde9c67f83b5cc6b0fca2847ead7032"
+  },
+  {
+    "path": "Assets/Tests/Editor/KlondikeGameTests.cs.meta",
+    "sha256": "428c5f69c886ec70da54934aaca68a6111bbd77a70a096d63826f36e4d2851c4"
+  },
+  {
+    "path": "Assets/Tests/Editor/KlondikeGameTests.cs",
+    "sha256": "e56b825db66d9f926a3cc7e5da5f5b8c5124d2f9d3dc4ba9ccfd2b5739fa1c73"
+  },
+  {
+    "path": "Assets/Tests/Editor/GameSaveStoreTests.cs.meta",
+    "sha256": "57df0a0e81408223fb74f8247325829adc7aa5f318d357c8d36b69f48e3176ea"
+  },
+  {
+    "path": "Assets/Scenes/SampleScene.unity",
+    "sha256": "83acfefc32edbecaa3a1a3d7107bf7253281168912436d4b9141b2d5791effe3"
+  },
+  {
+    "path": "Assets/Settings/Scenes/URP2DSceneTemplate.unity.meta",
+    "sha256": "e7391ff924b7defdf30e0b0b235f8113618481c93f567e0c699c8895a9534579"
+  },
+  {
+    "path": "Assets/Settings/Scenes/URP2DSceneTemplate.unity",
+    "sha256": "f6fb3e91aaa90417e2920b7f903066833b3b9aea72ddcb5e46b91afa729c2e90"
+  },
+  {
+    "path": "Assets/Scenes/SampleScene.unity.meta",
+    "sha256": "204f446bc13539151c15af875550a7fa6f791662e967572a1b4b06fd0005dad1"
+  },
+  {
+    "path": "Assets/Scripts/UI.meta",
+    "sha256": "acffe8a8865d7c89e3eb477f6a50d2ce05a2dd384f160014b1717f1adeba4089"
+  },
+  {
+    "path": "Assets/Scripts/Pasjans.Runtime.asmdef.meta",
+    "sha256": "dde064853d4c65cdfcc442e79f334625a7af71c1ec6460a5b94229bb7056484a"
+  },
+  {
+    "path": "Assets/Scripts/Pasjans.Runtime.asmdef",
+    "sha256": "3008831ccc1c08dcaa9bbcd2ed10f3d2fa864c3caa365883709e42d2e097a369"
+  },
+  {
+    "path": "Assets/Scripts/Core.meta",
+    "sha256": "8e95a0f3866e91e4b017202e095522f670031d0a2fc64b4ba66b8941e2a22c1d"
+  },
+  {
+    "path": "Assets/Scripts/Core/KlondikeGame.cs.meta",
+    "sha256": "a7ee38a391ad619333f2557b827657400b3b5a0f3cabd1e1382449b982777d52"
+  },
+  {
+    "path": "Assets/Scripts/Core/KlondikeGame.cs",
+    "sha256": "08cbc1c3af9437b16408e8fa5c95e778b141e0d308843774a2e6bb459a0c8fc2"
+  },
+  {
+    "path": "Assets/Scripts/Core/GameState.cs.meta",
+    "sha256": "5c6dc5d5ed7bb13ffb13ed79be316399fa16cb83f436b6b54902cc4f6f4014a1"
+  },
+  {
+    "path": "Assets/Scripts/Core/GameState.cs",
+    "sha256": "eef6df2c3954829581e0e510e5f099054f58fd2e54d205f58c70b9aa5a5830d3"
+  },
+  {
+    "path": "Assets/Scripts/Persistence.meta",
+    "sha256": "017a0455873ae8d4741afb83bf4776d574b4cf7caf0d46446411bb7757859413"
+  },
+  {
+    "path": "ProjectSettings/EditorBuildSettings.asset",
+    "sha256": "58bcbfb23da7aab5acd696e7d83e9d75a86442ed39a582159d2493049361ba28"
+  },
+  {
+    "path": "ProjectSettings/DynamicsManager.asset",
+    "sha256": "b7c9a9dc08b98990109d4346f68745e15e238de400f96c583e53e1c83c743a78"
+  },
+  {
+    "path": "ProjectSettings/ClusterInputManager.asset",
+    "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+  },
+  {
+    "path": "ProjectSettings/AudioManager.asset",
+    "sha256": "aeedeb3243f07b61dbbe854aa08b5ef6f0b5274dd9852ad9f6129dde3e105a31"
+  },
+  {
+    "path": "ProjectSettings/InputManager.asset",
+    "sha256": "7a1bb836a1008d26d0860d143e9d9df7ca41731d30a72901b518063819c62df2"
+  },
+  {
+    "path": "ProjectSettings/GraphicsSettings.asset",
+    "sha256": "bcdb6ee570b5edc137b79e48f860495035136e494030e214fe39c151d16fe993"
+  },
+  {
+    "path": "ProjectSettings/EditorSettings.asset",
+    "sha256": "fe4a08ad89a92c468a8befd7d86d4389875b648e8ec60e712ba998f3de7194e4"
+  },
+  {
+    "path": "ProjectSettings/MultiplayerManager.asset",
+    "sha256": "aba89fd1a1ddad182727ad82727e536d27372e90328a8196da2a4560398983dd"
+  },
+  {
+    "path": "ProjectSettings/MemorySettings.asset",
+    "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd"
+  },
+  {
+    "path": "ProjectSettings/NavMeshAreas.asset",
+    "sha256": "80106cfa7e6181a1928b142c075f3e510d527441e3d79bc83590e4ac91e7cd66"
+  },
+  {
+    "path": "Packages/packages-lock.json",
+    "sha256": "b962aa6aa2ffbed7594183313c56534e61a1a79453187d2dd9426831bbebd8a5"
+  },
+  {
+    "path": "Packages/manifest.json",
+    "sha256": "737e967b53b452d640853201b810900974d6a146b3edc0601cd69ad43d5ead2b"
+  },
+  {
+    "path": "ProjectSettings/NetworkManager.asset",
+    "sha256": "46395def99a6b5ae38ebb19b3e18f75215a9d4172c219361521a5a51e051f386"
+  },
+  {
+    "path": "ProjectSettings/PackageManagerSettings.asset",
+    "sha256": "138547fbfa0c29cd6779387b25c492e7c302c268464010f936fbd14f61a12bcf"
+  },
+  {
+    "path": "Assets/Scripts/UI/GameModeMenu.cs",
+    "sha256": "d545ff65654809f030f3fce5fc9934793e668355cf569401d0dcc086ef32d8fd"
+  },
+  {
+    "path": "Assets/Scripts/UI/GameArt.cs.meta",
+    "sha256": "ccc83630278a2b95eb3be0058f0231c6c7805da991923db976f562c30d7de00c"
+  },
+  {
+    "path": "Assets/Scripts/UI/GameArt.cs",
+    "sha256": "f37ab065409acdf115465408edd39ced17a9eb7033d35638b4c36dc7d326bdf4"
+  },
+  {
+    "path": "Assets/Scripts/UI/CardView.cs.meta",
+    "sha256": "e4b9b9af5cad32580fb83e1ef543fd5cb7474ba3cf0f113c3d75b83007276105"
+  },
+  {
+    "path": "Assets/Scripts/UI/CardView.cs",
+    "sha256": "2132f96c45503a9dd1807eadae439f8cf8c5e36d2c2eee1f7cbf1fb46b4833e5"
+  },
+  {
+    "path": "Assets/Scripts/UI/PasjansApp.cs",
+    "sha256": "1bc5a79d99916be813a5bf42e536048de9928c636df3d0825328269f47ea450e"
+  },
+  {
+    "path": "Assets/Scripts/UI/GameModeMenu.cs.meta",
+    "sha256": "45bc4f2128bfff8fd4a5d69f2e7764f5aa03ea80747a0507b1df2c60b07f3d10"
+  },
+  {
+    "path": "Assets/Scripts/UI/PasjansApp.cs.meta",
+    "sha256": "0c855b7c55b9982ec8ea4f7ebe1bc5d5e331c14b4386119ed6672f518ee1c873"
+  },
+  {
+    "path": "Assets/Scripts/UI/PasjansBootstrap.cs",
+    "sha256": "05c349ce36b46d7419527ccdcff1d71ab50f717593b16399d759bed75458d324"
+  },
+  {
+    "path": "Assets/Scripts/UI/PasjansBootstrap.cs.meta",
+    "sha256": "b568970b0907971fb57c2fcc9e7e30e9df726480a5a0617bdae6fc7f0fa86d2e"
+  },
+  {
+    "path": "Assets/Resources/PerformanceTestRunInfo.json",
+    "sha256": "4835050814bc46b4827e61c4f19699ef217cbdbe9ed4127e2b1320e79043f247"
+  },
+  {
+    "path": "Assets/Resources/PerformanceTestRunSettings.json.meta",
+    "sha256": "befaf04e41156f7136d431cdd8985b16cc52c68d44dec52242a676897635af5b"
+  },
+  {
+    "path": "Assets/Resources/PerformanceTestRunSettings.json",
+    "sha256": "600c5c3dab7e18e51c28aad096457da91fcf60a3eedd908b6bf30194dae2b55b"
+  },
+  {
+    "path": "Assets/Resources/PerformanceTestRunInfo.json.meta",
+    "sha256": "2d160354946910ab7e5d0bc9c552cfb347932bbce9187993fa9a2699d50ac41a"
+  },
+  {
+    "path": "ProjectSettings/Physics2DSettings.asset",
+    "sha256": "50e61d70bc38c632cb0e6efe364a9c5bcfd9a8dbcf4e7b5ecfb06a2030c4518f"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/GameSaveJsonSerializer.cs",
+    "sha256": "e6c668daed2f2578a77e7ac196b13bec90aa77e7c1b3ee398f362d6a243b422d"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/GameSaveJsonSerializer.cs.meta",
+    "sha256": "3778eb62dbdcb6cb983c48c1a51909af0ee40d86ef7e8abb858a9bd9586d5eea"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/RankingStore.cs.meta",
+    "sha256": "a6f5417cf23cb5cf4a221ac7e5ca39464378e01ccabcf02925a316d7fd98c103"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/RankingStore.cs",
+    "sha256": "b05158f4c4cf668023119bbaa16117ab03eca15b10ad195289f1c84a066e32f3"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/GameSaveStore.cs.meta",
+    "sha256": "97c31487ad07043b652679f63d725c55d02a6fd42b23705f18e731d335189976"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/GameSaveStore.cs",
+    "sha256": "dfda442bb5c3d43253d20bd4c15d359b61eca4c0af1b7a53bea67b36a4fc45b1"
+  },
+  {
+    "path": "ProjectSettings/ProjectVersion.txt",
+    "sha256": "4a18b4936a9f83ec28b32cf336e6f62f6b00ddf12a48c792feac779add1380f3"
+  },
+  {
+    "path": "ProjectSettings/ProjectSettings.asset",
+    "sha256": "c74e72e327bf9718d549535f041471742296934ba0c67fd4bef90167d6926c04"
+  },
+  {
+    "path": "ProjectSettings/PresetManager.asset",
+    "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c"
+  },
+  {
+    "path": "ProjectSettings/ShaderGraphSettings.asset",
+    "sha256": "5c432c9c73fdf73fee91c8823ea02ab98e3b7a8edf341b5ae6901d699cce52a7"
+  },
+  {
+    "path": "ProjectSettings/QualitySettings.asset",
+    "sha256": "c90f8d7083c79480f3f954d4e1c412ed7838aa868654ed387e7a744a90f8181b"
+  },
+  {
+    "path": "ProjectSettings/TagManager.asset",
+    "sha256": "8e18b1c820e9c09e16bbd1f1b7842e9fb3b0158a0921b0964e0b8fa12c6e2c01"
+  },
+  {
+    "path": "ProjectSettings/XRSettings.asset",
+    "sha256": "edd2beb4a2e388312b4b7da241aa51070434005d82c59363f1237dd2e567585f"
+  },
+  {
+    "path": "ProjectSettings/VFXManager.asset",
+    "sha256": "f066c6483919961332415ee64204f74fe52f38c02e82892eb02b7a5b2e381f0e"
+  },
+  {
+    "path": "ProjectSettings/VersionControlSettings.asset",
+    "sha256": "e199cdfa6a8f2bf33cfd47e549198f13e3eb2a5099e908fdb4e0f14d939ccc6b"
+  },
+  {
+    "path": "ProjectSettings/URPProjectSettings.asset",
+    "sha256": "c317fe22b9488785c0611f0642429922e5d324430d929bffb41648130f30c218"
+  },
+  {
+    "path": "ProjectSettings/UnityConnectSettings.asset",
+    "sha256": "b7dd1e8290598f5ce86919ba1c98b42b766c8c42191a30fa2c4d12195c4ecd00"
+  },
+  {
+    "path": "ProjectSettings/TimeManager.asset",
+    "sha256": "1a83e54adbbda7c9f4851103a0c6ab7f6448a3343d4ea5b7620452fa08416ecd"
+  }
+]

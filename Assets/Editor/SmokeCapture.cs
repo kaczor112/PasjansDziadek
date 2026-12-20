@@ -279,7 +279,7 @@ namespace Pasjans.Editor
             var label = Field<Text>(app, "grandpaBannerText");
             bool lateWin = !win && app.Game.IsLateGrandpaWin;
             Check(banner.gameObject.activeSelf, "Komunikat Dziadka jest ukryty.");
-            Check(label.text == (win ? "Wg Dziadka wygrałeś" : lateWin ? "Wygrałeś, ale Dziadek by nie uznał :)" : "Wg Dziadka przegrałeś"),
+            Check(label.text == (win ? "Wygrana wg Dziadka" : lateWin ? "Wygrana, ale Dziadek by nie uznał :)" : "Przegrana wg Dziadka"),
                 "Niepoprawny tekst komunikatu.");
             Check(win ? banner.color.g > banner.color.r : lateWin ? banner.color.r > .8f && banner.color.g > .6f && banner.color.b < .3f :
                 banner.color.r > banner.color.g && banner.color.g < .3f, "Niepoprawny kolor komunikatu.");

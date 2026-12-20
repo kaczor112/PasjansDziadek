@@ -1,0 +1,19 @@
+{
+  "last_reviewed": "2026-10-06",
+  "unity": "6000.3.25f1",
+  "project": "v2026.10.05_06_v01_2a372d7",
+  "upm": 65,
+  "package_notice_entries": 61,
+  "engine_platform_entries": 179,
+  "asset_files": 86,
+  "asset_files_without_meta": 36,
+  "source_files": 143,
+  "not_performed": [
+    "dynamic network capture",
+    "Play Console inspection",
+    "host/CDN inspection",
+    "malware scan",
+    "complete CVE scan",
+    "legal ownership verification"
+  ]
+}

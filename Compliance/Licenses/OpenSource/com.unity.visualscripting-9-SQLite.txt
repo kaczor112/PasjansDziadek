@@ -1,0 +1,9 @@
+Component Name: SQLite
+
+License Type: Public Domain
+
+Copyright owner not applicable
+
+https://www.sqlite.org/index.html
+
+SQLite is in the public domain and does not require a license

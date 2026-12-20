@@ -1,0 +1,518 @@
+[
+  {
+    "path": "Assets/Art/AppIcon.png",
+    "size": 52415,
+    "sha256": "cbfe0bfecd439d9946017b93b7af9d42e79f7396ec6f2adabb55da0ba209e0e6",
+    "extension": ".png"
+  },
+  {
+    "path": "Assets/Art/AppIcon.png.meta",
+    "size": 4319,
+    "sha256": "d76b591b610333c4839b4e2e291e9daefb8e564defac5383e52a372870bedb95",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Art/AppIcon.svg",
+    "size": 1765,
+    "sha256": "05ae89502e3d6c89335b504ce4da40851969eed67700fef780066edd9b7943cf",
+    "extension": ".svg"
+  },
+  {
+    "path": "Assets/Art/AppIcon.svg.meta",
+    "size": 1229,
+    "sha256": "b18a1dd4edfd002d426586ee9deee06396199caee474fc9f59354eff33817ebd",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Art/GenerateAppIcon.ps1",
+    "size": 3571,
+    "sha256": "f12ee14b5817e2c2ccf20cc6576bf80fca33999e6aabf657d20ad0a65d2f3ed4",
+    "extension": ".ps1"
+  },
+  {
+    "path": "Assets/Art/GenerateAppIcon.ps1.meta",
+    "size": 155,
+    "sha256": "8fd42efe86c44eefe8880c1bda5dda613daa3b532fa26189fadaf6cd28c51fa0",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Art.meta",
+    "size": 172,
+    "sha256": "fe2b36a4612dc312d60b863745958812b2b55c1e80391025736c43714fbf605e",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Editor/BuildGame.cs",
+    "size": 4235,
+    "sha256": "9f10751a6b4a881c2425f31572cc2999ee229b8e1758f3df3e8e816eac67df0d",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Editor/BuildGame.cs.meta",
+    "size": 59,
+    "sha256": "d59f97ba9c0e2b6c1e7988c2df00a771b364049273b334262b4c33c390690ebf",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Editor/Pasjans.Editor.asmdef",
+    "size": 210,
+    "sha256": "0cb6273270b0144f0ce767e0f2e05763c85c6c4b9773db1eeae4457a321e7afe",
+    "extension": ".asmdef"
+  },
+  {
+    "path": "Assets/Editor/Pasjans.Editor.asmdef.meta",
+    "size": 166,
+    "sha256": "0cf1bcf1d894ef85b1fd9a743fbaac763d796f6909c0934ded5e6ba7e15adbdc",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Editor/SmokeCapture.cs",
+    "size": 27702,
+    "sha256": "e00478df5610507303f2f1bbaa3d34aedff2c83826c26fa3d488bfaa8844f590",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Editor/SmokeCapture.cs.meta",
+    "size": 240,
+    "sha256": "40529d9b21a6baaa9c6d8220aa13cbb67af08723a5be8f8159d1038536337751",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Editor.meta",
+    "size": 172,
+    "sha256": "61a7cea69680284cb74aa88ee93fd5abb8a02fa6fe996146223da48bb16afa9c",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Resources/PerformanceTestRunInfo.json",
+    "size": 3122,
+    "sha256": "4835050814bc46b4827e61c4f19699ef217cbdbe9ed4127e2b1320e79043f247",
+    "extension": ".json"
+  },
+  {
+    "path": "Assets/Resources/PerformanceTestRunInfo.json.meta",
+    "size": 158,
+    "sha256": "2d160354946910ab7e5d0bc9c552cfb347932bbce9187993fa9a2699d50ac41a",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Resources/PerformanceTestRunSettings.json",
+    "size": 23,
+    "sha256": "600c5c3dab7e18e51c28aad096457da91fcf60a3eedd908b6bf30194dae2b55b",
+    "extension": ".json"
+  },
+  {
+    "path": "Assets/Resources/PerformanceTestRunSettings.json.meta",
+    "size": 158,
+    "sha256": "befaf04e41156f7136d431cdd8985b16cc52c68d44dec52242a676897635af5b",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Resources.meta",
+    "size": 172,
+    "sha256": "dc8c596b48188b64705f7eec942d210d009617121cf8951d42d14099c87ac16f",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scenes/SampleScene.unity",
+    "size": 9947,
+    "sha256": "83acfefc32edbecaa3a1a3d7107bf7253281168912436d4b9141b2d5791effe3",
+    "extension": ".unity"
+  },
+  {
+    "path": "Assets/Scenes/SampleScene.unity.meta",
+    "size": 155,
+    "sha256": "204f446bc13539151c15af875550a7fa6f791662e967572a1b4b06fd0005dad1",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scenes.meta",
+    "size": 172,
+    "sha256": "a80a7b316e7d7ce80c8a01ecb374702a04e91228a0729629c894c70250baea5d",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/Core/GameState.cs",
+    "size": 4470,
+    "sha256": "eef6df2c3954829581e0e510e5f099054f58fd2e54d205f58c70b9aa5a5830d3",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/Core/GameState.cs.meta",
+    "size": 243,
+    "sha256": "5c6dc5d5ed7bb13ffb13ed79be316399fa16cb83f436b6b54902cc4f6f4014a1",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/Core/KlondikeGame.cs",
+    "size": 20730,
+    "sha256": "08cbc1c3af9437b16408e8fa5c95e778b141e0d308843774a2e6bb459a0c8fc2",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/Core/KlondikeGame.cs.meta",
+    "size": 243,
+    "sha256": "a7ee38a391ad619333f2557b827657400b3b5a0f3cabd1e1382449b982777d52",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/Core.meta",
+    "size": 172,
+    "sha256": "8e95a0f3866e91e4b017202e095522f670031d0a2fc64b4ba66b8941e2a22c1d",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/Pasjans.Runtime.asmdef",
+    "size": 141,
+    "sha256": "3008831ccc1c08dcaa9bbcd2ed10f3d2fa864c3caa365883709e42d2e097a369",
+    "extension": ".asmdef"
+  },
+  {
+    "path": "Assets/Scripts/Pasjans.Runtime.asmdef.meta",
+    "size": 166,
+    "sha256": "dde064853d4c65cdfcc442e79f334625a7af71c1ec6460a5b94229bb7056484a",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/GameSaveJsonSerializer.cs",
+    "size": 613,
+    "sha256": "e6c668daed2f2578a77e7ac196b13bec90aa77e7c1b3ee398f362d6a243b422d",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/GameSaveJsonSerializer.cs.meta",
+    "size": 240,
+    "sha256": "3778eb62dbdcb6cb983c48c1a51909af0ee40d86ef7e8abb858a9bd9586d5eea",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/GameSaveStore.cs",
+    "size": 14719,
+    "sha256": "dfda442bb5c3d43253d20bd4c15d359b61eca4c0af1b7a53bea67b36a4fc45b1",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/GameSaveStore.cs.meta",
+    "size": 240,
+    "sha256": "97c31487ad07043b652679f63d725c55d02a6fd42b23705f18e731d335189976",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/RankingStore.cs",
+    "size": 10376,
+    "sha256": "b05158f4c4cf668023119bbaa16117ab03eca15b10ad195289f1c84a066e32f3",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/Persistence/RankingStore.cs.meta",
+    "size": 59,
+    "sha256": "a6f5417cf23cb5cf4a221ac7e5ca39464378e01ccabcf02925a316d7fd98c103",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/Persistence.meta",
+    "size": 169,
+    "sha256": "017a0455873ae8d4741afb83bf4776d574b4cf7caf0d46446411bb7757859413",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/UI/CardView.cs",
+    "size": 6931,
+    "sha256": "2132f96c45503a9dd1807eadae439f8cf8c5e36d2c2eee1f7cbf1fb46b4833e5",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/UI/CardView.cs.meta",
+    "size": 59,
+    "sha256": "e4b9b9af5cad32580fb83e1ef543fd5cb7474ba3cf0f113c3d75b83007276105",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/UI/GameArt.cs",
+    "size": 6543,
+    "sha256": "f37ab065409acdf115465408edd39ced17a9eb7033d35638b4c36dc7d326bdf4",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/UI/GameArt.cs.meta",
+    "size": 59,
+    "sha256": "ccc83630278a2b95eb3be0058f0231c6c7805da991923db976f562c30d7de00c",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/UI/GameModeMenu.cs",
+    "size": 633,
+    "sha256": "d545ff65654809f030f3fce5fc9934793e668355cf569401d0dcc086ef32d8fd",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/UI/GameModeMenu.cs.meta",
+    "size": 60,
+    "sha256": "45bc4f2128bfff8fd4a5d69f2e7764f5aa03ea80747a0507b1df2c60b07f3d10",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/UI/PasjansApp.cs",
+    "size": 44421,
+    "sha256": "1bc5a79d99916be813a5bf42e536048de9928c636df3d0825328269f47ea450e",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/UI/PasjansApp.cs.meta",
+    "size": 243,
+    "sha256": "0c855b7c55b9982ec8ea4f7ebe1bc5d5e331c14b4386119ed6672f518ee1c873",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/UI/PasjansBootstrap.cs",
+    "size": 695,
+    "sha256": "05c349ce36b46d7419527ccdcff1d71ab50f717593b16399d759bed75458d324",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Scripts/UI/PasjansBootstrap.cs.meta",
+    "size": 59,
+    "sha256": "b568970b0907971fb57c2fcc9e7e30e9df726480a5a0617bdae6fc7f0fa86d2e",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts/UI.meta",
+    "size": 172,
+    "sha256": "acffe8a8865d7c89e3eb477f6a50d2ce05a2dd384f160014b1717f1adeba4089",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Scripts.meta",
+    "size": 172,
+    "sha256": "4cac4093b4632099a51d502537daa25904aed091adfc3559942706d85e6455ce",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Settings/DefaultVolumeProfile.asset",
+    "size": 18777,
+    "sha256": "4789b43834dd5efb32eec4c3b436baf0895c9f8cf2a0624121da8dd812ee984a",
+    "extension": ".asset"
+  },
+  {
+    "path": "Assets/Settings/DefaultVolumeProfile.asset.meta",
+    "size": 189,
+    "sha256": "037700fc76ee8e15bf57a6608bf0229b50b9ba78a1095a943fe0add01a6bf5c5",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Settings/InputSystem_Actions.inputactions",
+    "size": 41005,
+    "sha256": "1c6cbb519d65ecfe19a29231735b7f54741a20ac1a8ad4f46a18e1bfb28a3c39",
+    "extension": ".inputactions"
+  },
+  {
+    "path": "Assets/Settings/InputSystem_Actions.inputactions.meta",
+    "size": 376,
+    "sha256": "e2df3de96691137dc24b37bd9009e7be17040f3e5cd6d5401b2cd9d8ae2c9c1d",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Settings/Lit2DSceneTemplate.scenetemplate",
+    "size": 3942809,
+    "sha256": "ca928761bf976c878d54df524a3742c5f1bca53a013b4061abd2c752c8a212aa",
+    "extension": ".scenetemplate"
+  },
+  {
+    "path": "Assets/Settings/Lit2DSceneTemplate.scenetemplate.meta",
+    "size": 189,
+    "sha256": "d4cc0f73332c3228945aa64f9c5019f1c1950d77703728c5e9674a0367c5e4d1",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Settings/Renderer2D.asset",
+    "size": 3629,
+    "sha256": "900455794d0d788504847c3aa54e03a0374fd3635afa295ed05c2f646f974705",
+    "extension": ".asset"
+  },
+  {
+    "path": "Assets/Settings/Renderer2D.asset.meta",
+    "size": 189,
+    "sha256": "9689252004910cfad653e8a8d09b8c96befb560e1fb583033630db0f5bb76420",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Settings/Scenes/URP2DSceneTemplate.unity",
+    "size": 9881,
+    "sha256": "f6fb3e91aaa90417e2920b7f903066833b3b9aea72ddcb5e46b91afa729c2e90",
+    "extension": ".unity"
+  },
+  {
+    "path": "Assets/Settings/Scenes/URP2DSceneTemplate.unity.meta",
+    "size": 155,
+    "sha256": "e7391ff924b7defdf30e0b0b235f8113618481c93f567e0c699c8895a9534579",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Settings/Scenes.meta",
+    "size": 172,
+    "sha256": "705b24f629af6836450c9fd2085f781fe11d8633bcaa0c7b3197058b93a766e5",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset",
+    "size": 25760,
+    "sha256": "0220581002df3288af056d7627a6977df96f40a7503eb8189c4a381bdfe741ab",
+    "extension": ".asset"
+  },
+  {
+    "path": "Assets/Settings/UniversalRenderPipelineGlobalSettings.asset.meta",
+    "size": 189,
+    "sha256": "746a38b93f8f49b644ff6893456cf24db401e5c342aaae3864e91560d37c5422",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Settings/UniversalRP.asset",
+    "size": 4590,
+    "sha256": "167d20e3285f9071dc9bcb0a4fee7cdf8bb335dd849ec96e4b3fa39bd401f266",
+    "extension": ".asset"
+  },
+  {
+    "path": "Assets/Settings/UniversalRP.asset.meta",
+    "size": 189,
+    "sha256": "8b7653265c1a9a054461264fc7b03bdbafc030149949fce5bf9e85924fb565a5",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Settings.meta",
+    "size": 172,
+    "sha256": "0b5ba35daae66cbfcfa17bf61091aeab7f3bed07681f8db7bed3fb72d178c2d4",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests/Editor/CardTapCounterTests.cs",
+    "size": 978,
+    "sha256": "d958e3cd7fd74ce8909f9eb0b2bb670382ff585be53b71663114e68f6d2a2d9b",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Tests/Editor/CardTapCounterTests.cs.meta",
+    "size": 59,
+    "sha256": "1577114f22d7dfb514480be4fa151bb5834491f2936d701d595a5b3a9cfe5ce0",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests/Editor/GameModeTests.cs",
+    "size": 11334,
+    "sha256": "a13720c7153a61de2e386e6fe6829b60ee9decaad1921713b38c1847898e0872",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Tests/Editor/GameModeTests.cs.meta",
+    "size": 60,
+    "sha256": "67cb72ab5321766434cae6408387c3bdfc44a4bc22251515c6841d829fe1f241",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests/Editor/GameSaveStoreTests.cs",
+    "size": 11366,
+    "sha256": "bc7aefa288eee188a070bf98fc3b609abec0f653023392b823c2366321a84fb9",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Tests/Editor/GameSaveStoreTests.cs.meta",
+    "size": 59,
+    "sha256": "57df0a0e81408223fb74f8247325829adc7aa5f318d357c8d36b69f48e3176ea",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests/Editor/KlondikeGameTests.cs",
+    "size": 16361,
+    "sha256": "e56b825db66d9f926a3cc7e5da5f5b8c5124d2f9d3dc4ba9ccfd2b5739fa1c73",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Tests/Editor/KlondikeGameTests.cs.meta",
+    "size": 59,
+    "sha256": "428c5f69c886ec70da54934aaca68a6111bbd77a70a096d63826f36e4d2851c4",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests/Editor/Pasjans.EditModeTests.asmdef",
+    "size": 233,
+    "sha256": "d254d104d80f10e07f30a17d9dc20bc1cbde9c67f83b5cc6b0fca2847ead7032",
+    "extension": ".asmdef"
+  },
+  {
+    "path": "Assets/Tests/Editor/Pasjans.EditModeTests.asmdef.meta",
+    "size": 166,
+    "sha256": "a28448f1be09be44453342f91722c1b1b4da6a80ae769361aa19a969f85b5804",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests/Editor/RankingTests.cs",
+    "size": 13994,
+    "sha256": "f261481321fb5b9e780a00e89bd920b1178d4cca8657193abc386c44b5b9e324",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Tests/Editor/RankingTests.cs.meta",
+    "size": 59,
+    "sha256": "d66bd0284603b4164e9b920dd93fbd481e2e7f400acd9b719ae5415b1dfd8731",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests/Editor/ReverseTableauSelectionTests.cs",
+    "size": 1083,
+    "sha256": "4e787469a8882115097994d4b41dae39796aa6651fcaa65753fd335038093713",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Tests/Editor/ReverseTableauSelectionTests.cs.meta",
+    "size": 60,
+    "sha256": "89161f2602414328f963a76fc0126475670d8622420baada6abe58b0822f1381",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests/Editor/ScreenRotationTests.cs",
+    "size": 1212,
+    "sha256": "308981da3a3f84a2a319d140de451ea7fbcd8f07c8d8f5ee8fadf1107f7ae773",
+    "extension": ".cs"
+  },
+  {
+    "path": "Assets/Tests/Editor/ScreenRotationTests.cs.meta",
+    "size": 59,
+    "sha256": "8fa966020ecf9c84293eaaba11a2ab0535ad33611e7b6eb359c565b22e106536",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests/Editor.meta",
+    "size": 172,
+    "sha256": "3b1ac2cb8a5c6dcf3b54a5c43959bfa6b86a2a725fefe60617161d29104049d9",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/Tests.meta",
+    "size": 172,
+    "sha256": "1427223454d26e0c61f6bc1bd65476726e3017456f146758d30a5342c19862ee",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/WebGLTemplates/Pasjans/index.html",
+    "size": 1943,
+    "sha256": "812f4c06a7fc66d2728de4b9dd03e028f8bf6e07494a368755b45ab424a268e4",
+    "extension": ".html"
+  },
+  {
+    "path": "Assets/WebGLTemplates/Pasjans/index.html.meta",
+    "size": 152,
+    "sha256": "ca690a1f05a38b7e2526030f126120db4813060a32bc0edc009e691972789174",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/WebGLTemplates/Pasjans.meta",
+    "size": 169,
+    "sha256": "199093de12d85df65802c8caeacdd3d0ad34f6a3f34843116e18bd948a1ec943",
+    "extension": ".meta"
+  },
+  {
+    "path": "Assets/WebGLTemplates.meta",
+    "size": 169,
+    "sha256": "5fcd242be9858abf839962c0d78544e17045c70df1196a68aa260f8e39229f23",
+    "extension": ".meta"
+  }
+]

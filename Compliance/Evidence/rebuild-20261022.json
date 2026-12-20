@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-22",
+  "document_status": "Test build record; not production approval",
+  "display_version": "v2026.10.22_v08.03_7814aab",
+  "android_version_code": 19,
+  "bundle_version": "1.0",
+  "unity_version": "6000.3.25f1 (e1dba0a9aba4)",
+  "upstream": {
+    "ref": "origin/main",
+    "sha": "7814aabbb3200f8fe6046e844a5a6af24f028701",
+    "commit_count": 8,
+    "remote_ref_verified": true
+  },
+  "source_state": "Dirty working tree including earlier foundation drag and late-win banner fixes; no commit or push by this request",
+  "source_sha256": {
+    "Assets/Scripts/UI/PasjansApp.cs": "a768f9307b9987a48192e28c77c2e126aaec5f2882ec27ede127c633912b6b8a",
+    "Assets/Scripts/UI/GameArt.cs": "f37ab065409acdf115465408edd39ced17a9eb7033d35638b4c36dc7d326bdf4",
+    "Assets/Scripts/UI/CardView.cs": "847c218a10582801234295d3dd65360bbda9ca0ee540e0322c62fab57333a8b4",
+    "Assets/Scripts/Core/KlondikeGame.cs": "9a6bc3abad35aa4e610a5ed97ea9cfd3c20f092b6bda1ccb24f6b76abca81aab",
+    "ProjectSettings/ProjectSettings.asset": "995b2ca8ce2ded8bc4de72a6be3883e157e87f6c0fe0116ce86c47927f024cc5",
+    "Packages/manifest.json": "737e967b53b452d640853201b810900974d6a146b3edc0601cd69ad43d5ead2b",
+    "Packages/packages-lock.json": "b962aa6aa2ffbed7594183313c56534e61a1a79453187d2dd9426831bbebd8a5"
+  },
+  "checks": {
+    "editmode": {
+      "passed": 117,
+      "failed": 0,
+      "xml": "TestResults/editmode-rebuild-20261022.xml"
+    },
+    "ui_smoke": "TestResults/smoke-rebuild-20261022.log",
+    "windows_and_web_builds": "Succeeded",
+    "zip_integrity": "Passed; start files present, no DoNotShip/PDB/MDB",
+    "display_version_in_windows_web_android_data": "Verified",
+    "android": {
+      "full_rebuild": true,
+      "gradle_fallback": "Succeeded after Unity packaging loopback error",
+      "arm": "arm64-v8a",
+      "min_api": 25,
+      "target_api": 36,
+      "signature_v2": true,
+      "signer": "Android Debug"
+    },
+    "physical_device_test": false,
+    "production_compliance_approval": false
+  },
+  "artifacts": {
+    "Builds/Android/Pasjans.apk": {
+      "sha256": "fd022936ef35420d3b6acc95afb973b55603187da9e1813a992cedee158f2dec",
+      "bytes": 29376373
+    },
+    "Builds/Pasjans-Windows.zip": {
+      "sha256": "81612027a841891e6aac1a4e84ef08f69fa637eab15797f71094e8a45852de0e",
+      "bytes": 36332815
+    },
+    "Builds/Pasjans-Web.zip": {
+      "sha256": "b7581b94c8c22fb16fb80651788405e81d1a74684f347a91e1f73e1757eb3cad",
+      "bytes": 15646840
+    },
+    "Builds/Windows/Pasjans.exe": {
+      "sha256": "b28490eaeea8af3606fc8db8cd92f522ce6c5d4f8eb65cc66ad2d62f929f328c",
+      "bytes": 667136
+    },
+    "Builds/Windows/Pasjans_Data/Managed/Pasjans.Runtime.dll": {
+      "sha256": "d094171a08cb8384cc7fb6619455eec8858ac332a9d12468be11e6f750461a3e",
+      "bytes": 60928
+    },
+    "Builds/Web/Build/Web.wasm": {
+      "sha256": "d7584b200372edc7e3e050ff7f2edb8187c1332602cb9045cb057b02d121bbd7",
+      "bytes": 48530028
+    },
+    "Builds/Web/Build/Web.data": {
+      "sha256": "0359cd1a09d9907b73c26ee1e7356172bfc23d21ad2ef5b0ae559262d26e510e",
+      "bytes": 10033044
+    }
+  },
+  "rights_guide": "Compliance/Licenses/RIGHTS_GUIDE_PL.md",
+  "asset_source_evidence": "Compliance/Evidence/asset-provenance-20261022.json",
+  "remaining_actions": "Compliance/ACTION_REQUIRED.md"
+}

@@ -1,0 +1,128 @@
+{
+  "reviewed_on": "2026-10-22",
+  "document_status": "Source evidence; not a legal clearance",
+  "scope": "Bundled Unity Universal 2D project template comparison; no ownership statement by the user is inferred",
+  "unity_version": "6000.3.25f1",
+  "source_archive": {
+    "path": "C:/Program Files/Unity/Hub/Editor/6000.3.25f1/Editor/Data/Resources/PackageManager/ProjectTemplates/com.unity.template.2d-cross-platform-2d-6.1.6.tgz",
+    "sha256": "60CB05A7F7374146EBD854EFE3DF99A30A7280111F8286BAFFED42031D7D2ECE",
+    "source_kind": "ProjectTemplates archive in installed Unity Editor distribution"
+  },
+  "package_json_entry": "package/package.json",
+  "package_metadata": {
+    "dependencies": {
+      "com.unity.collab-proxy": "2.6.0",
+      "com.unity.2d.animation": "10.1.4",
+      "com.unity.2d.psdimporter": "10.0.0",
+      "com.unity.2d.sprite": "1.0.0",
+      "com.unity.2d.spriteshape": "10.0.7",
+      "com.unity.2d.tilemap": "1.0.0",
+      "com.unity.2d.tilemap.extras": "4.2.1",
+      "com.unity.2d.aseprite": "1.2.1",
+      "com.unity.2d.tooling": "1.0.0",
+      "com.unity.ide.rider": "3.0.34",
+      "com.unity.ide.visualstudio": "2.0.22",
+      "com.unity.inputsystem": "1.12.0",
+      "com.unity.render-pipelines.universal": "17.0.3",
+      "com.unity.test-framework": "1.4.5",
+      "com.unity.timeline": "1.8.7",
+      "com.unity.ugui": "2.0.0",
+      "com.unity.visualscripting": "1.9.5"
+    },
+    "description": "This is an empty project configured for 2D apps. It uses Unity Universal Render Pipeline pre-configured with 2D Renderer.",
+    "displayName": "Universal 2D",
+    "host": "hub",
+    "name": "com.unity.template.universal-2d",
+    "type": "template",
+    "unity": "6000.1",
+    "unityRelease": "0b1",
+    "version": "6.1.6",
+    "_upm": {
+      "changelog": "### Changed\n- Updated active quality settings to highest\n- Removed domain reload"
+    },
+    "upmCi": {
+      "footprint": "d22d231cc4d924fd0e0ba0b796e394be359ada76"
+    },
+    "repository": {
+      "url": "https://github.cds.internal.unity3d.com/unity/unity.git",
+      "type": "git",
+      "revision": "77c25c9fd59a21a5b02ab00ec096bf7738e531fa"
+    }
+  },
+  "license": {
+    "archive_entry": "package/LICENSE.md",
+    "copied_to": "Compliance/Licenses/Other/Unity_2D_template_LICENSE.txt",
+    "sha256": "20F2DF7BAF45778F3C44B1E394DA7DA0FAA1A0445F8FEA2C9F94FFDA57F35A27",
+    "copied_file_sha256": "20F2DF7BAF45778F3C44B1E394DA7DA0FAA1A0445F8FEA2C9F94FFDA57F35A27",
+    "declared_copyright": "com.unity.template.universal-2d copyright © 2021 Unity Technologies",
+    "declared_license": "Unity Companion License for Unity-dependent projects",
+    "declared_license_url": "https://unity3d.com/legal/licenses/unity_companion_license",
+    "limitation": "Supplier short license statement; full UCL terms, Unity plan entitlement and distribution obligations require separate review"
+  },
+  "comparisons": [
+    {
+      "project_path": "Assets/Settings/DefaultVolumeProfile.asset",
+      "archive_entry": "package/ProjectData~/Assets/Settings/DefaultVolumeProfile.asset",
+      "archive_file_sha256": "CB88AC788E6F2AC42DDA3D6BC1593CEFABA460E96AEAE1B1C8FA7BEF3E90E1E7",
+      "project_file_sha256": "4789B43834DD5EFB32EEC4C3B436BAF0895C9F8CF2A0624121DA8DD812EE984A",
+      "byte_identical": false,
+      "interpretation": "Not byte-identical; this comparison alone does not prove origin of modified project file"
+    },
+    {
+      "project_path": "Assets/Settings/Renderer2D.asset",
+      "archive_entry": "package/ProjectData~/Assets/Settings/Renderer2D.asset",
+      "archive_file_sha256": "900455794D0D788504847C3AA54E03A0374FD3635AFA295ED05C2F646F974705",
+      "project_file_sha256": "900455794D0D788504847C3AA54E03A0374FD3635AFA295ED05C2F646F974705",
+      "byte_identical": true,
+      "interpretation": "Exact byte-for-byte match to bundled Unity template"
+    },
+    {
+      "project_path": "Assets/Settings/UniversalRP.asset",
+      "archive_entry": "package/ProjectData~/Assets/Settings/UniversalRP.asset",
+      "archive_file_sha256": "45658328087A5C7DAA2E74FE88BB1863262586A789D9978E5CFB7486AEB6AEC0",
+      "project_file_sha256": "167D20E3285F9071DC9BCB0A4FEE7CDF8BB335DD849EC96E4B3FA39BD401F266",
+      "byte_identical": false,
+      "interpretation": "Not byte-identical; this comparison alone does not prove origin of modified project file"
+    },
+    {
+      "project_path": "Assets/Settings/InputSystem_Actions.inputactions",
+      "archive_entry": "package/ProjectData~/Assets/Settings/InputSystem_Actions.inputactions",
+      "archive_file_sha256": "1C6CBB519D65ECFE19A29231735B7F54741A20AC1A8AD4F46A18E1BFB28A3C39",
+      "project_file_sha256": "1C6CBB519D65ECFE19A29231735B7F54741A20AC1A8AD4F46A18E1BFB28A3C39",
+      "byte_identical": true,
+      "interpretation": "Exact byte-for-byte match to bundled Unity template"
+    },
+    {
+      "project_path": "Assets/Settings/Lit2DSceneTemplate.scenetemplate",
+      "archive_entry": "package/ProjectData~/Assets/Settings/Lit2DSceneTemplate.scenetemplate",
+      "archive_file_sha256": "CA928761BF976C878D54DF524A3742C5F1BCA53A013B4061ABD2C752C8A212AA",
+      "project_file_sha256": "CA928761BF976C878D54DF524A3742C5F1BCA53A013B4061ABD2C752C8A212AA",
+      "byte_identical": true,
+      "interpretation": "Exact byte-for-byte match to bundled Unity template"
+    },
+    {
+      "project_path": "Assets/Scenes/SampleScene.unity",
+      "archive_entry": "package/ProjectData~/Assets/Scenes/SampleScene.unity",
+      "archive_file_sha256": "387D8216A517BE775B6ECC2AB55B97ECE687C3372322DA2BA027A96908014912",
+      "project_file_sha256": "83ACFEFC32EDBECAA3A1A3D7107BF7253281168912436D4B9141B2D5791EFFE3",
+      "byte_identical": false,
+      "interpretation": "Not byte-identical; this comparison alone does not prove origin of modified project file"
+    },
+    {
+      "project_path": "Assets/Settings/Scenes/URP2DSceneTemplate.unity",
+      "archive_entry": "package/ProjectData~/Assets/Settings/Scenes/URP2DSceneTemplate.unity",
+      "archive_file_sha256": "F6FB3E91AAA90417E2920B7F903066833B3B9AEA72DDCB5E46B91AFA729C2E90",
+      "project_file_sha256": "F6FB3E91AAA90417E2920B7F903066833B3B9AEA72DDCB5E46B91AFA729C2E90",
+      "byte_identical": true,
+      "interpretation": "Exact byte-for-byte match to bundled Unity template"
+    }
+  ],
+  "conclusions": [
+    "The project Lit2DSceneTemplate.scenetemplate, including its embedded preview texture, is byte-identical to the bundled Unity template file. Its technical source is identified.",
+    "InputSystem_Actions.inputactions, Renderer2D.asset and URP2DSceneTemplate.unity also match the bundled Unity template exactly.",
+    "This evidence supports supplier licensing provenance, not authorship of these Unity assets by the game developer.",
+    "SampleScene.unity, UniversalRP.asset and DefaultVolumeProfile.asset differ from the supplied template; this record does not attribute all modifications.",
+    "This record does not identify the LegacyRuntime font family or font-specific license, and does not by itself prove player exclusion of editor templates."
+  ],
+  "verification_method": "Read installed .tgz using .NET GZipStream and TarReader; SHA-256 computed on raw uncompressed archive entry bytes and raw project file bytes, without newline normalization."
+}

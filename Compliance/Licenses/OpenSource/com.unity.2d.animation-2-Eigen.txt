@@ -1,0 +1,9 @@
+Component Name: Eigen
+
+License Type: Mozilla Public License Version 2.0
+
+Copyright owner unknown
+
+http://eigen.tuxfamily.org/
+
+https://www.mozilla.org/en-US/MPL/2.0/
